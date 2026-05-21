@@ -1,0 +1,29 @@
+{
+  "cba_id": "ahtausalan-tyoehtosopimus",
+  "year": 2022,
+  "run_id": "test-corpus-2022-2026",
+  "retrieval_mode": "corpus_only",
+  "completed_at": "2026-05-21T00:00:00Z",
+  "answered": 6,
+  "gaps": 4,
+  "gap_reasons": {
+    "not_applicable": 4
+  },
+  "variables": {
+    "yleiskorotus": "answered",
+    "henkilokohtainen_palkanosa_min": "not_applicable",
+    "henkilokohtainen_palkanosa_max": "not_applicable",
+    "vuorolisat": "answered",
+    "iltalisat": "not_applicable",
+    "saannollisen_tyoajan_pituus": "answered",
+    "yleissitovuus_transition": "answered",
+    "employee_category": "answered",
+    "profession_specific": "answered",
+    "ammattiluokitus_2010": "not_applicable"
+  },
+  "primary_source": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2017/18/fin@/main.xml",
+  "cba_pdf_used": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2017/18/fin@/media/collective-agreement/Ahtaus2202.pdf",
+  "cba_period_in_force": "2022-02-09/2023-01-31",
+  "follow_up_queue_entries": [],
+  "notes": "All answered variables sourced from the Tier-0 local corpus (decision 2017/18, PDF Ahtaus2202.pdf). Four not_applicable gaps: no personal salary component (group-wage system), no non-shift evening supplement, profession_specific=false so ammattiluokitus_2010 not applicable. Two yleiskorotus entries in 2022: 2.0% from 1.2.2022 and 0.15% taulukkokorotus from 1.10.2022."
+}

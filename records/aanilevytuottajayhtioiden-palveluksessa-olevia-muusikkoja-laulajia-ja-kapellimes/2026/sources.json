@@ -1,0 +1,23 @@
+[
+  {
+    "source_id": "akn-decision-2013-23",
+    "title": "Äänilevytuottajayhtiöiden palveluksessa olevia muusikkoja, laulajia ja kapellimestareita koskeva työehtosopimus — Päätös Nro 23/2013 (yleissitovuuden vahvistamislautakunta)",
+    "type": "general_applicability_decision",
+    "tier": 0,
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2013/23/fin@/main.xml",
+    "local_file_sha256": "09df840cab30d901c343d39bd0cfcef0a2bd32121e538939344350858a0d2913",
+    "format": "akn_xml",
+    "role": "General applicability confirmation decision; source for yleissitovuus_transition"
+  },
+  {
+    "source_id": "cba-pdf-2504",
+    "title": "Äänilevytuottajayhtiöiden palveluksessa olevia muusikkoja, laulajia ja kapellimestareita koskeva työehtosopimus 17.4.2025–31.1.2028",
+    "type": "collective_agreement_text",
+    "tier": 0,
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2013/23/fin@/media/collective-agreement/Aanilevytuottajat2504.pdf",
+    "local_file_sha256": "30e4ac31d679051bf7c61e3c35c65673a176871265f37937a36eb2efb7e81e31",
+    "format": "pdf",
+    "role": "Full CBA text in force for observation year 2026; source for working time, scope, employee category, profession classification, and pay structure",
+    "note": "PDF is a media attachment to the AKN decision package; not separately indexed in corpus/manifest.json but part of the frozen corpus"
+  }
+]

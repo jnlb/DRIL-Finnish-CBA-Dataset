@@ -1,0 +1,105 @@
+{
+  "cba_id": "ahtausalan-teknisten-toimihenkiloiden-tyoehtosopimus",
+  "year": 2025,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "variables": {
+    "yleiskorotus": {
+      "status": "answered",
+      "value": [
+        {
+          "percent": 2.5,
+          "cents_per_hour": null,
+          "flat_eur_per_month": null,
+          "effective_date": "2025-06-01"
+        }
+      ],
+      "evidence_ids": ["ev-ahtaustek-2025-001"],
+      "source_id": "cba-pdf-2025-2028",
+      "instrument_note": "Signing protocol (Ahtaustj2506) § 2.1. A local bargaining pot (paikallinen erä) of 0.5% is also specified but not included per coding rules. The preceding CBA (Ahtaustj2305, in force until 31.5.2025) had no general increase taking effect in calendar year 2025; its last increase was 2.5% from 1.8.2024."
+    },
+    "henkilokohtainen_palkanosa_min": {
+      "status": "not_applicable",
+      "value": null,
+      "evidence_ids": ["ev-ahtaustek-2025-002"],
+      "source_id": "cba-pdf-2025-2028",
+      "instrument_note": "CBA uses table wages by service years; no personal salary component band exists. Consistent across both 2023-2025 and 2025-2028 agreement periods."
+    },
+    "henkilokohtainen_palkanosa_max": {
+      "status": "not_applicable",
+      "value": null,
+      "evidence_ids": ["ev-ahtaustek-2025-003"],
+      "source_id": "cba-pdf-2025-2028",
+      "instrument_note": "CBA uses table wages by service years; no personal salary component band exists. Consistent across both 2023-2025 and 2025-2028 agreement periods."
+    },
+    "vuorolisat": {
+      "status": "answered",
+      "value": [
+        {
+          "shift_type": "iltavuoro",
+          "amount": 12.5,
+          "unit": "%",
+          "effective_date": null
+        },
+        {
+          "shift_type": "yövuoro",
+          "amount": 25.0,
+          "unit": "%",
+          "effective_date": null
+        }
+      ],
+      "evidence_ids": ["ev-ahtaustek-2025-004"],
+      "source_id": "cba-pdf-2025-2028",
+      "instrument_note": "Expressed as % of base hourly wage (peruspalkka/tunti). Iltavuoro rate applies in both 2-shift and 3-shift systems; yövuoro rate applies in continuous 3-shift only. Rates unchanged across both 2023-2025 and 2025-2028 CBA periods. Confirmed in LIITE 8 of both signing protocols."
+    },
+    "iltalisat": {
+      "status": "not_applicable",
+      "value": null,
+      "evidence_ids": ["ev-ahtaustek-2025-005"],
+      "source_id": "cba-pdf-2025-2028",
+      "instrument_note": "No separate iltalisä outside the shift system. All evening premiums are within vuorotyö and coded under vuorolisat. Consistent across both CBA periods."
+    },
+    "saannollisen_tyoajan_pituus": {
+      "status": "answered",
+      "value": {
+        "hours_per_week": 40,
+        "hours_per_day": 8,
+        "kiky_annual_addition_hours": null,
+        "basis": "viikkotyöaika",
+        "effective_date": null
+      },
+      "evidence_ids": ["ev-ahtaustek-2025-006"],
+      "source_id": "cba-pdf-2025-2028",
+      "instrument_note": "General default from § 7.3: 8 h/day, average 40 h/week in up to 3-week averaging period. Continuous 3-shift work (LIITE 2) has a lower average of 34.5 h/week. No kiky addition. Working time provisions identical in both 2023-2025 and 2025-2028 agreement texts."
+    },
+    "yleissitovuus_transition": {
+      "status": "answered",
+      "value": "continued",
+      "evidence_ids": ["ev-ahtaustek-2025-007"],
+      "source_id": "akn-decision-2012-42",
+      "instrument_note": "Decision 42/2012 confirmed general applicability from 1.4.2012; still in force with no superseding decision. AKN metadata shows continuous CBA coverage through 31.5.2028 with no gap in 2025. Roster entry records 2025 as 'continued'."
+    },
+    "employee_category": {
+      "status": "answered",
+      "value": ["toimihenkilo"],
+      "evidence_ids": ["ev-ahtaustek-2025-008"],
+      "source_id": "cba-pdf-2025-2028",
+      "instrument_note": "§ 1.3 defines covered persons as 'tekninen toimihenkilö' (technical salaried employee). Employee-side party is Ammattiliitto Pro ry. Scope clause identical in 2025-2028 CBA."
+    },
+    "profession_specific": {
+      "status": "answered",
+      "value": true,
+      "evidence_ids": ["ev-ahtaustek-2025-009"],
+      "source_id": "cba-pdf-2025-2028",
+      "instrument_note": "Covers only työnjohtajat (foremen/supervisors) in stevedoring — a specific occupational role, not a sector-wide agreement. Scope clause identical in 2025-2028 CBA."
+    },
+    "ammattiluokitus_2010": {
+      "status": "not_found_after_search",
+      "value": null,
+      "evidence_ids": [],
+      "gap_ids": ["gap-ahtaustek-2025-001"],
+      "source_id": null,
+      "instrument_note": "profession_specific is TRUE, so coding is required. Occupation identified as työnjohtaja (foreman) in stevedoring. Classification code could not be verified in corpus_only mode — Tilastokeskus classification not in local corpus. Gap reason: out_of_corpus."
+    }
+  }
+}

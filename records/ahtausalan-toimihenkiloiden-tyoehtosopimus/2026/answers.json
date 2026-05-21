@@ -1,0 +1,100 @@
+{
+  "cba_id": "ahtausalan-toimihenkiloiden-tyoehtosopimus",
+  "year": 2026,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "generated_at": "2026-05-21T00:00:00+00:00",
+  "variables": {
+    "yleiskorotus": {
+      "status": "answered",
+      "coded_value": [
+        {"percent": 2.3, "cents_per_hour": null, "flat_eur_per_month": null, "effective_date": "2026-10-01"}
+      ],
+      "evidence_id": "atthy-2026-ylkrt-001",
+      "source_locator": "Allekirjoituspöytäkirja kohta 2.2 'Palkantarkistus 1.10.2026', sivu 84",
+      "source_tier": 0,
+      "instrument_note": "0.6 % local pot (paikallinen erä) noted but not coded. The 2.1 % yleiskorotus effective 1.6.2025 belongs to year-unit 2025."
+    },
+    "henkilokohtainen_palkanosa_min": {
+      "status": "answered",
+      "coded_value": {"value": 2, "unit": "% of task/table wage"},
+      "evidence_id": "atthy-2026-hkpmin-001",
+      "source_locator": "PALKKAUSJÄRJESTELMÄ 1 Palkkarakenne kohta 3, sivu 41",
+      "source_tier": 0,
+      "instrument_note": "Same sentence covers both min (2 %) and max (20 %). Base is vaativuusluokkapalkka."
+    },
+    "henkilokohtainen_palkanosa_max": {
+      "status": "answered",
+      "coded_value": {"value": 20, "unit": "% of task/table wage"},
+      "evidence_id": "atthy-2026-hkpmax-001",
+      "source_locator": "PALKKAUSJÄRJESTELMÄ 1 Palkkarakenne kohta 3, sivu 41",
+      "source_tier": 0,
+      "instrument_note": "Same sentence covers both min (2 %) and max (20 %). Base is vaativuusluokkapalkka."
+    },
+    "vuorolisat": {
+      "status": "answered",
+      "coded_value": [
+        {"shift_type": "iltavuoro", "amount": 12.5, "unit": "%", "effective_date": null},
+        {"shift_type": "yövuoro", "amount": 25.0, "unit": "%", "effective_date": null}
+      ],
+      "evidence_id": "atthy-2026-vuol-001",
+      "source_locator": "PALKAT-liite, Lisät/korvaukset-taulukko, sivu 88",
+      "source_tier": 0,
+      "instrument_note": "Rates stable across all three wage-round dates. Source spells 'Iltavurolisä' (preserved verbatim)."
+    },
+    "iltalisat": {
+      "status": "answered",
+      "coded_value": {"amount": 12.5, "unit": "%", "time_window": "klo 18-22", "effective_date": null},
+      "evidence_id": "atthy-2026-iltal-001",
+      "source_locator": "§12 Vuorotyö sekä ilta- ja yötyö, kohta 4, sivu 16",
+      "source_tier": 0,
+      "instrument_note": "Rate set by reference to iltavuorolisä (12.5 %). Non-shift evening work (klo 18-22). Instrument boundary respected with vuorolisat."
+    },
+    "saannollisen_tyoajan_pituus": {
+      "status": "answered",
+      "coded_value": {
+        "hours_per_week": 37.5,
+        "hours_per_day": 7.5,
+        "kiky_annual_addition_hours": null,
+        "basis": "viikkotyöaika",
+        "effective_date": null
+      },
+      "evidence_id": "atthy-2026-stp-001",
+      "source_locator": "§7 Säännöllinen työaika ja sen sijoittuminen, kohta 8, sivu 9",
+      "source_tier": 0,
+      "instrument_note": "Standard variant 37.5 h/week coded. §7 item 9 alternative (40 h/week for established 40 h workplaces) noted. kiky removed; no annual addition in this CBA."
+    },
+    "yleissitovuus_transition": {
+      "status": "answered",
+      "coded_value": "continued",
+      "evidence_id": "atthy-2026-yst-001",
+      "source_locator": "Päätös nro 43/2012, RATKAISU ja VOIMASSAOLO; finlex:isUniversallyApplicable=true",
+      "source_tier": 0,
+      "instrument_note": "Standing decision 43/2012 in force; no counter-decision in corpus. Current CBA period 1.6.2025–31.5.2028 in AKN XML metadata."
+    },
+    "employee_category": {
+      "status": "answered",
+      "coded_value": ["toimihenkilo"],
+      "evidence_id": "atthy-2026-empl-001",
+      "source_locator": "§1 Soveltamisala, sivu 1",
+      "source_tier": 0,
+      "instrument_note": "Covers toimihenkilöt only; management and manual workers explicitly excluded."
+    },
+    "profession_specific": {
+      "status": "answered",
+      "coded_value": false,
+      "evidence_id": "atthy-2026-prof-001",
+      "source_locator": "§1 Soveltamisala, sivu 1",
+      "source_tier": 0,
+      "instrument_note": "Sector-category agreement covering all toimihenkilöt across nine function areas — not profession-specific."
+    },
+    "ammattiluokitus_2010": {
+      "status": "not_applicable",
+      "coded_value": null,
+      "evidence_id": null,
+      "source_locator": null,
+      "source_tier": null,
+      "instrument_note": "profession_specific=FALSE; ammattiluokitus_2010 coded only when profession_specific=TRUE."
+    }
+  }
+}

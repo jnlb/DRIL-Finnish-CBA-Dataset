@@ -1,0 +1,36 @@
+{
+  "run_id": "test-corpus-2022-2026",
+  "cba_id": "ammatillisten-aikuiskoulutuskeskusten-opetushenkiloston-tyoehtosopimus",
+  "year": 2024,
+  "completed_at": "2026-05-21T00:00:00Z",
+  "retrieval_mode": "corpus_only",
+  "protocol_version": "0.1.0",
+  "summary": {
+    "total_variables": 10,
+    "answered": 7,
+    "gaps": 3,
+    "gap_breakdown": {
+      "not_found_after_search": 2,
+      "not_applicable": 1,
+      "out_of_corpus": 0,
+      "conflict_unresolved": 0
+    }
+  },
+  "answered_variables": [
+    "yleiskorotus",
+    "iltalisat",
+    "saannollisen_tyoajan_pituus",
+    "yleissitovuus_transition",
+    "employee_category",
+    "profession_specific",
+    "ammattiluokitus_2010"
+  ],
+  "gap_variables": {
+    "henkilokohtainen_palkanosa_min": "not_found_after_search",
+    "henkilokohtainen_palkanosa_max": "not_found_after_search",
+    "vuorolisat": "not_applicable"
+  },
+  "follow_up_queue_items": 0,
+  "validation_status": "passed",
+  "notes": "CBA Ammatillisten aikuiskoulutuskeskusten opetushenkilöstön työehtosopimus 2024-2027 (signed 21.8.2024). First yleissitovuus confirmation for this cba_id (decision 3/2025, 19.5.2025). PDF Ammatilaikuisopetus2408.pdf (70pp) is embedded in AKN XML 2025/5 and present in local corpus but not separately hashed in manifest.json (pdf: null). Evidence records cite AKN XML sha256 per project convention. Key findings: yleiskorotus 2.5% from 1.9.2024; säännöllinen työaika 37h50min/week; iltalisat 20% (17:00-22:00 weekday, 07:00-22:00 Saturday) with no shift system; henkilökohtainen lisä exists (§11) but no min/max stated; profession_specific=true (teaching staff), AML2010 code 2320 inferred."
+}

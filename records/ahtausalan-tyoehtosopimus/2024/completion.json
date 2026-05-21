@@ -1,0 +1,32 @@
+{
+  "cba_id": "ahtausalan-tyoehtosopimus",
+  "year": 2024,
+  "run_id": "test-corpus-2022-2026",
+  "retrieval_mode": "corpus_only",
+  "completed_at": "2026-05-21T00:00:00+00:00",
+  "cba_in_force": "Ahtaus2302.pdf (1.2.2023–28.2.2025)",
+  "summary": {
+    "total_variables": 10,
+    "answered": 6,
+    "not_applicable": 4,
+    "not_found_after_search": 0,
+    "conflict_unresolved": 0,
+    "inferred": 0
+  },
+  "answered_variables": [
+    "yleiskorotus",
+    "vuorolisat",
+    "saannollisen_tyoajan_pituus",
+    "yleissitovuus_transition",
+    "employee_category",
+    "profession_specific"
+  ],
+  "gap_variables": [
+    {"variable": "henkilokohtainen_palkanosa_min", "gap_reason": "not_applicable"},
+    {"variable": "henkilokohtainen_palkanosa_max", "gap_reason": "not_applicable"},
+    {"variable": "iltalisat", "gap_reason": "not_applicable"},
+    {"variable": "ammattiluokitus_2010", "gap_reason": "not_applicable"}
+  ],
+  "follow_up_queue_additions": [],
+  "notes": "All 10 variables resolved from corpus sources. Ahtaus2302.pdf (in force 2023-02-01 to 2025-02-28) covers full 2024 observation year. Two yleiskorotukset of 1.5% each take effect in 2024 (1.2.2024 and 1.10.2024). Shift supplements coded as % of A5 because no 2024-specific wage table is in corpus; derived EUR amounts provided in instrument_notes. vuorolisat unit set to '%' (contractual formula from §8) rather than EUR/h to avoid coding amounts not directly in corpus. PDF sha256 self-computed; parent AKN XML sha256 matches manifest."
+}

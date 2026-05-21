@@ -1,0 +1,27 @@
+{
+  "cba_id": "ahtausalan-toimihenkiloiden-tyoehtosopimus",
+  "year": 2026,
+  "run_id": "test-corpus-2022-2026",
+  "sources": [
+    {
+      "source_id": "src-pdf-ahtausalath2506",
+      "title": "Ahtausalan toimihenkilöiden työehtosopimus 1.6.2025–31.5.2028",
+      "description": "CBA text in force for 2026 (period 1.6.2025–31.5.2028). PDF attachment to the AKN general-applicability-decision document 2012/43.",
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/media/collective-agreement/Ahtausalath2506.pdf",
+      "local_file_sha256": "dd4b660b3bb6bcac6fcba29e6ad57c1cad34d6a00ba8711dfbcdb565b9a81e54",
+      "tier": 0,
+      "role": "primary CBA text (TES) in force 1.6.2025–31.5.2028; source for pay, working-time, and scope variables",
+      "note": "PDF is an attachment referenced in the manifest-indexed AKN document 2012/43/fin@/main.xml (manifest sha256: 66c9e778a4547840e4f3998ae71144571429b252252ccb3ee52659dce98385d1). PDF hash computed at run time; not listed as a top-level entry in corpus/manifest.json. Signing parties: Satamaoperaattorit ry (employer) and Ammattiliitto Pro ry (employee). Signed 14.5.2025."
+    },
+    {
+      "source_id": "src-akn-2012-43-fin",
+      "title": "Päätös nro 43/2012: Ahtausalan toimihenkilöiden työehtosopimuksen yleissitovuuden vahvistaminen",
+      "description": "Committee decision confirming general applicability of the CBA. AKN XML, Finnish-language expression. Issued 18.10.2012. Still in force (no counter-decision in corpus).",
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/main.xml",
+      "local_file_sha256": "66c9e778a4547840e4f3998ae71144571429b252252ccb3ee52659dce98385d1",
+      "tier": 0,
+      "role": "general-applicability decision (yleissitovuuspäätös); roster evidence for yleissitovuus_transition and employee_category",
+      "note": "Hash verified against corpus/manifest.json. AKN XML lists current CBA period 1.6.2025–31.5.2028 in finlex:collectiveAgreements metadata with finlex:isUniversallyApplicable=true."
+    }
+  ]
+}

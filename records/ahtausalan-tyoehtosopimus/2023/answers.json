@@ -1,0 +1,92 @@
+{
+  "cba_id": "ahtausalan-tyoehtosopimus",
+  "year": 2023,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "created_at": "2026-05-21T00:00:00+00:00",
+  "variables": {
+    "yleiskorotus": {
+      "status": "answered",
+      "coded_value": [
+        {"increase_index": 1, "percent": 1.5, "cents_per_hour": 35, "flat_eur_per_month": null, "effective_date": "2023-03-01"},
+        {"increase_index": 2, "percent": 1.5, "cents_per_hour": null, "flat_eur_per_month": null, "effective_date": "2023-10-01"}
+      ],
+      "source_id": "src-001",
+      "evidence_ids": ["ev-ahtaus-2023-yleiskorotus-01", "ev-ahtaus-2023-yleiskorotus-02"],
+      "instrument_note": "Two general increases in 2023, both from the allekirjoituspöytäkirja (signed 9.3.2023). The March 2023 amount is explicitly stated as 35 snt/h (= 1.5% of STA IV/2021 23.28 €/h); the October 2023 snt amount was not pre-stated and is null. A one-time 'myöhentämiserä' of EUR 1,100 (10.3.2023) is not a yleiskorotus and is not coded here."
+    },
+    "henkilokohtainen_palkanosa_min": {
+      "status": "not_applicable",
+      "coded_value": null,
+      "source_id": "src-001",
+      "evidence_ids": ["ev-ahtaus-2023-henkpalkosa-min-01"],
+      "instrument_note": "CBA uses classification-based pay (A1–A7 for stevedores, E1–E4 for temporary/pool workers); no personal salary component band exists."
+    },
+    "henkilokohtainen_palkanosa_max": {
+      "status": "not_applicable",
+      "coded_value": null,
+      "source_id": "src-001",
+      "evidence_ids": ["ev-ahtaus-2023-henkpalkosa-max-01"],
+      "instrument_note": "Same as min: no personal salary component in this CBA."
+    },
+    "vuorolisat": {
+      "status": "answered",
+      "coded_value": [
+        {"shift_type": "iltavuoro", "amount": 1.98, "unit": "EUR/h", "effective_date": "2023-03-01"},
+        {"shift_type": "yövuoro",   "amount": 3.36, "unit": "EUR/h", "effective_date": "2023-03-01"},
+        {"shift_type": "muu",       "amount": 3.95, "unit": "EUR/h", "effective_date": "2023-03-01"}
+      ],
+      "source_id": "src-001",
+      "evidence_ids": ["ev-ahtaus-2023-vuorolisat-01", "ev-ahtaus-2023-vuorolisat-02", "ev-ahtaus-2023-vuorolisat-03"],
+      "instrument_note": "§8 expresses all supplements as % of A5 hourly wage; Liite 1 (Taulukkopalkat 1.3.2023) gives the explicit EUR/h amounts. iltavuorolisä 1.98 €/h (10% A5), yövuorolisä 3.36 €/h (17% A5), saunalisä 3.95 €/h (20% A5, Saturday/public-holiday-eve iltavuoro, shift_type=muu). After 1.10.2023 +1.5%: derived iltavuorolisä ≈2.01, yövuorolisä ≈3.41, saunalisä ≈4.01 €/h (no second wage table in corpus). CBA also includes kirvesmieslisä (carpenter supplement) of 0.39 €/h — this is a skills supplement, not a shift-system premium, so not coded under vuorolisat."
+    },
+    "iltalisat": {
+      "status": "not_applicable",
+      "coded_value": null,
+      "source_id": "src-001",
+      "evidence_ids": ["ev-ahtaus-2023-iltalisat-01"],
+      "instrument_note": "No separate evening premium outside the shift system. Evening-shift premium (iltavuorolisä) coded under vuorolisat per instrument boundary rule."
+    },
+    "saannollisen_tyoajan_pituus": {
+      "status": "answered",
+      "coded_value": {
+        "hours_per_week": null,
+        "hours_per_day": 8,
+        "kiky_annual_addition_hours": null,
+        "basis": "viikkotyöaika",
+        "effective_date": "2023-02-01"
+      },
+      "source_id": "src-001",
+      "evidence_ids": ["ev-ahtaus-2023-tyoaika-01"],
+      "instrument_note": "§9 A.3 states max 8 h/day; weekly total not explicitly stated (statutory 40 h/week applies). Continuous 3-shift (separate annex): avg 34.5 h/week. kiky not in force in 2023."
+    },
+    "yleissitovuus_transition": {
+      "status": "answered",
+      "coded_value": "continued",
+      "source_id": "src-002",
+      "evidence_ids": ["ev-ahtaus-2023-yleissit-01"],
+      "instrument_note": "Confirmed yleissitova since decision Nro 18/2017. Ahtaus2302.pdf in force 2023-02-01 to 2025-02-28 per AKN XML finlex:collectiveAgreements metadata."
+    },
+    "employee_category": {
+      "status": "answered",
+      "coded_value": ["tyontekija"],
+      "source_id": "src-002",
+      "evidence_ids": ["ev-ahtaus-2023-empcategory-01"],
+      "instrument_note": "Scope covers vakinaiset työntekijät, ammattityöntekijäkunta, and tilapäiset satamatyöntekijät — all blue-collar (työntekijä). Separate ahtausalan toimihenkilöiden and teknisten toimihenkilöiden CBAs cover white-collar categories."
+    },
+    "profession_specific": {
+      "status": "answered",
+      "coded_value": false,
+      "source_id": "src-002",
+      "evidence_ids": ["ev-ahtaus-2023-profspec-01"],
+      "instrument_note": "Sector-wide agreement for stevedoring/port-handling workers; multiple job classes covered."
+    },
+    "ammattiluokitus_2010": {
+      "status": "not_applicable",
+      "coded_value": null,
+      "source_id": "src-002",
+      "evidence_ids": ["ev-ahtaus-2023-aml2010-01"],
+      "instrument_note": "Not coded because profession_specific = false."
+    }
+  }
+}

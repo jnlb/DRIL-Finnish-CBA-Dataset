@@ -1,0 +1,87 @@
+{
+  "cba_id": "aanilevytuottajayhtioiden-palveluksessa-olevia-muusikkoja-laulajia-ja-kapellimes",
+  "year": 2025,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "variables": {
+    "yleiskorotus": {
+      "status": "answered",
+      "value": [
+        {
+          "percent": 1.8,
+          "cents_per_hour": null,
+          "flat_eur_per_month": null,
+          "effective_date": "2025-06-01"
+        }
+      ],
+      "source_id": "src-cba-2504",
+      "evidence_id": "ev-aanilevytuottajat-2025-yleiskorotus-001"
+    },
+    "henkilokohtainen_palkanosa_min": {
+      "status": "not_applicable",
+      "value": null,
+      "source_id": null,
+      "gap_id": "gap-aanilevytuottajat-2025-henkilokohtainen-min-001"
+    },
+    "henkilokohtainen_palkanosa_max": {
+      "status": "not_applicable",
+      "value": null,
+      "source_id": null,
+      "gap_id": "gap-aanilevytuottajat-2025-henkilokohtainen-max-001"
+    },
+    "vuorolisat": {
+      "status": "not_applicable",
+      "value": null,
+      "source_id": null,
+      "gap_id": "gap-aanilevytuottajat-2025-vuorolisat-001"
+    },
+    "iltalisat": {
+      "status": "not_applicable",
+      "value": null,
+      "source_id": null,
+      "gap_id": "gap-aanilevytuottajat-2025-iltalisat-001"
+    },
+    "saannollisen_tyoajan_pituus": {
+      "status": "answered",
+      "value": {
+        "hours_per_week": 37.5,
+        "hours_per_day": 7.5,
+        "kiky_annual_addition_hours": null,
+        "basis": "viikkotyöaika",
+        "effective_date": null
+      },
+      "source_id": "src-cba-2504",
+      "evidence_id": "ev-aanilevytuottajat-2025-tyoaika-001"
+    },
+    "yleissitovuus_transition": {
+      "status": "answered",
+      "value": "continued",
+      "source_id": "src-akn-decision-2013-23",
+      "evidence_id": "ev-aanilevytuottajat-2025-transition-001"
+    },
+    "employee_category": {
+      "status": "answered",
+      "value": ["tyontekija"],
+      "source_id": "src-cba-2504",
+      "evidence_id": "ev-aanilevytuottajat-2025-employee-category-001"
+    },
+    "profession_specific": {
+      "status": "answered",
+      "value": true,
+      "source_id": "src-cba-2504",
+      "evidence_id": "ev-aanilevytuottajat-2025-profession-specific-001"
+    },
+    "ammattiluokitus_2010": {
+      "status": "inferred",
+      "value": [
+        {
+          "code": "2652",
+          "name_fi": "Muusikot, laulajat ja säveltäjät",
+          "level": 4
+        }
+      ],
+      "source_id": "src-cba-2504",
+      "evidence_id": "ev-aanilevytuottajat-2025-ammattiluokitus-001"
+    }
+  }
+}

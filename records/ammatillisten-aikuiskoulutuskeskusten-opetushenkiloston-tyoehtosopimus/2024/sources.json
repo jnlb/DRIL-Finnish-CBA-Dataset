@@ -1,0 +1,33 @@
+[
+  {
+    "source_id": "src-001",
+    "role": "general_applicability_decision",
+    "tier": 0,
+    "title": "Yleissitovuuspäätös 3/2025 — Ammatillisten aikuiskoulutuskeskusten opetushenkilöstön työehtosopimus",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/5/fin@/main.xml",
+    "local_file_sha256": "aacd1f433d48cded3088247e6579d1a5d68c2f949279dfe8d22694e36a5f4b27",
+    "akn_eId": "main",
+    "frbr_date": "2025-05-19",
+    "decision_number": "3/2025",
+    "note": "AKN XML of the yleissitovuus confirmation decision. Contains scope clause verbatim, parties, and general-applicability date (21.8.2024)."
+  },
+  {
+    "source_id": "src-002",
+    "role": "cba_text_and_signing_protocol",
+    "tier": 0,
+    "title": "Ammatillisten aikuiskoulutuskeskusten opetushenkilöstön työehtosopimus 2024-2027 (Ammatilaikuisopetus2408.pdf)",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/5/fin@/media/collective-agreement/Ammatilaikuisopetus2408.pdf",
+    "local_file_sha256": "586d0de0374f8e612445cd9620e18454adaf0d47d00300cb24f859ef5de2d7d6",
+    "manifest_pdf_entry": null,
+    "note": "Embedded PDF attachment in the 2025/5 AKN XML package. Contains main CBA text (chapters 1-8) and the allekirjoituspöytäkirja (signing protocol) with pay figures. 70 pages. Signed 21.8.2024, in force 21.8.2024-31.3.2027. Employer: Sivistysala ry; Employee: Opetusalan Ammattijärjestö OAJ ry. PDF sha256 not separately listed in manifest.json (pdf: null); evidence records citing PDF content use AKN XML sha256 as local_file_sha256 per project convention."
+  },
+  {
+    "source_id": "src-003",
+    "role": "roster",
+    "tier": 0,
+    "title": "protocol/roster.json",
+    "local_file_path": "protocol/roster.json",
+    "local_file_sha256": "75caebd71ff7e73964afa5ddada45cd9d4e794e56617db0120527520942c561b",
+    "note": "Phase-0 roster confirming cba_id, years_generally_applicable=[2024,2025,2026], transitions.2024='new_general_applicability'."
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "source_id": "src-001",
+    "title": "Yleissitovuuden vahvistamispäätös Nro 43/2012 – Ahtausalan toimihenkilöiden työehtosopimus",
+    "description": "Committee for Confirming General Applicability decision no. 43/2012, dated 18.10.2012. Contains the original scope clause and the general-applicability confirmation. AKN metadata (finlex:collectiveAgreements) lists successive CBA texts in force 2022–2023, 2023–2025, and 2025–2028.",
+    "tier": 0,
+    "role": "general_applicability_decision",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/main.xml",
+    "local_file_sha256": "66c9e778a4547840e4f3998ae71144571429b252252ccb3ee52659dce98385d1",
+    "parties": {
+      "employer": "Satamaoperaattorit ry",
+      "employee": "Ammattiliitto Pro ry"
+    },
+    "decision_ref": "2012/43",
+    "frbr_date": "2012-10-18"
+  },
+  {
+    "source_id": "src-002",
+    "title": "Ahtausalan toimihenkilöiden työehtosopimus 1.5.2023–31.5.2025",
+    "description": "Full CBA text (§§1–31+), palkkausjärjestelmä annex (pay system), additional protocol annexes, signing protocol (allekirjoituspöytäkirja signed 16.5.2023), and PALKAT annex with wage tables and supplement rates effective 1.5.2023 and 1.7.2024. 95 pages.",
+    "tier": 0,
+    "role": "collective_agreement_text_and_signing_protocol",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/media/collective-agreement/Satamaoperaatt2305.pdf",
+    "local_file_sha256": "4eae4cce60ac3896a52536095071cd84d80e908e37e3b67bdf041a31d6109790",
+    "parties": {
+      "employer": "Satamaoperaattorit ry",
+      "employee": "Ammattiliitto Pro ry"
+    },
+    "date_entry_into_force": "2023-05-01",
+    "date_in_force_end": "2025-05-31",
+    "note": "PDF is embedded within the AKN corpus package for decision 2012/43 (finlex:ref href='collectiveAgreement/Satamaoperaatt2305.pdf'). SHA256 is the computed hash of the file; the parent AKN XML (src-001) is the manifest-anchored entry. Observation year 2024 falls fully within this CBA's in-force period."
+  }
+]

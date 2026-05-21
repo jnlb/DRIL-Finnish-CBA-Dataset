@@ -1,0 +1,93 @@
+{
+  "cba_id": "ahtausalan-teknisten-toimihenkiloiden-tyoehtosopimus",
+  "year": 2023,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "variables": {
+    "yleiskorotus": {
+      "status": "answered",
+      "value": [
+        {
+          "percent": 0.15,
+          "cents_per_hour": null,
+          "flat_eur_per_month": null,
+          "effective_date": "2023-01-01"
+        },
+        {
+          "percent": 3.6,
+          "cents_per_hour": null,
+          "flat_eur_per_month": null,
+          "effective_date": "2023-05-01"
+        }
+      ],
+      "source_id": "src-ahttek-akn-2012-42",
+      "evidence_ids": ["ev-ahttek-2023-yleiskorotus-001", "ev-ahttek-2023-yleiskorotus-002"],
+      "instrument_note": "Two general increases in calendar year 2023 from two CBA periods. The 0.15% from 1.1.2023 (Ahtaustj2205.pdf signing protocol §2.2) applies only to table wages (taulukkopalkat). The 3.6% from 1.5.2023 (Ahtaustj2305.pdf signing protocol §2.1) applies broadly to personal monthly wages, table wages, and salary supplements. Shop steward and safety representative compensations were separately increased by 6.2% from 1.5.2023 (not coded as yleiskorotus)."
+    },
+    "henkilokohtainen_palkanosa_min": {
+      "status": "not_applicable",
+      "value": null,
+      "gap_reason": "not_applicable",
+      "instrument_note": "CBA uses table wage system (taulukkopalkat) by service years; no personal salary component (henkilökohtainen palkanosa) with min/max band."
+    },
+    "henkilokohtainen_palkanosa_max": {
+      "status": "not_applicable",
+      "value": null,
+      "gap_reason": "not_applicable",
+      "instrument_note": "CBA uses table wage system (taulukkopalkat) by service years; no personal salary component (henkilökohtainen palkanosa) with min/max band."
+    },
+    "vuorolisat": {
+      "status": "answered",
+      "value": [
+        {"shift_type": "iltavuoro", "amount": 12.5, "unit": "%", "effective_date": null},
+        {"shift_type": "yövuoro", "amount": 25.0, "unit": "%", "effective_date": null}
+      ],
+      "source_id": "src-ahttek-akn-2012-42",
+      "evidence_ids": ["ev-ahttek-2023-vuorolisat-001"],
+      "instrument_note": "Percentage-based shift supplements unchanged between CBA periods. Apply in both 2-shift and continuous 3-shift systems per TES §8. Evening-shift supplement coded as shift_type=iltavuoro per instrument boundary rule."
+    },
+    "iltalisat": {
+      "status": "not_applicable",
+      "value": null,
+      "gap_reason": "not_applicable",
+      "instrument_note": "No separate evening supplement (iltalisä) outside shift system. Evening premium coded as iltavuoro (12.5%) under vuorolisat."
+    },
+    "saannollisen_tyoajan_pituus": {
+      "status": "answered",
+      "value": {
+        "hours_per_week": 40,
+        "hours_per_day": 8,
+        "kiky_annual_addition_hours": null,
+        "basis": "viikkotyöaika",
+        "effective_date": null
+      },
+      "source_id": "src-ahttek-akn-2012-42",
+      "evidence_ids": ["ev-ahttek-2023-tyoaika-001"],
+      "instrument_note": "No kiky hours in 2023 CBA text. Continuous 3-shift work: 34.5 h/wk average (primary general rule 40 h/wk coded). Daily working time may be extended by 1 hour by local agreement (§7.3)."
+    },
+    "yleissitovuus_transition": {
+      "status": "answered",
+      "value": "continued",
+      "source_id": "src-ahttek-akn-2012-42",
+      "evidence_ids": ["ev-ahttek-2023-transition-001"]
+    },
+    "employee_category": {
+      "status": "answered",
+      "value": ["toimihenkilo"],
+      "source_id": "src-ahttek-akn-2012-42",
+      "evidence_ids": ["ev-ahttek-2023-category-001"]
+    },
+    "profession_specific": {
+      "status": "answered",
+      "value": true,
+      "source_id": "src-ahttek-akn-2012-42",
+      "evidence_ids": ["ev-ahttek-2023-profspec-001"]
+    },
+    "ammattiluokitus_2010": {
+      "status": "not_found_after_search",
+      "value": null,
+      "gap_reason": "out_of_corpus",
+      "instrument_note": "profession_specific is TRUE so this variable applies. Tilastokeskus Ammattiluokitus 2010 classification not in local corpus; needs web access to verify code for työnjohtaja in stevedoring."
+    }
+  }
+}

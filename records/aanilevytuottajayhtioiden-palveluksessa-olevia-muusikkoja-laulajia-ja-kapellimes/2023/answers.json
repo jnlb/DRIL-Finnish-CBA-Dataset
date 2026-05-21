@@ -1,0 +1,88 @@
+{
+  "cba_id": "aanilevytuottajayhtioiden-palveluksessa-olevia-muusikkoja-laulajia-ja-kapellimes",
+  "year": 2023,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "cba_official_name": "Äänilevytuottajayhtiöiden palveluksessa olevia muusikkoja, laulajia ja kapellimestareita koskeva työehtosopimus",
+  "agreement_period": "1.2.2023–31.1.2025",
+  "variables": {
+    "yleiskorotus": {
+      "status": "answered",
+      "value": [
+        {
+          "percent": 3.5,
+          "cents_per_hour": null,
+          "flat_eur_per_month": null,
+          "effective_date": "2023-04-01"
+        }
+      ],
+      "source_id": "cba-text-2302",
+      "evidence_ids": ["ev-yleiskorotus-2023-001"]
+    },
+    "henkilokohtainen_palkanosa_min": {
+      "status": "not_applicable",
+      "value": null,
+      "source_id": null,
+      "evidence_ids": []
+    },
+    "henkilokohtainen_palkanosa_max": {
+      "status": "not_applicable",
+      "value": null,
+      "source_id": null,
+      "evidence_ids": []
+    },
+    "vuorolisat": {
+      "status": "not_applicable",
+      "value": null,
+      "source_id": null,
+      "evidence_ids": []
+    },
+    "iltalisat": {
+      "status": "answered",
+      "value": {
+        "amount": 15,
+        "unit": "%",
+        "time_window": "klo 18.00–21.00",
+        "effective_date": null
+      },
+      "source_id": "cba-text-2302",
+      "evidence_ids": ["ev-iltalisat-2023-001"]
+    },
+    "saannollisen_tyoajan_pituus": {
+      "status": "not_applicable",
+      "value": null,
+      "source_id": null,
+      "evidence_ids": []
+    },
+    "yleissitovuus_transition": {
+      "status": "answered",
+      "value": "continued",
+      "source_id": "akn-decision-2013-23",
+      "evidence_ids": ["ev-yleissitovuus-transition-2023-001"]
+    },
+    "employee_category": {
+      "status": "answered",
+      "value": ["tyontekija"],
+      "source_id": "cba-text-2302",
+      "evidence_ids": ["ev-employee-category-2023-001"]
+    },
+    "profession_specific": {
+      "status": "answered",
+      "value": true,
+      "source_id": "cba-text-2302",
+      "evidence_ids": ["ev-profession-specific-2023-001"]
+    },
+    "ammattiluokitus_2010": {
+      "status": "inferred",
+      "value": [
+        {
+          "code": "2652",
+          "name_fi": "Muusikot, laulajat ja säveltäjät",
+          "level": 4
+        }
+      ],
+      "source_id": "cba-text-2302",
+      "evidence_ids": ["ev-ammattiluokitus-2010-2023-001"]
+    }
+  }
+}

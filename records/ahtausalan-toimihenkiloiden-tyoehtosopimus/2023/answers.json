@@ -1,0 +1,111 @@
+{
+  "cba_id": "ahtausalan-toimihenkiloiden-tyoehtosopimus",
+  "year": 2023,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "generated_at": "2026-05-21T10:00:00+00:00",
+  "variables": {
+    "yleiskorotus": {
+      "status": "answered",
+      "coded_value": [
+        {
+          "percent": 0.15,
+          "cents_per_hour": null,
+          "flat_eur_per_month": null,
+          "effective_date": "2023-01-01"
+        },
+        {
+          "percent": 3.2,
+          "cents_per_hour": null,
+          "flat_eur_per_month": null,
+          "effective_date": "2023-05-01"
+        }
+      ],
+      "evidence_ids": ["atth-2023-yleiskorotus-001", "atth-2023-yleiskorotus-002"],
+      "instrument_note": "Two general increases in calendar year 2023: (1) 0.15% from 1.1.2023 under the 2022–2023 CBA (allekirjoituspöytäkirja kohta 2.2, Satamaoperaatt2205.pdf p.82); (2) 3.2% from 1.5.2023 under the 2023–2025 CBA (allekirjoituspöytäkirja kohta 2.1, Satamaoperaatt2305.pdf p.82). No järjestelyvaraerä (local pots) observed in either protocol.",
+      "confidence": "high"
+    },
+    "henkilokohtainen_palkanosa_min": {
+      "status": "not_found_after_search",
+      "coded_value": null,
+      "evidence_ids": [],
+      "instrument_note": "Palkkausjärjestelmä appendix (Satamaoperaatt2305.pdf pp.41–55) and pay table (p.86) read. CBA uses grade-based (palkkaluokka 1–13) fixed monthly wages; no separate personal salary component band specified. See gaps.jsonl.",
+      "confidence": "medium"
+    },
+    "henkilokohtainen_palkanosa_max": {
+      "status": "not_found_after_search",
+      "coded_value": null,
+      "evidence_ids": [],
+      "instrument_note": "Same as henkilokohtainen_palkanosa_min. See gaps.jsonl.",
+      "confidence": "medium"
+    },
+    "vuorolisat": {
+      "status": "answered",
+      "coded_value": [
+        {
+          "shift_type": "iltavuoro",
+          "amount": 12.5,
+          "unit": "%",
+          "effective_date": "2023-05-01"
+        },
+        {
+          "shift_type": "yövuoro",
+          "amount": 25.0,
+          "unit": "%",
+          "effective_date": "2023-05-01"
+        }
+      ],
+      "evidence_ids": ["atth-2023-vuorolisat-001"],
+      "instrument_note": "Amounts confirmed in signing protocol table (p.83) and pay appendix (p.86) of Satamaoperaatt2305.pdf; same rates under Satamaoperaatt2205.pdf (Jan–Apr 2023). CBA does not separately specify kaksivuorotyö or kolmivuorotyö rates.",
+      "confidence": "high"
+    },
+    "iltalisat": {
+      "status": "not_found_after_search",
+      "coded_value": null,
+      "evidence_ids": [],
+      "instrument_note": "§12 body (p.16) and pay appendix (p.86) of Satamaoperaatt2305.pdf read. Only iltavuorolisä (coded under vuorolisat) and yövuorolisä found. No separate evening-time premium outside shift system identified. Index has no 'Iltalisä' entry. See gaps.jsonl.",
+      "confidence": "medium"
+    },
+    "saannollisen_tyoajan_pituus": {
+      "status": "answered",
+      "coded_value": {
+        "hours_per_week": 37.5,
+        "hours_per_day": null,
+        "kiky_annual_addition_hours": null,
+        "basis": "viikkotyöaika",
+        "effective_date": null
+      },
+      "evidence_ids": ["atth-2023-saannollinen-001"],
+      "instrument_note": "CBA provides two tracks: 37.5 h/week (primary standard) and 40.0 h/week (where tradition/practice warrants, per §5 body clause). Primary 37.5 h/week coded; 40.0 h/week noted as alternative. No kiky addition — agreement signed 16.5.2023, post-kiky era.",
+      "confidence": "high"
+    },
+    "yleissitovuus_transition": {
+      "status": "answered",
+      "coded_value": "continued",
+      "evidence_ids": ["atth-2023-transition-001"],
+      "instrument_note": "Decision 43/2012 in force without revocation; in-force CBA (Satamaoperaatt2305.pdf, 1.5.2023–31.5.2025) covers full remainder of 2023. finlex:isUniversallyApplicable=true in AKN metadata.",
+      "confidence": "high"
+    },
+    "employee_category": {
+      "status": "answered",
+      "coded_value": ["toimihenkilo"],
+      "evidence_ids": ["atth-2023-empcategory-001"],
+      "instrument_note": "Scope clause (soveltamisala) explicitly covers 'toimihenkilöt'. CBA title also specifies 'toimihenkilöiden'. Separate agreements exist for workers (AKT) and technical staff (AHT) in stevedoring.",
+      "confidence": "high"
+    },
+    "profession_specific": {
+      "status": "answered",
+      "coded_value": false,
+      "evidence_ids": ["atth-2023-profspec-001"],
+      "instrument_note": "Sector-wide agreement covering all white-collar employees in stevedoring at Satamaoperaattorit ry member companies across a wide range of functions. Not limited to a single named occupation.",
+      "confidence": "high"
+    },
+    "ammattiluokitus_2010": {
+      "status": "not_applicable",
+      "coded_value": null,
+      "evidence_ids": [],
+      "instrument_note": "profession_specific = FALSE; per instrument rules ammattiluokitus_2010 is not coded.",
+      "confidence": "high"
+    }
+  }
+}

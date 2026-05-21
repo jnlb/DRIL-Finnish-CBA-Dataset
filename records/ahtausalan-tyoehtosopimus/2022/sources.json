@@ -1,0 +1,18 @@
+[
+  {
+    "source_id": "src-ahttyo-akn-2017-18",
+    "title": "Ahtausalan työehtosopimus — Yleissitovuuspäätös 18/2017 ja liitetiedostot",
+    "description": "AKN XML: general-applicability decision 18/2017 (issued 2017-08-21). Attached PDF Ahtaus2202.pdf contains the CBA text in force 9.2.2022–31.1.2023, including the allekirjoituspöytäkirja and wage tables.",
+    "tier": 0,
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2017/18/fin@/main.xml",
+    "local_file_sha256": "4750473c63521c30801b15089e5e547d803562376315074be3325e5a660c688f",
+    "cba_pdf_attachment": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2017/18/fin@/media/collective-agreement/Ahtaus2202.pdf",
+    "cba_pdf_in_force": "2022-02-09",
+    "cba_pdf_in_force_end": "2023-01-31",
+    "parties": {
+      "employer": "Satamaoperaattorit ry",
+      "employee": "Auto- ja kuljetusalan työntekijäliitto AKT ry"
+    },
+    "roles": ["primary_cba_text", "general_applicability_decision"]
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "cba_id": "ahtausalan-toimihenkiloiden-tyoehtosopimus",
+  "year": 2022,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "variables": {
+    "yleiskorotus": {
+      "status": "answered",
+      "value": [
+        {
+          "percent": 2.0,
+          "cents_per_hour": null,
+          "flat_eur_per_month": null,
+          "effective_date": "2022-05-01"
+        }
+      ],
+      "source_id": "src-ahtoimh-akn-2012-43",
+      "evidence_ids": ["ev-ahtoimh-2022-yleiskorotus-001"]
+    },
+    "henkilokohtainen_palkanosa_min": {
+      "status": "answered",
+      "value": {
+        "value": 2,
+        "unit": "% of task/table wage"
+      },
+      "source_id": "src-ahtoimh-akn-2012-43",
+      "evidence_ids": ["ev-ahtoimh-2022-hkpmin-001"]
+    },
+    "henkilokohtainen_palkanosa_max": {
+      "status": "answered",
+      "value": {
+        "value": 20,
+        "unit": "% of task/table wage"
+      },
+      "source_id": "src-ahtoimh-akn-2012-43",
+      "evidence_ids": ["ev-ahtoimh-2022-hkpmax-001"]
+    },
+    "vuorolisat": {
+      "status": "answered",
+      "value": [
+        {"shift_type": "iltavuoro", "amount": 12.5, "unit": "%", "effective_date": "2022-05-01"},
+        {"shift_type": "yövuoro", "amount": 25.0, "unit": "%", "effective_date": "2022-05-01"}
+      ],
+      "source_id": "src-ahtoimh-akn-2012-43",
+      "evidence_ids": ["ev-ahtoimh-2022-vuorolisat-001"]
+    },
+    "iltalisat": {
+      "status": "inferred",
+      "value": {
+        "amount": 12.5,
+        "unit": "%",
+        "time_window": "klo 18-22",
+        "effective_date": "2022-05-01"
+      },
+      "source_id": "src-ahtoimh-akn-2012-43",
+      "evidence_ids": ["ev-ahtoimh-2022-iltalisat-001"],
+      "instrument_note": "Amount inferred from § 12 kohta 4 cross-reference to iltavuorolisä rate (12.5%); not stated directly. See evidence record for derivation."
+    },
+    "saannollisen_tyoajan_pituus": {
+      "status": "answered",
+      "value": {
+        "hours_per_week": 37.5,
+        "hours_per_day": 7.5,
+        "kiky_annual_addition_hours": null,
+        "basis": "viikkotyöaika",
+        "effective_date": null
+      },
+      "source_id": "src-ahtoimh-akn-2012-43",
+      "evidence_ids": ["ev-ahtoimh-2022-tyoaika-001"],
+      "instrument_note": "Standard 37.5 h/wk coded; alternative 40 h/wk regime exists for workplaces continuously applying it. No kiky hours in 2022 CBA text."
+    },
+    "yleissitovuus_transition": {
+      "status": "answered",
+      "value": "continued",
+      "source_id": "src-ahtoimh-akn-2012-43",
+      "evidence_ids": ["ev-ahtoimh-2022-transition-001"]
+    },
+    "employee_category": {
+      "status": "answered",
+      "value": ["toimihenkilo"],
+      "source_id": "src-ahtoimh-akn-2012-43",
+      "evidence_ids": ["ev-ahtoimh-2022-category-001"]
+    },
+    "profession_specific": {
+      "status": "answered",
+      "value": false,
+      "source_id": "src-ahtoimh-akn-2012-43",
+      "evidence_ids": ["ev-ahtoimh-2022-profspec-001"]
+    },
+    "ammattiluokitus_2010": {
+      "status": "not_applicable",
+      "value": null,
+      "gap_reason": "not_applicable",
+      "evidence_ids": ["ev-ahtoimh-2022-ammattiluokitus-001"],
+      "instrument_note": "profession_specific is FALSE; ammattiluokitus_2010 does not apply per coding rules."
+    }
+  }
+}

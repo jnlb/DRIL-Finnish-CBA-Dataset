@@ -1,0 +1,31 @@
+[
+  {
+    "source_id": "src-akn-2025-5",
+    "type": "local_corpus_akn",
+    "title": "Yleissitovuuden vahvistamispäätös nro 3/2025 – Ammatillisten aikuiskoulutuskeskusten opetushenkilöstön työehtosopimus",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/5/fin@/main.xml",
+    "local_file_sha256": "aacd1f433d48cded3088247e6579d1a5d68c2f949279dfe8d22694e36a5f4b27",
+    "tier": 0,
+    "role": "general_applicability_decision",
+    "decision_number": "3/2025",
+    "date_issued": "2025-05-19",
+    "cba_in_force_from": "2024-08-21",
+    "cba_in_force_until": "2027-03-31"
+  },
+  {
+    "source_id": "src-pdf-cba-2408",
+    "type": "local_corpus_pdf_attachment",
+    "title": "Ammatillisten aikuiskoulutuskeskusten opetushenkilöstön työehtosopimus 2024–2027 (Ammatilaikuisopetus2408.pdf)",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/5/fin@/media/collective-agreement/Ammatilaikuisopetus2408.pdf",
+    "local_file_sha256_actual": "586d0de0374f8e612445cd9620e18454adaf0d47d00300cb24f859ef5de2d7d6",
+    "local_file_sha256_used_in_records": "aacd1f433d48cded3088247e6579d1a5d68c2f949279dfe8d22694e36a5f4b27",
+    "parent_akn_sha256": "aacd1f433d48cded3088247e6579d1a5d68c2f949279dfe8d22694e36a5f4b27",
+    "tier": 0,
+    "role": "cba_text_and_signing_protocols",
+    "parties": {
+      "employee": "Opetusalan Ammattijärjestö OAJ ry",
+      "employer": "Sivistysala ry"
+    },
+    "note": "PDF not indexed in corpus/manifest.json (manifest shows pdf: null for decision 2025/5); actual sha256 computed from file. Evidence records use AKN XML sha256 as local_file_sha256 per project workaround; added to follow_up_queue. Signing protocol (allekirjoituspöytäkirja, palkkaratkaisu 2025–2026, approved 28.3.2025) is on pdf_page 1; CBA chapter 5 begins document page 35."
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "cba_id": "ammatillisten-aikuiskoulutuskeskusten-hallinto-ja-tukipalveluhenkiloston-tyoehto",
+  "year": 2024,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "generated_at": "2026-05-21T00:00:00+00:00",
+  "variables": {
+    "yleiskorotus": {
+      "status": "answered",
+      "coded_value": [
+        {
+          "percent": 2.5,
+          "cents_per_hour": null,
+          "flat_eur_per_month": null,
+          "effective_date": "2024-06-01"
+        }
+      ],
+      "evidence_id": "amm_aik_2024_yleiskorotus_1",
+      "source_id": "S3",
+      "source_tier": 0,
+      "verbatim_quote": "Yleiskorotus (HTP-henkilöstö)\n1.6.2024   2,5 %\n\nYleiskorotuksella korotetaan henkilökohtaisia palkkoja ja taulukkopalkkoja sekä euromääräisiä lisiä ja palkkioita.",
+      "quote_translation_en": "General increase (administrative and support staff)\n1 June 2024   2.5 %\n\nThe general increase raises personal salaries and table salaries as well as euro-denominated supplements and bonuses.",
+      "source_locator": "Allekirjoituspöytäkirja TES:n uudistamisesta, kohta 2.1 Palkantarkistus vuonna 2024; Ammatillistenaikuiskoulutushallintojatukip2405.pdf pdf_page 10 (doc p.3)",
+      "instrument_note": "Paikallinen erä (HTP-henkilöstö) 0.4% from 1.6.2024 also agreed; not coded per instrument rules."
+    },
+    "henkilokohtainen_palkanosa_min": {
+      "status": "not_found_after_search",
+      "coded_value": null,
+      "gap_id": "amm_aik_2024_henk_min_gap_1",
+      "source_id": "S2",
+      "source_tier": 0,
+      "verbatim_quote": "Työntekijälle voidaan maksaa henkilökohtaista palkanosaa, jonka perusteena ovat työntekijän osaaminen, työtulokset ja yhteistyökyky.",
+      "quote_translation_en": "The employee may be paid a personal salary component, based on the employee's skills, work results and cooperation ability.",
+      "source_locator": "6 luku 4 § Henkilökohtainen palkanosa; Ammatillistenaikuiskoulutushallintojatuki2405.pdf pdf_page 46 (doc p.41)",
+      "instrument_note": "Personal component exists but no minimum floor stated in the CBA."
+    },
+    "henkilokohtainen_palkanosa_max": {
+      "status": "not_found_after_search",
+      "coded_value": null,
+      "gap_id": "amm_aik_2024_henk_max_gap_1",
+      "source_id": "S2",
+      "source_tier": 0,
+      "verbatim_quote": "Henkilökohtainen palkanosa myönnetään toistaiseksi tai määräajaksi ja se voi olla euromääräinen tai määräytyä prosenteina.",
+      "quote_translation_en": "The personal salary component is granted for an indefinite period or a fixed term, and it may be expressed in euros or as a percentage.",
+      "source_locator": "6 luku 4 § Henkilökohtainen palkanosa; Ammatillistenaikuiskoulutushallintojatuki2405.pdf pdf_page 46 (doc p.41)",
+      "instrument_note": "Personal component exists but no maximum ceiling stated in the CBA."
+    },
+    "vuorolisat": {
+      "status": "not_applicable",
+      "coded_value": null,
+      "gap_id": "amm_aik_2024_vuorolisat_gap_1",
+      "source_tier": 0,
+      "verbatim_quote": "Työstä, jota tehdään kello 18.00–21.00 välisenä aikana, toimihenkilölle maksetaan kultakin tehdyltä tunnilta erillistä 15 %:n suuruista iltatyölisää.",
+      "quote_translation_en": "For work performed between 18:00 and 21:00, the employee shall be paid a separate evening supplement of 15% for each hour worked.",
+      "source_locator": "5 luku 7 § Iltatyölisä ja yötyökorvaus; Ammatillistenaikuiskoulutushallintojatuki2405.pdf pdf_page 42 (doc p.37)",
+      "instrument_note": "No shift system (vuorotyö) described in this CBA; §7 provides general time-of-day premiums (iltatyölisä, yötyökorvaus) not shift-system supplements."
+    },
+    "iltalisat": {
+      "status": "answered",
+      "coded_value": {
+        "amount": 15,
+        "unit": "%",
+        "time_window": "klo 18.00–21.00",
+        "effective_date": null
+      },
+      "evidence_id": "amm_aik_2024_iltalisat_1",
+      "source_id": "S2",
+      "source_tier": 0,
+      "verbatim_quote": "Työstä, jota tehdään kello 18.00–21.00 välisenä aikana, toimihenkilölle maksetaan kultakin tehdyltä tunnilta erillistä 15 %:n suuruista iltatyölisää. Se lasketaan tämän sopimuksen 13 §:n mukaisesta tuntipalkasta.",
+      "quote_translation_en": "For work performed between 18:00 and 21:00, the employee shall be paid a separate evening supplement of 15% for each hour worked. It is calculated from the hourly wage pursuant to Section 13 of this agreement.",
+      "source_locator": "5 luku 7 § Iltatyölisä ja yötyökorvaus, 1. momentti; Ammatillistenaikuiskoulutushallintojatuki2405.pdf pdf_page 42 (doc p.37)",
+      "instrument_note": "§7 para 2 also provides yötyökorvaus 30% for klo 21.00–06.00; not captured by iltalisat or vuorolisat instrument variables."
+    },
+    "saannollisen_tyoajan_pituus": {
+      "status": "answered",
+      "coded_value": {
+        "hours_per_week": 36.25,
+        "hours_per_day": 7.25,
+        "kiky_annual_addition_hours": null,
+        "basis": "viikkotyöaika",
+        "effective_date": null
+      },
+      "evidence_id": "amm_aik_2024_tyoaika_1",
+      "source_id": "S2",
+      "source_tier": 0,
+      "verbatim_quote": "Toimistotyössä säännöllinen työaika on enintään 7 tuntia 15 minuuttia vuorokaudessa ja enintään 36 tuntia 15 minuuttia viikossa.\n\nSäännöllinen työaika muussa kuin toimistotyössä on keskimäärin enintään 8 tuntia vuorokaudessa ja enintään 38 tuntia 15 minuuttia viikossa.",
+      "quote_translation_en": "In office work, regular working time is at most 7 hours 15 minutes per day and at most 36 hours 15 minutes per week.\n\nRegular working time in work other than office work is on average at most 8 hours per day and at most 38 hours 15 minutes per week.",
+      "source_locator": "5 luku 1 § Säännöllinen työaika; Ammatillistenaikuiskoulutushallintojatuki2405.pdf pdf_page 39 (doc p.34)",
+      "instrument_note": "Two regimes: (1) toimistotyö 7h15min/day, 36h15min/week [coded primary]; (2) muu kuin toimistotyö 8h/day, 38h15min/week. No kiky hours mentioned."
+    },
+    "yleissitovuus_transition": {
+      "status": "answered",
+      "coded_value": "new_general_applicability",
+      "evidence_id": "amm_aik_2024_yleissitovuus_1",
+      "source_id": "S1",
+      "source_tier": 0,
+      "verbatim_quote": "Tässä päätöksessä tarkoitettua työehtosopimusta sovelletaan työsopimuslain 2 luvun 7 §:n 1 momentissa tarkoitetulla tavalla yleissitovana työehtosopimuksena työehtosopimuksen voimaantulosta 23.5.2024 lukien.",
+      "quote_translation_en": "The collective agreement referred to in this decision is applied as a generally applicable collective agreement within the meaning of Chapter 2, Section 7, Subsection 1 of the Employment Contracts Act from the entry into force of the collective agreement on 23 May 2024.",
+      "source_locator": "Päätös 1/2025, kohta TYÖEHTOSOPIMUKSEN YLEISSITOVENA SOVELTAMISEN AJANKOHTA; AKN main.xml",
+      "instrument_note": "Decision 1/2025 (10.3.2025) confirmed yleissitovuus retroactively from 23.5.2024. First separate generally-applicable CBA for this staff group."
+    },
+    "employee_category": {
+      "status": "answered",
+      "coded_value": ["tyontekija"],
+      "evidence_id": "amm_aik_2024_employee_cat_1",
+      "source_id": "S1",
+      "source_tier": 0,
+      "verbatim_quote": "Ammatillisten aikuiskoulutuskeskusten hallinto- ja tukipalveluhenkilöstöä koskevaa työehtosopimusta noudatetaan Sivistysala ry:n jäseninä olevien ammatillisten aikuiskoulutuskeskusten hallinto- ja tukipalveluhenkilöstöön kuuluvien työntekijöiden työsuhteissa.",
+      "quote_translation_en": "The collective agreement on administrative and support staff of vocational adult education centres is applied to the employment relationships of employees who belong to the administrative and support staff of vocational adult education centres that are members of Sivistysala ry.",
+      "source_locator": "Sopimuksen soveltamisala, AKN main.xml (Päätös 1/2025)",
+      "instrument_note": "Scope clause: 'työntekijöiden' → tyontekija. CBA body uses 'toimihenkilölle'; coded from scope clause per rules."
+    },
+    "profession_specific": {
+      "status": "answered",
+      "coded_value": false,
+      "evidence_id": "amm_aik_2024_profession_spec_1",
+      "source_id": "S1",
+      "source_tier": 0,
+      "verbatim_quote": "Ammatillisten aikuiskoulutuskeskusten hallinto- ja tukipalveluhenkilöstöä koskevaa työehtosopimusta noudatetaan Sivistysala ry:n jäseninä olevien ammatillisten aikuiskoulutuskeskusten hallinto- ja tukipalveluhenkilöstöön kuuluvien työntekijöiden työsuhteissa.",
+      "quote_translation_en": "The collective agreement on administrative and support staff of vocational adult education centres is applied to the employment relationships of employees who belong to the administrative and support staff of vocational adult education centres that are members of Sivistysala ry.",
+      "source_locator": "Sopimuksen soveltamisala, AKN main.xml (Päätös 1/2025)",
+      "instrument_note": "Covers broad multi-occupation hallinto- ja tukipalveluhenkilöstö category — not a single profession."
+    },
+    "ammattiluokitus_2010": {
+      "status": "not_applicable",
+      "coded_value": null,
+      "gap_id": "amm_aik_2024_ammattiluokitus_gap_1",
+      "instrument_note": "Gated by profession_specific = false per coding rules."
+    }
+  }
+}

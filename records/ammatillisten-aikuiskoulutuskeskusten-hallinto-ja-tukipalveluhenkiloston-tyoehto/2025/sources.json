@@ -1,0 +1,28 @@
+[
+  {
+    "source_id": "aak-htp-akn-2025-3",
+    "title": "Yleissitovuuspäätös 1/2025 (päätös 2025/3) — Ammatillisten aikuiskoulutuskeskusten hallinto- ja tukipalveluhenkilöstön työehtosopimus",
+    "tier": 0,
+    "role": "General-applicability decision issued 10.3.2025; contains scope clause and yleissitovuus status. Signed CBA was in force from 23.5.2024.",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/main.xml",
+    "local_file_sha256": "7b66c0a08be8ea3d3d140a680a7cc2f72a8906d666cddbdd99470421f9532e47"
+  },
+  {
+    "source_id": "aak-htp-tes-2405",
+    "title": "Ammatillisten aikuiskoulutuskeskusten hallinto- ja tukipalveluhenkilöstön työehtosopimus 2024–2026 (main text + main signing protocol, signed 23.5.2024)",
+    "tier": 0,
+    "role": "CBA main text: soveltamisala (1 luku), working time (5 luku §§1–8), pay provisions (6 luku §§1–9), wage tables (10 luku). Validity: 23.5.2024–31.3.2026.",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/main.xml",
+    "local_file_sha256": "7b66c0a08be8ea3d3d140a680a7cc2f72a8906d666cddbdd99470421f9532e47",
+    "instrument_note": "Embedded PDF: Ammatillistenaikuiskoulutushallintojatuki2405.pdf (computed sha256: 5da7519f1a56989c91def63bafae3055f191c2dfd5f0203a7530b8054b2c7841). manifest.json entry has pdf: null; PDFs are media attachments under fin@/media/collective-agreement/. Using AKN XML sha256 as local_file_sha256 per project workaround."
+  },
+  {
+    "source_id": "aak-htp-palkka-2025",
+    "title": "Allekirjoituspöytäkirja ammatillisten aikuiskoulutuskeskusten hallinto- ja tukipalveluhenkilöstöä koskevan työehtosopimuksen vuoden 2025 palkantarkistuksista (signed Helsinki 26.3.2025)",
+    "tier": 0,
+    "role": "2025 pay adjustment signing protocol. States yleiskorotus 1.75% and paikallinen erä 0.75%, both effective 1.8.2025.",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/main.xml",
+    "local_file_sha256": "7b66c0a08be8ea3d3d140a680a7cc2f72a8906d666cddbdd99470421f9532e47",
+    "instrument_note": "Embedded PDF: Ammatillistenaikuiskoulutushallintojatukip2405.pdf (computed sha256: e2f51792224a5261f33b03f2c33efc782614dc6088b4384c5e6a1ee90b48298e). manifest.json entry has pdf: null. Using AKN XML sha256 per project workaround."
+  }
+]

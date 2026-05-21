@@ -1,0 +1,23 @@
+[
+  {
+    "source_id": "akn-decision-2013-23",
+    "title": "General applicability decision No. 23/2013: Äänilevytuottajayhtiöiden palveluksessa olevia muusikkoja, laulajia ja kapellimestareita koskeva työehtosopimus",
+    "tier": 0,
+    "role": "general_applicability_decision",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2013/23/fin@/main.xml",
+    "local_file_sha256": "09df840cab30d901c343d39bd0cfcef0a2bd32121e538939344350858a0d2913",
+    "format": "akn_xml",
+    "note": "AKN XML of the general applicability decision dated 11.4.2013. Metadata references CBA period texts as PDF attachments. Decision remains in force."
+  },
+  {
+    "source_id": "cba-text-2302",
+    "title": "Äänilevytuottajayhtiöiden palveluksessa olevia muusikkoja, laulajia ja kapellimestareita koskeva työehtosopimus, sopimuskausi 1.2.2023–31.1.2025",
+    "tier": 0,
+    "role": "cba_text_and_signing_protocol",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2013/23/fin@/media/collective-agreement/Aanilevytuottajat2302.pdf",
+    "local_file_sha256": "b61cb5d4f2e32eda48f5232f868b5558ac3a16df4dc169d977f5ada7aba1a9bd",
+    "format": "pdf",
+    "in_force_period": "2023-02-24 to 2025-01-31",
+    "note": "18-page PDF containing the signing protocol (pp. 1–2) and CBA text (pp. 3–18). Signed 24.2.2023 between PALTA and Suomen Muusikkojen Liitto. Covers most of observation year 2023."
+  }
+]

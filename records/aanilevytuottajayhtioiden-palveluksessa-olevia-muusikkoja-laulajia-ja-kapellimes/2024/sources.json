@@ -1,0 +1,35 @@
+{
+  "cba_id": "aanilevytuottajayhtioiden-palveluksessa-olevia-muusikkoja-laulajia-ja-kapellimes",
+  "year": 2024,
+  "run_id": "test-corpus-2022-2026",
+  "sources": [
+    {
+      "source_id": "SRC-PDF-2302",
+      "title": "Äänilevytuottajayhtiöiden palveluksessa olevia muusikkoja, laulajia ja kapellimestareita koskeva työehtosopimus (24.2.2023–31.1.2025)",
+      "tier": 0,
+      "role": "Primary CBA text for the 2023–2025 agreement period, covering calendar year 2024. Contains the signing protocol, all substantive provisions, and pay tables.",
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2013/23/fin@/media/collective-agreement/Aanilevytuottajat2302.pdf",
+      "local_file_sha256": "b61cb5d4f2e32eda48f5232f868b5558ac3a16df4dc169d977f5ada7aba1a9bd",
+      "format": "pdf",
+      "language": "fi",
+      "parties": {
+        "employer": "Palvelualojen työnantajat PALTA ry",
+        "employee": "Suomen Muusikkojen Liitto ry"
+      },
+      "in_force": {
+        "start": "2023-02-24",
+        "end": "2025-01-31"
+      }
+    },
+    {
+      "source_id": "SRC-AKN-DECISION",
+      "title": "Yleissitovuuden vahvistamislautakunnan päätös Nro 23/2013 — Äänilevytuottajayhtiöiden TES",
+      "tier": 0,
+      "role": "General-applicability decision by the Committee (vahvistamislautakunta), dated 11.4.2013. Confirms the agreement is yleissitova from 1.4.2012. AKN metadata lists in-force CBA periods including the 2023–2025 period covering 2024.",
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2013/23/fin@/main.xml",
+      "local_file_sha256": "09df840cab30d901c343d39bd0cfcef0a2bd32121e538939344350858a0d2913",
+      "format": "akn_xml",
+      "language": "fi"
+    }
+  ]
+}

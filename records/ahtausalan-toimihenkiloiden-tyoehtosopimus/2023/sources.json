@@ -1,0 +1,36 @@
+[
+  {
+    "source_id": "src_akn_2012_43",
+    "description": "General-applicability decision no. 43/2012 (Ahtausalan toimihenkilöiden TES) — AKN XML, incl. collectiveAgreements metadata listing in-force CBA periods",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/main.xml",
+    "local_file_sha256": "66c9e778a4547840e4f3998ae71144571429b252252ccb3ee52659dce98385d1",
+    "tier": 0,
+    "role": "general_applicability_decision",
+    "frbr_date": "2012-10-18",
+    "manifest_indexed": true
+  },
+  {
+    "source_id": "src_pdf_2205",
+    "description": "Ahtausalan toimihenkilöiden TES + allekirjoituspöytäkirja, in force 1.5.2022–30.4.2023 (Satamaoperaatt2205.pdf)",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/media/collective-agreement/Satamaoperaatt2205.pdf",
+    "local_file_sha256": "75c781b39aed00d4be7436ff9db357e1c8a974a5d0fdbe04ce921cb510804240",
+    "tier": 0,
+    "role": "cba_text_and_signing_protocol",
+    "in_force_start": "2022-05-01",
+    "in_force_end": "2023-04-30",
+    "manifest_indexed": false,
+    "manifest_note": "PDF is an embedded media attachment of AKN package 2012/43/fin@ (manifest sha256: 66c9e778a4547840e4f3998ae71144571429b252252ccb3ee52659dce98385d1). PDF sha256 computed from local file; not separately listed in corpus/manifest.json."
+  },
+  {
+    "source_id": "src_pdf_2305",
+    "description": "Ahtausalan toimihenkilöiden TES + allekirjoituspöytäkirja, in force 1.5.2023–31.5.2025 (Satamaoperaatt2305.pdf)",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/media/collective-agreement/Satamaoperaatt2305.pdf",
+    "local_file_sha256": "4eae4cce60ac3896a52536095071cd84d80e908e37e3b67bdf041a31d6109790",
+    "tier": 0,
+    "role": "cba_text_and_signing_protocol",
+    "in_force_start": "2023-05-01",
+    "in_force_end": "2025-05-31",
+    "manifest_indexed": false,
+    "manifest_note": "PDF is an embedded media attachment of AKN package 2012/43/fin@ (manifest sha256: 66c9e778a4547840e4f3998ae71144571429b252252ccb3ee52659dce98385d1). PDF sha256 computed from local file; not separately listed in corpus/manifest.json."
+  }
+]

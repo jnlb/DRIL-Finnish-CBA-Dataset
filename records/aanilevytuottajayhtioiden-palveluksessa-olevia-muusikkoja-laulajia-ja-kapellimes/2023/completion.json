@@ -1,0 +1,24 @@
+{
+  "cba_id": "aanilevytuottajayhtioiden-palveluksessa-olevia-muusikkoja-laulajia-ja-kapellimes",
+  "year": 2023,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "total_variables": 10,
+  "answered": 5,
+  "inferred": 1,
+  "not_applicable": 4,
+  "not_found_after_search": 0,
+  "conflict_unresolved": 0,
+  "gaps_total": 4,
+  "gap_reasons": {
+    "not_applicable": 4
+  },
+  "gap_variables": [
+    "henkilokohtainen_palkanosa_min",
+    "henkilokohtainen_palkanosa_max",
+    "vuorolisat",
+    "saannollisen_tyoajan_pituus"
+  ],
+  "follow_up_queue_entries": 0,
+  "notes": "All variables coded from local corpus (Tier 0). CBA text available as PDF attachment (Aanilevytuottajat2302.pdf) to AKN general applicability decision 2013/23. No web searches performed (corpus_only mode). The 4 not_applicable gaps reflect structural features of this gig-based CBA for musicians/singers/conductors at record companies: (1) no personal salary component system (simple minimum hourly wages), (2) no shift-work system (time-of-day premiums coded under iltalisat instead), (3) no standard regular working time (engagement-based temporary work). The ammattiluokitus_2010 variable is coded as 'inferred' because the Tilastokeskus classification entry could not be verified from the local corpus."
+}

@@ -1,0 +1,85 @@
+{
+  "cba_id": "ahtausalan-teknisten-toimihenkiloiden-tyoehtosopimus",
+  "year": 2022,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "variables": {
+    "yleiskorotus": {
+      "status": "answered",
+      "value": [
+        {
+          "percent": 2.0,
+          "cents_per_hour": null,
+          "flat_eur_per_month": null,
+          "effective_date": "2022-05-01"
+        }
+      ],
+      "source_id": "src-ahttek-akn-2012-42",
+      "evidence_ids": ["ev-ahttek-2022-yleiskorotus-001"]
+    },
+    "henkilokohtainen_palkanosa_min": {
+      "status": "not_applicable",
+      "value": null,
+      "gap_reason": "not_applicable",
+      "instrument_note": "CBA uses table wage system (taulukkopalkat) by service years; no personal salary component (henkilökohtainen palkanosa) with min/max band."
+    },
+    "henkilokohtainen_palkanosa_max": {
+      "status": "not_applicable",
+      "value": null,
+      "gap_reason": "not_applicable",
+      "instrument_note": "CBA uses table wage system (taulukkopalkat) by service years; no personal salary component (henkilökohtainen palkanosa) with min/max band."
+    },
+    "vuorolisat": {
+      "status": "answered",
+      "value": [
+        {"shift_type": "iltavuoro", "amount": 12.5, "unit": "%", "effective_date": "2022-05-01"},
+        {"shift_type": "yövuoro", "amount": 25.0, "unit": "%", "effective_date": "2022-05-01"}
+      ],
+      "source_id": "src-ahttek-akn-2012-42",
+      "evidence_ids": ["ev-ahttek-2022-vuorolisat-001"]
+    },
+    "iltalisat": {
+      "status": "not_applicable",
+      "value": null,
+      "gap_reason": "not_applicable",
+      "instrument_note": "No separate evening supplement (iltalisä) outside shift system. Evening premium coded as iltavuoro (12.5%) under vuorolisat."
+    },
+    "saannollisen_tyoajan_pituus": {
+      "status": "answered",
+      "value": {
+        "hours_per_week": 40,
+        "hours_per_day": 8,
+        "kiky_annual_addition_hours": null,
+        "basis": "viikkotyöaika",
+        "effective_date": null
+      },
+      "source_id": "src-ahttek-akn-2012-42",
+      "evidence_ids": ["ev-ahttek-2022-tyoaika-001"],
+      "instrument_note": "No kiky hours in 2022 CBA text. Continuous 3-shift work: 34.5 h/wk average (primary general rule 40 h/wk coded)."
+    },
+    "yleissitovuus_transition": {
+      "status": "answered",
+      "value": "continued",
+      "source_id": "src-ahttek-akn-2012-42",
+      "evidence_ids": ["ev-ahttek-2022-transition-001"]
+    },
+    "employee_category": {
+      "status": "answered",
+      "value": ["toimihenkilo"],
+      "source_id": "src-ahttek-akn-2012-42",
+      "evidence_ids": ["ev-ahttek-2022-category-001"]
+    },
+    "profession_specific": {
+      "status": "answered",
+      "value": true,
+      "source_id": "src-ahttek-akn-2012-42",
+      "evidence_ids": ["ev-ahttek-2022-profspec-001"]
+    },
+    "ammattiluokitus_2010": {
+      "status": "not_found_after_search",
+      "value": null,
+      "gap_reason": "out_of_corpus",
+      "instrument_note": "profession_specific is TRUE so this variable applies. Tilastokeskus Ammattiluokitus 2010 classification not in local corpus; needs web access to verify code for työnjohtaja in stevedoring."
+    }
+  }
+}

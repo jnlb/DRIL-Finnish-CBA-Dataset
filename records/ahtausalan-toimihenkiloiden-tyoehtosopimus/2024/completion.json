@@ -1,0 +1,23 @@
+{
+  "cba_id": "ahtausalan-toimihenkiloiden-tyoehtosopimus",
+  "year": 2024,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "completed_at": "2026-05-21T00:00:00Z",
+  "retrieval_mode": "corpus_only",
+  "total_variables": 10,
+  "answered": 9,
+  "not_applicable": 1,
+  "not_found_after_search": 0,
+  "out_of_corpus": 0,
+  "conflict_unresolved": 0,
+  "proxy_used": 0,
+  "inferred": 0,
+  "gap_reasons": {
+    "not_applicable": ["ammattiluokitus_2010"]
+  },
+  "follow_up_queue_entries": 0,
+  "sources_used": ["src-001", "src-002"],
+  "primary_corpus_file": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/media/collective-agreement/Satamaoperaatt2305.pdf",
+  "notes": "All pay and working-time variables answered from Tier-0 local corpus. In-force CBA text is Satamaoperaatt2305.pdf (1.5.2023–31.5.2025). Key findings: yleiskorotus 2.9% from 1.7.2024 (signing protocol section 2.2); henkilökohtainen palkanosa band 2–20% of task-grade wage; vuorolisät iltavuoro 12.5% and yövuoro 25% (percentage-based, unchanged between 2023 and 2024 adjustments); iltalisä 12.5% for klo 18–22 non-shift work per §12 kohta 4 cross-reference; regular working time 37.5h/week (7.5h/day), no kiky addition; yleissitovuus continued; employee_category toimihenkilo; profession_specific FALSE; ammattiluokitus_2010 not_applicable."
+}

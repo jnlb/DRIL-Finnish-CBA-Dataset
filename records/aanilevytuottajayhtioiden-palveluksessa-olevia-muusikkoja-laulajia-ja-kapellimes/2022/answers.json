@@ -1,0 +1,91 @@
+{
+  "cba_id": "aanilevytuottajayhtioiden-palveluksessa-olevia-muusikkoja-laulajia-ja-kapellimes",
+  "year": 2022,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "variables": {
+    "yleiskorotus": {
+      "status": "answered",
+      "value": [
+        {
+          "percent": 2.0,
+          "cents_per_hour": null,
+          "flat_eur_per_month": null,
+          "effective_date": "2022-06-01"
+        }
+      ],
+      "source_id": "src-akn-decision-23-2013",
+      "evidence_ids": ["ev-aanilevytuottajat-2022-yleiskorotus-01"],
+      "instrument_note": "General increase of 2.0% from 1.6.2022 per signing protocol. A second increase of 2.2% from 1.6.2023 falls outside the 2022 observation year. No paikallinen erä (local pot) mentioned."
+    },
+    "henkilokohtainen_palkanosa_min": {
+      "status": "not_applicable",
+      "value": null,
+      "source_id": "src-akn-decision-23-2013",
+      "evidence_ids": [],
+      "instrument_note": "CBA covers temporary (tilapäinen) gig/session work for musicians, singers, and conductors with fixed fee schedules per task type. No personal salary component (henkilökohtainen palkanosa) system exists."
+    },
+    "henkilokohtainen_palkanosa_max": {
+      "status": "not_applicable",
+      "value": null,
+      "source_id": "src-akn-decision-23-2013",
+      "evidence_ids": [],
+      "instrument_note": "Same as henkilokohtainen_palkanosa_min: no personal salary component system in this temporary/gig work CBA."
+    },
+    "vuorolisat": {
+      "status": "not_applicable",
+      "value": null,
+      "source_id": "src-akn-decision-23-2013",
+      "evidence_ids": [],
+      "instrument_note": "CBA covers temporary recording/performance work for musicians, singers, and conductors. No shift-work system (vuorotyö); work organized by recording sessions and performances."
+    },
+    "iltalisat": {
+      "status": "not_applicable",
+      "value": null,
+      "source_id": "src-akn-decision-23-2013",
+      "evidence_ids": [],
+      "instrument_note": "No evening supplement (iltalisä) provision in this CBA. Work is session/performance-based, not organized by clock-time windows."
+    },
+    "saannollisen_tyoajan_pituus": {
+      "status": "not_applicable",
+      "value": null,
+      "source_id": "src-akn-decision-23-2013",
+      "evidence_ids": [],
+      "instrument_note": "CBA covers temporary (tilapäinen) recording and performance work. Regular working time (säännöllinen työaika) in the weekly/daily sense is not defined; work organized by recording sessions with their own duration rules."
+    },
+    "yleissitovuus_transition": {
+      "status": "answered",
+      "value": "continued",
+      "source_id": "src-akn-decision-23-2013",
+      "evidence_ids": ["ev-aanilevytuottajat-2022-yleissitovuus-01"],
+      "instrument_note": "General applicability confirmed by decision 23/2013, in force since 1.4.2012. CBA period in force during 2022: 25.2.2022-31.1.2024. Roster confirms 'continued' status."
+    },
+    "employee_category": {
+      "status": "answered",
+      "value": ["tyontekija"],
+      "source_id": "src-akn-decision-23-2013",
+      "evidence_ids": ["ev-aanilevytuottajat-2022-employee-category-01"],
+      "instrument_note": "Scope clause uses 'työntekijöiden' (employees/workers). CBA covers only temporary musician, singer, and conductor tasks — all classified as tyontekija."
+    },
+    "profession_specific": {
+      "status": "answered",
+      "value": true,
+      "source_id": "src-akn-decision-23-2013",
+      "evidence_ids": ["ev-aanilevytuottajat-2022-profession-specific-01"],
+      "instrument_note": "CBA limited to three named performing-arts occupations: musicians (muusikot), singers (laulajat), and conductors (kapellimestarit)."
+    },
+    "ammattiluokitus_2010": {
+      "status": "inferred",
+      "value": [
+        {
+          "code": "2652",
+          "name_fi": "Muusikot, laulajat ja säveltäjät",
+          "level": 4
+        }
+      ],
+      "source_id": "src-akn-decision-23-2013",
+      "evidence_ids": ["ev-aanilevytuottajat-2022-ammattiluokitus-01"],
+      "instrument_note": "All three occupations (muusikot, laulajat, kapellimestarit) mapped to AML 2010 code 2652 at the 4-digit ISCO-08 level. Status 'inferred' because classification entry could not be directly cited in corpus_only mode."
+    }
+  }
+}

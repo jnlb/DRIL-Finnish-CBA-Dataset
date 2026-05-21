@@ -1,0 +1,35 @@
+{
+  "cba_id": "aanilevytuottajayhtioiden-palveluksessa-olevia-muusikkoja-laulajia-ja-kapellimes",
+  "year": 2025,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "retrieval_mode": "corpus_only",
+  "total_variables": 10,
+  "answered": 5,
+  "inferred": 1,
+  "not_applicable": 4,
+  "not_found_after_search": 0,
+  "conflict_unresolved": 0,
+  "out_of_corpus": 0,
+  "breakdown": {
+    "answered": [
+      "yleiskorotus",
+      "saannollisen_tyoajan_pituus",
+      "yleissitovuus_transition",
+      "employee_category",
+      "profession_specific"
+    ],
+    "inferred": [
+      "ammattiluokitus_2010"
+    ],
+    "not_applicable": [
+      "henkilokohtainen_palkanosa_min",
+      "henkilokohtainen_palkanosa_max",
+      "vuorolisat",
+      "iltalisat"
+    ]
+  },
+  "follow_up_queue_entries": 0,
+  "notes": "CBA found in local corpus. Two agreement periods overlap with calendar year 2025: Aanilevytuottajat2302.pdf (expired 31.1.2025) and Aanilevytuottajat2504.pdf (in force from 17.4.2025). The 1.8% yleiskorotus effective 1.6.2025 comes from the new agreement. Ammattiluokitus 2010 code inferred from scope clause; Tilastokeskus classification entry not verifiable in corpus_only mode.",
+  "completed_at": "2026-05-20T12:00:00Z"
+}

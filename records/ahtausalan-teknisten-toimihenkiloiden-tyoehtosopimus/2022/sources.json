@@ -1,0 +1,30 @@
+{
+  "cba_id": "ahtausalan-teknisten-toimihenkiloiden-tyoehtosopimus",
+  "year": 2022,
+  "run_id": "test-corpus-2022-2026",
+  "sources": [
+    {
+      "source_id": "src-ahttek-akn-2012-42",
+      "title": "Yleissitovuuspäätös 42/2012: Ahtausalan teknisten toimihenkilöiden työehtosopimus",
+      "tier": 0,
+      "type": "AKN decision document with linked CBA text PDFs",
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/42/fin@/main.xml",
+      "local_file_sha256": "0e7e52e6404a83f30925e10a8b0f76fd85157c8d1a7a0127d117294649c28ee5",
+      "linked_pdfs": [
+        {
+          "filename": "Ahtaustj2205.pdf",
+          "path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/42/fin@/media/collective-agreement/Ahtaustj2205.pdf",
+          "cba_period": "2022-05-01 to 2023-04-30",
+          "role": "CBA text for the agreement period covering observation year 2022"
+        }
+      ],
+      "parties": {
+        "employer": "Satamaoperaattorit ry",
+        "employee": "Ammattiliitto Pro ry"
+      },
+      "decision_date": "2012-10-18",
+      "decision_ref": "42/2012",
+      "role": "Primary corpus source for all variables (Tier 0). AKN XML contains the general applicability decision and metadata; the linked PDF contains the full CBA text including signing protocol and pay tables."
+    }
+  ]
+}

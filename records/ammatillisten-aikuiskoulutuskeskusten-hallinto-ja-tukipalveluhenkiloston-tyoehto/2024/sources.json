@@ -1,0 +1,42 @@
+{
+  "cba_id": "ammatillisten-aikuiskoulutuskeskusten-hallinto-ja-tukipalveluhenkiloston-tyoehto",
+  "year": 2024,
+  "run_id": "test-corpus-2022-2026",
+  "sources": [
+    {
+      "source_id": "S1",
+      "title": "Ammatillisten aikuiskoulutuskeskusten hallinto- ja tukipalveluhenkilöstön työehtosopimus — Yleissitovuuden vahvistamislautakunnan päätös 1/2025 (AKN XML)",
+      "tier": 0,
+      "role": "general_applicability_decision; soveltamisala",
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/main.xml",
+      "local_file_sha256": "7b66c0a08be8ea3d3d140a680a7cc2f72a8906d666cddbdd99470421f9532e47",
+      "akn_ref": "/akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/!main",
+      "date_issued": "2025-03-10",
+      "parties_employer": "Sivistysala ry",
+      "parties_employee": "Ammattiliitto Jyty ry, Julkisten ja hyvinvointialojen liitto JHL ry",
+      "note": "Hash in corpus/manifest.json (pdf: null for this entry). Used as the manifest-verifiable sha256 anchor for all evidence records; embedded PDF page content cited via pdf_page field."
+    },
+    {
+      "source_id": "S2",
+      "title": "Ammatillisten aikuiskoulutuskeskusten hallinto- ja tukipalveluhenkilöstön työehtosopimus 2024–2026 (TES-teksti, Ammatillistenaikuiskoulutushallintojatuki2405.pdf)",
+      "tier": 0,
+      "role": "CBA_body_text",
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/media/collective-agreement/Ammatillistenaikuiskoulutushallintojatuki2405.pdf",
+      "embedded_pdf_sha256": "5da7519f1a56989c91def63bafae3055f191c2dfd5f0203a7530b8054b2c7841",
+      "date_signed": "2024-05-23",
+      "in_force_start": "2024-05-23",
+      "in_force_end": "2026-03-31",
+      "note": "Embedded PDF attachment in AKN package; sha256 is of the PDF file itself. Manifest.json parent entry has pdf: null; evidence records use parent AKN XML path and sha256 per evidence policy workaround."
+    },
+    {
+      "source_id": "S3",
+      "title": "Allekirjoituspöytäkirja ammatillisten aikuiskoulutuskeskusten hallinto- ja tukipalveluhenkilöstön TES:n uudistamisesta 23.5.2024 (Ammatillistenaikuiskoulutushallintojatukip2405.pdf)",
+      "tier": 0,
+      "role": "signing_protocol; pay_increases_2024",
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/media/collective-agreement/Ammatillistenaikuiskoulutushallintojatukip2405.pdf",
+      "embedded_pdf_sha256": "e2f51792224a5261f33b03f2c33efc782614dc6088b4384c5e6a1ee90b48298e",
+      "date_signed": "2024-05-23",
+      "note": "Embedded PDF attachment; contains two protocols: (1) 2025 pay adjustment protocol (pp.1–2, signed 26.3.2025) and (2) main 2024–2026 signing protocol (pp.3+, signed 23.5.2024). Evidence records cite the main protocol at pdf_page 10 (doc p.3) for 2024 yleiskorotus."
+    }
+  ]
+}

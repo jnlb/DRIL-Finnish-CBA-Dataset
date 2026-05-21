@@ -1,0 +1,38 @@
+{
+  "cba_id": "aanilevytuottajayhtioiden-palveluksessa-olevia-muusikkoja-laulajia-ja-kapellimes",
+  "year": 2024,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "retrieval_mode": "corpus_only",
+  "completed_at": "2026-05-20T00:00:00Z",
+  "summary": {
+    "total_variables": 9,
+    "answered": 5,
+    "inferred": 2,
+    "not_applicable": 3,
+    "not_found_after_search": 0,
+    "conflict_unresolved": 0,
+    "out_of_corpus": 0
+  },
+  "answered_variables": [
+    "yleiskorotus",
+    "iltalisat",
+    "yleissitovuus_transition",
+    "employee_category",
+    "profession_specific"
+  ],
+  "inferred_variables": [
+    "saannollisen_tyoajan_pituus",
+    "ammattiluokitus_2010"
+  ],
+  "not_applicable_variables": [
+    "henkilokohtainen_palkanosa_min",
+    "henkilokohtainen_palkanosa_max",
+    "vuorolisat"
+  ],
+  "gap_reasons": {
+    "not_applicable": 3
+  },
+  "follow_up_queue_entries": [],
+  "notes": "All variables coded from local corpus (Tier 0). The CBA is a profession-specific agreement for musicians, singers, and conductors at record production companies. Pay structure is flat minimum rates for gig/recording work; no personal salary component band or shift-work system exists."
+}

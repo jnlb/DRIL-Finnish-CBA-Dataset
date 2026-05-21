@@ -1,0 +1,32 @@
+[
+  {
+    "source_id": "src-akn-decision-2013-23",
+    "title": "Työehtosopimuksen yleissitovuuden vahvistamislautakunta, Päätös Nro 23/2013",
+    "description": "General applicability confirmation decision for the CBA concerning musicians, singers and conductors employed by record production companies. Originally issued 11.4.2013; remains in force with updated CBA periods.",
+    "tier": 0,
+    "role": "general_applicability_decision",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2013/23/fin@/main.xml",
+    "local_file_sha256": "09df840cab30d901c343d39bd0cfcef0a2bd32121e538939344350858a0d2913",
+    "format": "akn_xml"
+  },
+  {
+    "source_id": "src-cba-2302",
+    "title": "Äänilevytuottajayhtiöiden palveluksessa olevia muusikkoja, laulajia ja kapellimestareita koskeva työehtosopimus (24.2.2023–31.1.2025)",
+    "description": "CBA text and signing protocol for the agreement period 24.2.2023–31.1.2025. In force during January 2025.",
+    "tier": 0,
+    "role": "cba_text",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2013/23/fin@/media/collective-agreement/Aanilevytuottajat2302.pdf",
+    "local_file_sha256": "b61cb5d4f2e32eda48f5232f868b5558ac3a16df4dc169d977f5ada7aba1a9bd",
+    "format": "pdf"
+  },
+  {
+    "source_id": "src-cba-2504",
+    "title": "Äänilevytuottajayhtiöiden palveluksessa olevia muusikkoja, laulajia ja kapellimestareita koskeva työehtosopimus (17.4.2025–31.1.2028)",
+    "description": "CBA text and signing protocol for the agreement period 17.4.2025–31.1.2028. In force from 17.4.2025. Contains the 1.8% yleiskorotus effective 1.6.2025.",
+    "tier": 0,
+    "role": "cba_text",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2013/23/fin@/media/collective-agreement/Aanilevytuottajat2504.pdf",
+    "local_file_sha256": "30e4ac31d679051bf7c61e3c35c65673a176871265f37937a36eb2efb7e81e31",
+    "format": "pdf"
+  }
+]

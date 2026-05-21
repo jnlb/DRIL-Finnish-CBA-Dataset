@@ -1,0 +1,36 @@
+{
+  "cba_id": "ammatillisten-aikuiskoulutuskeskusten-opetushenkiloston-tyoehtosopimus",
+  "year": 2025,
+  "run_id": "test-corpus-2022-2026",
+  "completed_at": "2026-05-21T00:00:00+00:00",
+  "total_variables": 10,
+  "answered": 7,
+  "gaps": 3,
+  "gap_breakdown": {
+    "not_found_after_search": 2,
+    "not_applicable": 1,
+    "out_of_corpus": 0
+  },
+  "answered_variables": [
+    "yleiskorotus",
+    "iltalisat",
+    "saannollisen_tyoajan_pituus",
+    "yleissitovuus_transition",
+    "employee_category",
+    "profession_specific",
+    "ammattiluokitus_2010"
+  ],
+  "gap_variables": [
+    "henkilokohtainen_palkanosa_min",
+    "henkilokohtainen_palkanosa_max",
+    "vuorolisat"
+  ],
+  "inferred_variables": ["ammattiluokitus_2010"],
+  "follow_up_queue_items_added": 2,
+  "follow_up_items": [
+    "PDF sha256 (Ammatilaikuisopetus2408.pdf) not in corpus/manifest.json (pdf: null for decision 2025/5)",
+    "AML 2010 code 2320 inferred; Tilastokeskus classification entry not verifiable in corpus_only mode"
+  ],
+  "corpus_source": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/5/fin@/",
+  "notes": "CBA text (Ammatilaikuisopetus2408.pdf, 70pp) fully read. No conflicts found. Henkilökohtainen lisä exists (§11) but no floor/ceiling stated — two not_found gaps. No vuorotyö system — not_applicable. Yleiskorotus 1.75% effective 1.8.2025 confirmed by both signing protocol (p.1) and salary tables (pp.64-65). 37h 50min/week regular working time confirmed."
+}

@@ -1,0 +1,27 @@
+{
+  "cba_id": "aanilevytuottajayhtioiden-palveluksessa-olevia-muusikkoja-laulajia-ja-kapellimes",
+  "year": 2022,
+  "run_id": "test-corpus-2022-2026",
+  "sources": [
+    {
+      "source_id": "src-akn-decision-23-2013",
+      "title": "Päätös Nro 23/2013 — Äänilevytuottajayhtiöiden palveluksessa olevia muusikkoja, laulajia ja kapellimestareita koskeva työehtosopimus (yleissitovuuspäätös)",
+      "tier": 0,
+      "type": "akn_xml",
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2013/23/fin@/main.xml",
+      "local_file_sha256": "09df840cab30d901c343d39bd0cfcef0a2bd32121e538939344350858a0d2913",
+      "role": "General-applicability confirmation decision. Contains scope clause, parties, representativeness analysis, and AKN metadata referencing CBA text PDFs for each agreement period.",
+      "note": "Decision in force since 1.4.2012. AKN metadata references three CBA periods: 25.2.2022-31.1.2024, 24.2.2023-31.1.2025, 17.4.2025-31.1.2028. Parties: PALTA ry (employer), Suomen Muusikkojen Liitto ry (employee)."
+    },
+    {
+      "source_id": "src-pdf-cba-2202",
+      "title": "Työehtosopimus — Äänilevytuottajayhtiöt, 25.2.2022-31.1.2024",
+      "tier": 0,
+      "type": "pdf",
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2013/23/fin@/media/collective-agreement/Aanilevytuottajat2202.pdf",
+      "local_file_sha256": null,
+      "role": "CBA text in force during observation year 2022. Contains signing protocol with pay increases, scope clause, and wage/fee tables for musicians, singers, and conductors.",
+      "note": "17-page PDF attached to the AKN decision package. Not separately indexed in corpus/manifest.json; sha256 not computed (bash access unavailable). Evidence records cite the parent AKN XML for hash verification; see instrument_notes on affected evidence records."
+    }
+  ]
+}

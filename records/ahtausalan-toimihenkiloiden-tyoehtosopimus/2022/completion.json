@@ -1,0 +1,38 @@
+{
+  "cba_id": "ahtausalan-toimihenkiloiden-tyoehtosopimus",
+  "year": 2022,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "retrieval_mode": "corpus_only",
+  "completed_at": "2026-05-21T00:00:00Z",
+  "summary": {
+    "total_variables": 10,
+    "answered": 8,
+    "inferred": 1,
+    "not_applicable": 1,
+    "not_found_after_search": 0,
+    "conflict_unresolved": 0
+  },
+  "gap_reasons": {
+    "not_applicable": ["ammattiluokitus_2010"]
+  },
+  "follow_up_queue_entries": [],
+  "corpus_source_used": {
+    "akn_xml": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/main.xml",
+    "cba_pdf": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/media/collective-agreement/Satamaoperaatt2205.pdf",
+    "cba_period_covered": "2022-05-01 to 2023-04-30"
+  },
+  "variable_statuses": {
+    "yleiskorotus": "answered",
+    "henkilokohtainen_palkanosa_min": "answered",
+    "henkilokohtainen_palkanosa_max": "answered",
+    "vuorolisat": "answered",
+    "iltalisat": "inferred",
+    "saannollisen_tyoajan_pituus": "answered",
+    "yleissitovuus_transition": "answered",
+    "employee_category": "answered",
+    "profession_specific": "answered",
+    "ammattiluokitus_2010": "not_applicable"
+  },
+  "notes": "All 10 variables resolved from Tier-0 corpus. iltalisat amount is inferred via § 12 kohta 4 cross-reference to iltavuorolisä rate (12.5%); not stated directly. ammattiluokitus_2010 is not_applicable because profession_specific=FALSE. No gaps due to out_of_corpus. No follow-up items."
+}

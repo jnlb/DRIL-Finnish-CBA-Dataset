@@ -1,0 +1,100 @@
+{
+  "cba_id": "ahtausalan-toimihenkiloiden-tyoehtosopimus",
+  "year": 2024,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "generated_at": "2026-05-21T00:00:00Z",
+  "variables": {
+    "yleiskorotus": {
+      "status": "answered",
+      "evidence_id": "ev-atth-2024-001",
+      "coded_value": [
+        {"percent": 2.9, "cents_per_hour": null, "flat_eur_per_month": null, "effective_date": "2024-07-01"}
+      ],
+      "source_id": "src-002",
+      "source_tier": 0,
+      "source_locator": "Allekirjoituspöytäkirja, section 2.2 Palkantarkistukset vuonna 2024"
+    },
+    "henkilokohtainen_palkanosa_min": {
+      "status": "answered",
+      "evidence_id": "ev-atth-2024-002",
+      "coded_value": {"value": 2, "unit": "% of task/table wage"},
+      "source_id": "src-002",
+      "source_tier": 0,
+      "source_locator": "Palkkausjärjestelmä, section 3.1 kohta 3"
+    },
+    "henkilokohtainen_palkanosa_max": {
+      "status": "answered",
+      "evidence_id": "ev-atth-2024-003",
+      "coded_value": {"value": 20, "unit": "% of task/table wage"},
+      "source_id": "src-002",
+      "source_tier": 0,
+      "source_locator": "Palkkausjärjestelmä, section 3.1 kohta 3"
+    },
+    "vuorolisat": {
+      "status": "answered",
+      "evidence_id": "ev-atth-2024-004",
+      "coded_value": [
+        {"shift_type": "iltavuoro", "amount": 12.5, "unit": "%", "effective_date": null},
+        {"shift_type": "yövuoro", "amount": 25.0, "unit": "%", "effective_date": null}
+      ],
+      "source_id": "src-002",
+      "source_tier": 0,
+      "source_locator": "Allekirjoituspöytäkirja 2024 wage table section (PDF p.87); confirmed in PALKAT annex LISÄT/KORVAUKSET (PDF p.89)"
+    },
+    "iltalisat": {
+      "status": "answered",
+      "evidence_id": "ev-atth-2024-005",
+      "coded_value": {"amount": 12.5, "unit": "%", "time_window": "klo 18-22", "effective_date": null},
+      "source_id": "src-002",
+      "source_tier": 0,
+      "source_locator": "§12 kohta 4"
+    },
+    "saannollisen_tyoajan_pituus": {
+      "status": "answered",
+      "evidence_id": "ev-atth-2024-006",
+      "coded_value": {
+        "hours_per_week": 37.5,
+        "hours_per_day": 7.5,
+        "kiky_annual_addition_hours": null,
+        "basis": "viikkotyöaika",
+        "effective_date": null
+      },
+      "source_id": "src-002",
+      "source_tier": 0,
+      "source_locator": "§7 kohta 8"
+    },
+    "yleissitovuus_transition": {
+      "status": "answered",
+      "evidence_id": "ev-atth-2024-007",
+      "coded_value": {"value": "continued"},
+      "source_id": "src-001",
+      "source_tier": 0,
+      "source_locator": "AKN XML metadata, finlex:collectiveAgreements, second collectiveAgreement element"
+    },
+    "employee_category": {
+      "status": "answered",
+      "evidence_id": "ev-atth-2024-008",
+      "coded_value": ["toimihenkilo"],
+      "source_id": "src-001",
+      "source_tier": 0,
+      "source_locator": "Decision body, Sopimuksen soveltamisala section"
+    },
+    "profession_specific": {
+      "status": "answered",
+      "evidence_id": "ev-atth-2024-009",
+      "coded_value": false,
+      "source_id": "src-001",
+      "source_tier": 0,
+      "source_locator": "Decision body, Sopimuksen soveltamisala section"
+    },
+    "ammattiluokitus_2010": {
+      "status": "not_applicable",
+      "evidence_id": "ev-atth-2024-010",
+      "coded_value": null,
+      "source_id": "src-001",
+      "source_tier": 0,
+      "source_locator": "Decision body, Sopimuksen soveltamisala section (gating: profession_specific=FALSE)"
+    }
+  }
+}

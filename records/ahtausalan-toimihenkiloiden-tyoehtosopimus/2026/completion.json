@@ -1,0 +1,44 @@
+{
+  "cba_id": "ahtausalan-toimihenkiloiden-tyoehtosopimus",
+  "year": 2026,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "generated_at": "2026-05-21T00:00:00+00:00",
+  "retrieval_mode": "corpus_only",
+  "cba_in_force": {
+    "period": "1.6.2025–31.5.2028",
+    "source_file": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/media/collective-agreement/Ahtausalath2506.pdf",
+    "sha256": "dd4b660b3bb6bcac6fcba29e6ad57c1cad34d6a00ba8711dfbcdb565b9a81e54"
+  },
+  "counts": {
+    "total_variables": 10,
+    "answered": 9,
+    "gaps": 1,
+    "gap_reasons": {
+      "not_applicable": 1,
+      "out_of_corpus": 0,
+      "not_found_after_search": 0,
+      "conflict_unresolved": 0
+    }
+  },
+  "answered_variables": [
+    "yleiskorotus",
+    "henkilokohtainen_palkanosa_min",
+    "henkilokohtainen_palkanosa_max",
+    "vuorolisat",
+    "iltalisat",
+    "saannollisen_tyoajan_pituus",
+    "yleissitovuus_transition",
+    "employee_category",
+    "profession_specific"
+  ],
+  "gap_variables": [
+    {
+      "variable": "ammattiluokitus_2010",
+      "gap_reason": "not_applicable",
+      "note": "profession_specific=FALSE"
+    }
+  ],
+  "follow_up_queue_additions": [],
+  "notes": "All 9 applicable variables answered from Tier-0 local corpus. Primary source: Ahtausalath2506.pdf (CBA in force 1.6.2025–31.5.2028). General applicability confirmed via AKN XML decision 2012/43 (manifest-indexed, hash verified). yleiskorotus: 2.3 % effective 1.10.2026 (only increase taking effect within calendar year 2026). henkilokohtainen palkanosa: 2–20 % of vaativuusluokkapalkka. vuorolisat: iltavuoro 12.5 %, yövuoro 25 %. iltalisat: 12.5 % for klo 18–22 (non-shift, set by reference to iltavuorolisä per §12 item 4). säännöllinen työaika: 37.5 h/week standard (40 h/week alternative for established workplaces per §7 item 9). No kiky annual addition in this CBA."
+}

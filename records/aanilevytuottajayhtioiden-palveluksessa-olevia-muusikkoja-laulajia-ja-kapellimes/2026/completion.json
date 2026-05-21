@@ -1,0 +1,36 @@
+{
+  "cba_id": "aanilevytuottajayhtioiden-palveluksessa-olevia-muusikkoja-laulajia-ja-kapellimes",
+  "year": 2026,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "completed_at": "2026-05-20T12:00:00Z",
+  "summary": {
+    "total_variables": 10,
+    "answered": 4,
+    "inferred": 1,
+    "not_applicable": 4,
+    "not_found_after_search": 1,
+    "out_of_corpus": 0,
+    "conflict_unresolved": 0
+  },
+  "answered_variables": [
+    "saannollisen_tyoajan_pituus",
+    "yleissitovuus_transition",
+    "employee_category",
+    "profession_specific"
+  ],
+  "inferred_variables": [
+    "ammattiluokitus_2010"
+  ],
+  "gap_reasons": {
+    "not_found_after_search": ["yleiskorotus"],
+    "not_applicable": [
+      "henkilokohtainen_palkanosa_min",
+      "henkilokohtainen_palkanosa_max",
+      "vuorolisat",
+      "iltalisat"
+    ]
+  },
+  "follow_up_queue_entries": [],
+  "notes": "This is a profession-specific CBA for musicians, singers and conductors employed by record production companies. The CBA covers temporary/gig work (tilapäinen työ) organized as recording sessions, which accounts for many not_applicable results on traditional employment variables (shift supplements, evening supplements, personal salary components). The yleiskorotus gap is because the CBA sets pay rates directly without stating a separate general increase figure."
+}

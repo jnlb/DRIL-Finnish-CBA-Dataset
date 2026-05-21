@@ -1,0 +1,51 @@
+{
+  "cba_id": "ahtausalan-toimihenkiloiden-tyoehtosopimus",
+  "year": 2025,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "completed_at": "2026-05-21",
+  "retrieval_mode": "corpus_only",
+  "counts": {
+    "variables_total": 9,
+    "answered": 8,
+    "not_applicable": 1,
+    "not_found_after_search": 0,
+    "conflict_unresolved": 0,
+    "inferred": 0,
+    "proxy_used": 0
+  },
+  "answered_variables": [
+    "yleiskorotus",
+    "henkilokohtainen_palkanosa_min",
+    "henkilokohtainen_palkanosa_max",
+    "vuorolisat",
+    "iltalisat",
+    "saannollisen_tyoajan_pituus",
+    "yleissitovuus_transition",
+    "employee_category",
+    "profession_specific"
+  ],
+  "not_applicable_variables": [
+    "ammattiluokitus_2010"
+  ],
+  "gap_variables": [],
+  "follow_up_queue_entries": [],
+  "sources_used": [
+    "src_akn_main",
+    "src_pdf_2305",
+    "src_pdf_2506"
+  ],
+  "key_findings": {
+    "yleiskorotus_2025": "2.1% effective 2025-06-01 (from Ahtausalath2506 signing protocol); no raise in Jan-May 2025",
+    "henkilokohtainen_palkanosa_band": "2-20% of task-demand class wage (vaativuusluokkapalkka)",
+    "vuorolisat": "iltavuoro 12.5%, yövuoro 25%",
+    "iltalisat": "12.5%, klo 18-22, outside shift system (=iltavuorolisä by §12 cross-reference)",
+    "regular_working_time": "37.5 h/week, 7.5 h/day, basis=viikkotyöaika; no kiky addition in 2025",
+    "yleissitovuus": "continued (operative since 2012/43 decision, unrevoked)",
+    "employee_category": "toimihenkilo",
+    "profession_specific": false,
+    "year_2025_note": "Two CBA versions in force during 2025: Satamaoperaatt2305 (1.1.2025-31.5.2025) and Ahtausalath2506 (1.6.2025-31.12.2025)"
+  },
+  "manifest_note": "PDF attachments (Satamaoperaatt2305.pdf, Ahtausalath2506.pdf) are media attachments of AKN document 2012/43. The AKN XML sha256 is verified in corpus/manifest.json. PDF sha256 values are computed directly and not separately indexed in the manifest.",
+  "validate_status": "pending"
+}

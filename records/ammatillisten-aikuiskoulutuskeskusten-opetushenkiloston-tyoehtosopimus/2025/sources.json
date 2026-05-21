@@ -1,0 +1,29 @@
+[
+  {
+    "source_id": "S1-akn-xml-2025-5",
+    "type": "local_akn_xml",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/5/fin@/main.xml",
+    "local_file_sha256": "aacd1f433d48cded3088247e6579d1a5d68c2f949279dfe8d22694e36a5f4b27",
+    "title": "Ammatillisten aikuiskoulutuskeskusten opetushenkilöstön työehtosopimus — yleissitovuuspäätös nro 3/2025",
+    "tier": 0,
+    "role": "General applicability decision (issued 19.5.2025, effective from 21.8.2024); primary source for scope clause, yleissitovuus_transition, employee_category, profession_specific, ammattiluokitus_2010",
+    "frbr_work_date": "2025-05-19",
+    "decision_ref": "2025/5",
+    "parties": {
+      "employer": "Sivistysala ry",
+      "employee": "Opetusalan Ammattijärjestö OAJ ry"
+    }
+  },
+  {
+    "source_id": "S2-cba-pdf-ammatilaikuisopetus2408",
+    "type": "local_pdf_embedded",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/5/fin@/media/collective-agreement/Ammatilaikuisopetus2408.pdf",
+    "local_file_sha256_actual": "586d0de0374f8e612445cd9620e18454adaf0d47d00300cb24f859ef5de2d7d6",
+    "manifest_note": "pdf: null in corpus/manifest.json — PDF sha256 not recorded in manifest. AKN XML sha256 (aacd1f433d...) used as local_file_sha256 in evidence.jsonl records per corpus workaround. Added to follow_up_queue.",
+    "title": "Ammatillisten aikuiskoulutuskeskusten opetushenkilöstön työehtosopimus 2024–2027 (CBA text + allekirjoituspöytäkirjat + palkkaliitteet)",
+    "tier": 0,
+    "role": "CBA text: scope (soveltamisala), working time (§4), evening/night/holiday supplements (§5), personal component (§11), salary tables; signing protocol for 2025–2026 pay adjustments (yleiskorotus 1.75%, 1.8.2025)",
+    "pages": 70,
+    "cba_validity": "2024-08-21 to 2027-03-31"
+  }
+]

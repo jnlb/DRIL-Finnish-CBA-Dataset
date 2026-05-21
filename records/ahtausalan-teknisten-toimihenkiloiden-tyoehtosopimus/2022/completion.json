@@ -1,0 +1,28 @@
+{
+  "cba_id": "ahtausalan-teknisten-toimihenkiloiden-tyoehtosopimus",
+  "year": 2022,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "retrieval_mode": "corpus_only",
+  "completed_at": "2026-05-20T12:10:00Z",
+  "total_variables": 10,
+  "answered": 6,
+  "gaps": 4,
+  "gap_breakdown": {
+    "not_applicable": 3,
+    "out_of_corpus": 1
+  },
+  "gap_details": [
+    {"variable": "henkilokohtainen_palkanosa_min", "gap_reason": "not_applicable"},
+    {"variable": "henkilokohtainen_palkanosa_max", "gap_reason": "not_applicable"},
+    {"variable": "iltalisat", "gap_reason": "not_applicable"},
+    {"variable": "ammattiluokitus_2010", "gap_reason": "out_of_corpus"}
+  ],
+  "follow_up_queue_items": [
+    {
+      "variable": "ammattiluokitus_2010",
+      "reason": "Tilastokeskus Ammattiluokitus 2010 classification not in local corpus; need web access to verify ISCO-08/national code for työnjohtaja (supervisor) in stevedoring"
+    }
+  ],
+  "notes": "CBA text from Ahtaustj2205.pdf covers 1.5.2022-30.4.2023. The preceding CBA (signed 25.5.2021, in force until 30.4.2022) is not separately available in the corpus. All coded values are from the 1.5.2022 CBA period."
+}

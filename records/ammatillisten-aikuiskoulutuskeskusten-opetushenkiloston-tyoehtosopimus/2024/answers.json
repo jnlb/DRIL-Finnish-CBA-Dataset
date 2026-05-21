@@ -1,0 +1,183 @@
+{
+  "run_id": "test-corpus-2022-2026",
+  "cba_id": "ammatillisten-aikuiskoulutuskeskusten-opetushenkiloston-tyoehtosopimus",
+  "year": 2024,
+  "coded_at": "2026-05-21T00:00:00Z",
+  "protocol_version": "0.1.0",
+  "retrieval_mode": "corpus_only",
+  "variables": {
+    "yleiskorotus": {
+      "status": "answered",
+      "value": [
+        {
+          "percent": 2.5,
+          "cents_per_hour": null,
+          "flat_eur_per_month": null,
+          "effective_date": "2024-09-01"
+        }
+      ],
+      "source_id": "src-002",
+      "verbatim_quote": "2.1 Palkantarkistus vuonna 2024\nYleiskorotus (Opetushenkilöstö)\n1.9.2024    2,5 %\nYleiskorotuksella korotetaan henkilökohtaisia palkkoja ja taulukkopalkkoja sekä euromääräisiä lisiä ja palkkioita.",
+      "quote_translation_en": "2.1 Pay adjustment in 2024\nGeneral increase (Teaching staff)\n1.9.2024    2.5%\nThe general increase raises personal salaries and table wages as well as euro-denominated supplements and bonuses.",
+      "source_locator": "Allekirjoituspöytäkirja, 2 Palkankorotukset, 2.1 Palkantarkistus vuonna 2024; Ammatilaikuisopetus2408.pdf p. 7",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/5/fin@/main.xml",
+      "local_file_sha256": "aacd1f433d48cded3088247e6579d1a5d68c2f949279dfe8d22694e36a5f4b27",
+      "pdf_page": 7,
+      "instrument_note": "PDF not separately hashed in manifest.json (pdf: null); local_file_sha256 is the AKN XML hash for the 2025/5 decision package; actual content cited from embedded PDF Ammatilaikuisopetus2408.pdf at pdf_page 7. A paikallinen erä (local pot) of 0.4% also effective 1.9.2024 is mentioned in the same section 2.1; per instrument rules it is NOT coded here but noted: 'Do NOT fold in local pots (paikallinen erä / järjestelyvaraerä) — note their existence in instrument_note but do not sum them.'",
+      "confidence": "high"
+    },
+
+    "henkilokohtainen_palkanosa_min": {
+      "status": "not_found_after_search",
+      "value": null,
+      "source_id": "src-002",
+      "verbatim_quote": "Opettajalle voidaan maksaa henkilökohtaista lisää henkilökohtaisen työtuloksen tai/ja ammatinhallinnan perusteella ottaen huomioon mm. opettajan monitaitoisuus/käytettävyys, kyky tehdä oma-aloitteisia ratkaisuja, kehityshakuisuus ja työetiikka. [...] Henkilökohtainen lisä on erillinen euromääräinen osa henkilön kuukausipalkkaa. Yleiskorotukset korottavat sitä, mutta sitä ei oteta huomioon kokemuslisää laskettaessa.",
+      "quote_translation_en": "A teacher may be paid a personal supplement on the basis of individual work results and/or professional competence, taking into account, inter alia, the teacher's versatility/availability, ability to make independent decisions, development-oriented attitude, and work ethic. [...] The personal supplement is a separate euro-denominated component of the person's monthly salary. General increases raise it, but it is not taken into account when calculating the experience supplement.",
+      "source_locator": "§11 Opettajan henkilökohtainen lisä; Ammatilaikuisopetus2408.pdf p. 45",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/5/fin@/main.xml",
+      "local_file_sha256": "aacd1f433d48cded3088247e6579d1a5d68c2f949279dfe8d22694e36a5f4b27",
+      "pdf_page": 45,
+      "instrument_note": "§11 establishes that a personal supplement (henkilökohtainen lisä) exists and may be paid, but states no minimum amount or percentage floor. The payment is fully discretionary ('voidaan maksaa'). Per coding rule: 'If it exists but the floor is unstated -> not_found_after_search'. The personal component is NOT not_applicable — it exists in the CBA; the floor is simply not stated.",
+      "confidence": "high"
+    },
+
+    "henkilokohtainen_palkanosa_max": {
+      "status": "not_found_after_search",
+      "value": null,
+      "source_id": "src-002",
+      "verbatim_quote": "Opettajalle voidaan maksaa henkilökohtaista lisää henkilökohtaisen työtuloksen tai/ja ammatinhallinnan perusteella ottaen huomioon mm. opettajan monitaitoisuus/käytettävyys, kyky tehdä oma-aloitteisia ratkaisuja, kehityshakuisuus ja työetiikka. [...] Henkilökohtainen lisä on erillinen euromääräinen osa henkilön kuukausipalkkaa.",
+      "quote_translation_en": "A teacher may be paid a personal supplement on the basis of individual work results and/or professional competence, taking into account, inter alia, the teacher's versatility/availability, ability to make independent decisions, development-oriented attitude, and work ethic. [...] The personal supplement is a separate euro-denominated component of the person's monthly salary.",
+      "source_locator": "§11 Opettajan henkilökohtainen lisä; Ammatilaikuisopetus2408.pdf p. 45",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/5/fin@/main.xml",
+      "local_file_sha256": "aacd1f433d48cded3088247e6579d1a5d68c2f949279dfe8d22694e36a5f4b27",
+      "pdf_page": 45,
+      "instrument_note": "Same rationale as henkilokohtainen_palkanosa_min. §11 sets no ceiling on the personal supplement. The amount is individually determined by management with luottamusmies involvement (§11 para. 2). No maximum percentage or euro cap is stated anywhere in the CBA.",
+      "confidence": "high"
+    },
+
+    "vuorolisat": {
+      "status": "not_applicable",
+      "value": null,
+      "source_id": "src-002",
+      "verbatim_quote": "Iltatyökorvauksena kello 17.00-22.00 sekä lauantaina kello 7.00-22.00 aikana tehdystä työnantajan määräämästä opetuksesta ja ohjauksesta maksetaan 20 %:n korvaus.",
+      "quote_translation_en": "As an evening-work compensation for employer-directed teaching and guidance carried out between 17:00 and 22:00 and on Saturday between 07:00 and 22:00, a supplement of 20% is paid.",
+      "source_locator": "§5 Ilta-, yö-, arkipyhä- ja viikonloppuopetuskorvaus kohta 1; Ammatilaikuisopetus2408.pdf p. 41",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/5/fin@/main.xml",
+      "local_file_sha256": "aacd1f433d48cded3088247e6579d1a5d68c2f949279dfe8d22694e36a5f4b27",
+      "pdf_page": 41,
+      "instrument_note": "This CBA contains no shift-work (vuorotyö) system or vuorotyölisä provisions. The premiums in §5 are 'opetuskorvauksia' (teaching compensations) paid for employer-directed teaching at specific clock times, not for participation in a rotating shift arrangement. §4 sets a single regular working time of 37h50min/week with no shift variants. The evening and night premiums are coded under iltalisat per the boundary rule: 'the generic evening-time premium paid outside a shift system belongs in iltalisat'.",
+      "confidence": "high"
+    },
+
+    "iltalisat": {
+      "status": "answered",
+      "value": {
+        "amount": 20,
+        "unit": "%",
+        "time_window": "klo 17.00-22.00 (arkisin); lauantaina klo 7.00-22.00",
+        "effective_date": null
+      },
+      "source_id": "src-002",
+      "verbatim_quote": "Iltatyökorvauksena kello 17.00-22.00 sekä lauantaina kello 7.00-22.00 aikana tehdystä työnantajan määräämästä opetuksesta ja ohjauksesta maksetaan 20 %:n korvaus. Kello 22.00–07.00 välisenä aikana annetusta työnantajan määräämästä opetuksesta ja ohjauksesta maksetaan 35 %:n korvaus. Arkipyhänä tai sunnuntaina annetusta työnantajan määräämästä opetuksesta tai ohjauksesta maksetaan 50 %:n korvaus.",
+      "quote_translation_en": "As an evening-work compensation for employer-directed teaching and guidance carried out between 17:00 and 22:00 and on Saturday between 07:00 and 22:00, a supplement of 20% is paid. For employer-directed teaching and guidance given between 22:00 and 07:00, a supplement of 35% is paid. For employer-directed teaching or guidance given on a public holiday or Sunday, a supplement of 50% is paid.",
+      "source_locator": "§5 Ilta-, yö-, arkipyhä- ja viikonloppuopetuskorvaus kohta 1; Ammatilaikuisopetus2408.pdf p. 41",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/5/fin@/main.xml",
+      "local_file_sha256": "aacd1f433d48cded3088247e6579d1a5d68c2f949279dfe8d22694e36a5f4b27",
+      "pdf_page": 41,
+      "instrument_note": "§5 is titled 'Ilta-, yö-, arkipyhä- ja viikonloppuopetuskorvaus' (evening, night, public holiday, and weekend teaching compensation). The CBA uses the term 'iltatyökorvaus' (not 'iltalisä') for the evening premium, but coded under iltalisat per boundary rule since it is paid outside a formal shift system (no vuorotyö exists in this CBA). The 20% rate covers weekday evenings (17:00-22:00) and all of Saturday (07:00-22:00). Full §5 rate schedule for reference: 35% for 22:00-07:00 (night/yö); 50% for Sunday and public holidays (sunnuntai/arkipyhä). All rates are calculated on the unincreased hourly rate obtained by dividing the teacher's monthly salary (including experience increments) by 153 (§5 para. 2). Saturday daytime (07:00-17:00) inclusion in the 20% window is a feature of this CBA; the instrument_note documents this per the boundary rule instrument guidance. vuorolisat = not_applicable.",
+      "confidence": "high"
+    },
+
+    "saannollisen_tyoajan_pituus": {
+      "status": "answered",
+      "value": {
+        "hours_per_week": 37.83,
+        "hours_per_day": null,
+        "kiky_annual_addition_hours": null,
+        "basis": "viikkotyöaika",
+        "effective_date": null
+      },
+      "source_id": "src-002",
+      "verbatim_quote": "Kokoaikaisen opettajan säännöllinen työaika on 37 tuntia 50 minuuttia viikossa.",
+      "quote_translation_en": "The regular working time of a full-time teacher is 37 hours and 50 minutes per week.",
+      "source_locator": "§4 Opettajan säännöllinen työaika kohta 1; Ammatilaikuisopetus2408.pdf p. 40",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/5/fin@/main.xml",
+      "local_file_sha256": "aacd1f433d48cded3088247e6579d1a5d68c2f949279dfe8d22694e36a5f4b27",
+      "pdf_page": 40,
+      "instrument_note": "Stated value is 37 hours 50 minutes per week; coded as 37.83 h/week (= 37 + 50/60, rounded to 2 d.p.). §4 para. 2 allows local agreement to average this over up to one year. §4 para. 4 sets a cap of 33 teaching/guidance hours per week without the teacher's consent. No hours_per_day stated as a regular daily limit. No kiky annual addition hours: the 2024-2027 CBA's allekirjoituspöytäkirja contains no kiky reference, consistent with the removal of the 2016 Competitiveness Pact additions in earlier bargaining rounds. §5 luku para. 1 (Chapter 5 scope) extends these working-time provisions to workers whose contract includes education planning and teaching, in addition to core opetushenkilöstö.",
+      "confidence": "high"
+    },
+
+    "yleissitovuus_transition": {
+      "status": "answered",
+      "value": "new_general_applicability",
+      "source_id": "src-001",
+      "verbatim_quote": "Tässä päätöksessä tarkoitettua työehtosopimusta sovelletaan työsopimuslain 2 luvun 7 §:n 1 momentissa tarkoitetulla tavalla yleissitovana työehtosopimuksena työehtosopimuksen voimaantulosta 21.8.2024 lukien.",
+      "quote_translation_en": "The collective agreement referred to in this decision shall be applied as a universally binding collective agreement within the meaning of Chapter 2, Section 7(1) of the Employment Contracts Act from the date of entry into force of the collective agreement on 21 August 2024.",
+      "source_locator": "TYÖEHTOSOPIMUKSEN YLEISSITOVANA SOVELTAMISEN AJANKOHTA; AKN XML main.xml (decision 3/2025), akn_eId=main",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/5/fin@/main.xml",
+      "local_file_sha256": "aacd1f433d48cded3088247e6579d1a5d68c2f949279dfe8d22694e36a5f4b27",
+      "akn_eId": "main",
+      "instrument_note": "Decision 3/2025 (issued 19.5.2025) confirmed yleissitovuus from the CBA's entry into force on 21.8.2024, making 2024 a 'new_general_applicability' year. The prior history: the predecessor CBA 'ammatillisten-aikuiskoulutuskeskusten-tyoehtosopimus' (for toimihenkilöt) had yleissitovuus through 2024 under a different cba_id; the opetushenkilöstö and hallinto/tukipalveluhenkilöstö groups split into separate CBAs with a new registration in 2024. Roster.json transitions.2024 = 'new_general_applicability' (sha256 75caebd7...). The decision was issued in 2025 but backdated to the CBA's entry into force (21.8.2024), so it was yleissitova for the full period from 21.8.2024 onward within calendar year 2024.",
+      "confidence": "high"
+    },
+
+    "employee_category": {
+      "status": "answered",
+      "value": ["tyontekija"],
+      "source_id": "src-001",
+      "verbatim_quote": "Ammatillisten aikuiskoulutuskeskusten opetushenkilöstön työehtosopimusta noudatetaan sen soveltamisalaa koskevan määräyksen mukaan Sivistysala ry:n jäseninä olevien yksityisten ammatillisten aikuiskoulutuskeskusten työntekijöihin. Sopimus ei koske oppilaitoksen johtoon kuuluvia, kuten toimitusjohtajia ja henkilöitä, jotka edustavat työnantajaa työntekijöiden työ- ja palkkaehtoja määrättäessä eikä opetustyössä tilapäisiä luennoitsijoita.",
+      "quote_translation_en": "The collective agreement for teaching staff of vocational adult education centers shall be applied, according to its scope provision, to the employees of private vocational adult education centers that are members of Sivistysala ry. The agreement does not apply to those in the management of the educational institution, such as managing directors and persons representing the employer in determining employees' employment and pay terms, or temporary lecturers in teaching work.",
+      "source_locator": "Sopimuksen soveltamisala; AKN XML main.xml (decision 3/2025), akn_eId=main. Confirmed consistent with §1 Sopimuksen ulottuvuus in Ammatilaikuisopetus2408.pdf p. 17.",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/5/fin@/main.xml",
+      "local_file_sha256": "aacd1f433d48cded3088247e6579d1a5d68c2f949279dfe8d22694e36a5f4b27",
+      "akn_eId": "main",
+      "instrument_note": "The scope clause uses 'työntekijöihin' (employees/workers), which maps to tyontekija per DRIL coding rules. Although 'opetushenkilöstö' (teaching staff) might in other contexts be classified as toimihenkilö, the scope clause and roster.json both indicate tyontekija. The CBA covers only permanent teaching staff at private vocational adult education centers; temporary lecturers are explicitly excluded. No toimihenkilö or ylempi toimihenkilö coverage exists; a separate CBA covers admin/support staff at the same institution type.",
+      "confidence": "high"
+    },
+
+    "profession_specific": {
+      "status": "answered",
+      "value": true,
+      "source_id": "src-001",
+      "verbatim_quote": "Ammatillisten aikuiskoulutuskeskusten opetushenkilöstön työehtosopimusta noudatetaan sen soveltamisalaa koskevan määräyksen mukaan Sivistysala ry:n jäseninä olevien yksityisten ammatillisten aikuiskoulutuskeskusten työntekijöihin.",
+      "quote_translation_en": "The collective agreement for teaching staff of vocational adult education centers shall be applied, according to its scope provision, to the employees of private vocational adult education centers that are members of Sivistysala ry.",
+      "source_locator": "Sopimuksen soveltamisala; AKN XML main.xml (decision 3/2025), akn_eId=main.",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/5/fin@/main.xml",
+      "local_file_sha256": "aacd1f433d48cded3088247e6579d1a5d68c2f949279dfe8d22694e36a5f4b27",
+      "akn_eId": "main",
+      "instrument_note": "TRUE: the CBA's title and scope explicitly name 'opetushenkilöstö' (teaching staff/personnel) as the covered group — an occupation defined by the work performed (teaching and educational guidance). The existence of a SEPARATE CBA for 'hallinto- ja tukipalveluhenkilöstö' (admin/support staff) at the same type of institution confirms these are distinct profession-based agreements, not one sector-wide CBA. Per coding rule: 'TRUE when the agreement covers an occupation defined by the work performed (e.g., a CBA for a single named professional group).' The CBA also covers workers whose contract includes 'koulutuksen ja opetuksen suunnittelua sekä opettamista' (education planning and teaching) per §5 luku §1, consistent with teaching as the defining work function.",
+      "confidence": "high"
+    },
+
+    "ammattiluokitus_2010": {
+      "status": "inferred",
+      "value": [
+        {
+          "code": "2320",
+          "name_fi": "Ammatillisen koulutuksen opettajat",
+          "level": 4
+        }
+      ],
+      "source_id": "src-001",
+      "verbatim_quote": "Ammatillisten aikuiskoulutuskeskusten opetushenkilöstön työehtosopimusta noudatetaan sen soveltamisalaa koskevan määräyksen mukaan Sivistysala ry:n jäseninä olevien yksityisten ammatillisten aikuiskoulutuskeskusten työntekijöihin.",
+      "quote_translation_en": "The collective agreement for teaching staff of vocational adult education centers shall be applied, according to its scope provision, to the employees of private vocational adult education centers that are members of Sivistysala ry.",
+      "source_locator": "Sopimuksen soveltamisala; AKN XML main.xml (decision 3/2025), akn_eId=main. AML2010 code 2320 'Ammatillisen koulutuksen opettajat' from Tilastokeskus Classification of Occupations 2010 (ISCO-08 basis).",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/5/fin@/main.xml",
+      "local_file_sha256": "aacd1f433d48cded3088247e6579d1a5d68c2f949279dfe8d22694e36a5f4b27",
+      "akn_eId": "main",
+      "instrument_note": "Status inferred: AML2010 code 2320 is not stated in the CBA text; it is mapped from the scope clause describing 'opetushenkilöstö' at private 'ammatillinen aikuiskoulutuskeskus'. AML2010 class 2320 'Ammatillisen koulutuksen opettajat' (Vocational education teachers) is the most specific 4-digit Tilastokeskus/ISCO-08 class that fully contains vocational adult education teachers. Reference: Tilastokeskus Ammattiluokitus 2010, code 2320, browse_url https://www.tilastokeskus.fi/en/luokitukset/ammatti/ammatti_1_20100101/ (corpus_only mode: URL not fetched; code cited from controlled vocabulary in evidence_policy.yaml). The decision document (AKN XML) also notes the workers 'tilastoituvat Tilastokeskuksen työssäkäyntitilastossa yksityisellä opetusalalla' (are classified under Statistics Finland employment statistics in the private education sector), corroborating the AML mapping.",
+      "confidence": "medium"
+    }
+  }
+}

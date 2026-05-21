@@ -1,0 +1,46 @@
+{
+  "cba_id": "ammatillisten-aikuiskoulutuskeskusten-hallinto-ja-tukipalveluhenkiloston-tyoehto",
+  "year": 2024,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "completed_at": "2026-05-21T00:00:00+00:00",
+  "retrieval_mode": "corpus_only",
+  "counts": {
+    "total_variables": 10,
+    "answered": 6,
+    "gaps": 4
+  },
+  "gap_summary": {
+    "not_found_after_search": 2,
+    "not_applicable": 2,
+    "out_of_corpus": 0,
+    "conflict_unresolved": 0
+  },
+  "answered_variables": [
+    "yleiskorotus",
+    "iltalisat",
+    "saannollisen_tyoajan_pituus",
+    "yleissitovuus_transition",
+    "employee_category",
+    "profession_specific"
+  ],
+  "gap_variables": [
+    {"variable": "henkilokohtainen_palkanosa_min", "gap_reason": "not_found_after_search"},
+    {"variable": "henkilokohtainen_palkanosa_max", "gap_reason": "not_found_after_search"},
+    {"variable": "vuorolisat", "gap_reason": "not_applicable"},
+    {"variable": "ammattiluokitus_2010", "gap_reason": "not_applicable"}
+  ],
+  "follow_up_queue_items": [
+    {
+      "issue": "Embedded PDFs (Ammatillistenaikuiskoulutushallintojatuki2405.pdf, Ammatillistenaikuiskoulutushallintojatukip2405.pdf) are present in the corpus but not separately indexed in corpus/manifest.json (pdf: null). Evidence records use parent AKN XML sha256 as workaround. Manifest should be updated to index embedded PDF sha256 values.",
+      "priority": "low",
+      "item_type": "manifest_gap"
+    }
+  ],
+  "key_findings": {
+    "yleiskorotus_2024": "2.5% general increase from 1 June 2024",
+    "yleissitovuus_transition": "new_general_applicability — first separate generally-applicable CBA for administrative/support staff (previously merged with teaching staff CBA)",
+    "working_time_note": "Two regimes: office work 36h15min/week; non-office 38h15min/week",
+    "night_work_gap": "yötyökorvaus 30% (klo 21–06) in §7 para 2 not captured by any instrument variable (neither iltalisat nor vuorolisat)"
+  }
+}

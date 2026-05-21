@@ -1,0 +1,28 @@
+{
+  "cba_id": "ahtausalan-teknisten-toimihenkiloiden-tyoehtosopimus",
+  "year": 2023,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "retrieval_mode": "corpus_only",
+  "completed_at": "2026-05-20T18:15:00Z",
+  "total_variables": 10,
+  "answered": 6,
+  "gaps": 4,
+  "gap_breakdown": {
+    "not_applicable": 3,
+    "out_of_corpus": 1
+  },
+  "gap_details": [
+    {"variable": "henkilokohtainen_palkanosa_min", "gap_reason": "not_applicable"},
+    {"variable": "henkilokohtainen_palkanosa_max", "gap_reason": "not_applicable"},
+    {"variable": "iltalisat", "gap_reason": "not_applicable"},
+    {"variable": "ammattiluokitus_2010", "gap_reason": "out_of_corpus"}
+  ],
+  "follow_up_queue_items": [
+    {
+      "variable": "ammattiluokitus_2010",
+      "reason": "Tilastokeskus Ammattiluokitus 2010 classification not in local corpus; need web access to verify ISCO-08/national code for työnjohtaja (supervisor) in stevedoring"
+    }
+  ],
+  "notes": "Year 2023 spans two CBA periods: Ahtaustj2205.pdf (1.5.2022-30.4.2023) and Ahtaustj2305.pdf (1.5.2023-31.5.2025). Two yleiskorotus increases captured: 0.15% from 1.1.2023 (table wages only, from 2022 CBA signing protocol) and 3.6% from 1.5.2023 (broad increase, from 2023 CBA signing protocol). All structural provisions (working time, shift supplements, scope) are consistent across both CBA periods."
+}

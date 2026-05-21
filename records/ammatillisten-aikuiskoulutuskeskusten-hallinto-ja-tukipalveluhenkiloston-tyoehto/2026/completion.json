@@ -1,0 +1,29 @@
+{
+  "run_id": "test-corpus-2022-2026",
+  "cba_id": "ammatillisten-aikuiskoulutuskeskusten-hallinto-ja-tukipalveluhenkiloston-tyoehto",
+  "year": 2026,
+  "retrieval_mode": "corpus_only",
+  "completed_at": "2026-05-21T00:00:00Z",
+  "answered": 6,
+  "not_found_after_search": 2,
+  "not_applicable": 2,
+  "total_variables": 10,
+  "variable_summary": {
+    "yleiskorotus": "answered",
+    "henkilokohtainen_palkanosa_min": "not_found_after_search",
+    "henkilokohtainen_palkanosa_max": "not_found_after_search",
+    "vuorolisat": "not_applicable",
+    "iltalisat": "answered",
+    "saannollisen_tyoajan_pituus": "answered",
+    "yleissitovuus_transition": "answered",
+    "employee_category": "answered",
+    "profession_specific": "answered",
+    "ammattiluokitus_2010": "not_applicable"
+  },
+  "gaps": {
+    "not_found_after_search": ["henkilokohtainen_palkanosa_min", "henkilokohtainen_palkanosa_max"],
+    "not_applicable": ["vuorolisat", "ammattiluokitus_2010"]
+  },
+  "sources_used": ["src-001", "src-002", "src-003", "src-004", "src-005"],
+  "notes": "Two collective agreements were in force during calendar year 2026: the 2024–2026 agreement (Ammatillistenaikuiskoulutushallintojatuki2405.pdf, until 31.3.2026) and the 2026–2028 agreement (Ammatillistenaikuiskoulutushallintojatuki2604.pdf, from 7.4.2026). The sole yleiskorotus taking effect in 2026 is 2.03% effective 1.7.2026 from the 2026–2028 signing protocol. The 2025 pay increase (yleiskorotus 1.75% effective 1.8.2025) took effect in 2025 only. The CBA has a henkilökohtainen palkanosa provision (§4) but states no minimum or maximum band; status not_found_after_search for both fields. Working time: two categories (toimistotyö 36h15min/wk, muussa kuin toimistotyössä 38h15min/wk) — primary coded as 38h15min/wk (8h/day). No shift-work supplements (vuorolisat) in this sector; §7 provides general time-based evening (15%, klo 18-21) and night (30%, klo 21-06) premiums coded under iltalisat. No kiky annual hours in either agreement."
+}

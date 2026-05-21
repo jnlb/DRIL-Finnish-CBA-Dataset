@@ -1,0 +1,53 @@
+{
+  "cba_id": "ahtausalan-toimihenkiloiden-tyoehtosopimus",
+  "year": 2023,
+  "run_id": "test-corpus-2022-2026",
+  "completed_at": "2026-05-21T10:00:00+00:00",
+  "retrieval_mode": "corpus_only",
+  "corpus_sources_used": [
+    "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/main.xml",
+    "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/media/collective-agreement/Satamaoperaatt2205.pdf",
+    "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/media/collective-agreement/Satamaoperaatt2305.pdf"
+  ],
+  "variable_counts": {
+    "total": 9,
+    "answered": 6,
+    "not_found_after_search": 3,
+    "not_applicable": 0,
+    "proxy_used": 0,
+    "inferred": 0,
+    "conflict_unresolved": 0
+  },
+  "answered_variables": [
+    "yleiskorotus",
+    "vuorolisat",
+    "saannollisen_tyoajan_pituus",
+    "yleissitovuus_transition",
+    "employee_category",
+    "profession_specific"
+  ],
+  "gap_variables": [
+    {
+      "variable": "henkilokohtainen_palkanosa_min",
+      "gap_reason": "not_found_after_search",
+      "note": "palkkausjärjestelmä appendix (pp.41–55) read; no personal component band found in grade-based pay table"
+    },
+    {
+      "variable": "henkilokohtainen_palkanosa_max",
+      "gap_reason": "not_found_after_search",
+      "note": "same as min"
+    },
+    {
+      "variable": "iltalisat",
+      "gap_reason": "not_found_after_search",
+      "note": "§12 body and pay appendix read; no evening supplement outside shift system found"
+    },
+    {
+      "variable": "ammattiluokitus_2010",
+      "gap_reason": "not_applicable",
+      "note": "profession_specific = FALSE"
+    }
+  ],
+  "follow_up_queue_items": [],
+  "notes": "Two CBAs cover 2023: Satamaoperaatt2205 (1.5.2022–30.4.2023, yleiskorotus 0.15% from 1.1.2023) and Satamaoperaatt2305 (1.5.2023–31.5.2025, yleiskorotus 3.2% from 1.5.2023). Both PDFs are embedded media attachments of the AKN package indexed in the manifest as 2012/43/fin@/main.xml; PDFs are not separately sha256-indexed in corpus/manifest.json."
+}

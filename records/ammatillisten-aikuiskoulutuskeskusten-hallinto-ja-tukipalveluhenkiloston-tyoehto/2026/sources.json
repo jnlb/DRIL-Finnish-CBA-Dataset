@@ -1,0 +1,57 @@
+[
+  {
+    "source_id": "src-001",
+    "description": "AKN XML: General-applicability decision 1/2025, confirming the 2024–2026 and 2026–2028 agreements as generally applicable",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/main.xml",
+    "local_file_sha256": "7b66c0a08be8ea3d3d140a680a7cc2f72a8906d666cddbdd99470421f9532e47",
+    "source_tier": 0,
+    "formats": ["akn_xml"],
+    "note": "Decision Nro 1/2025, dated 2025-03-10. Employer: Sivistysala ry; Employees: Ammattiliitto Jyty ry, Julkisten ja hyvinvointialojen liitto JHL ry. Confirms the CBA for admin/support staff of vocational adult education centres as generally applicable from 23.5.2024 (old 2024–2026 agreement) and from 7.4.2026 (new 2026–2028 agreement). Document produced 2026-05-12 per XML header. sha256 matches corpus/manifest.json entry for decision 2025/3."
+  },
+  {
+    "source_id": "src-002",
+    "description": "Main CBA text 2024–2026 (Ammatillistenaikuiskoulutushallintojatuki2405.pdf): in force 2024-05-23 to 2026-03-31",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/media/collective-agreement/Ammatillistenaikuiskoulutushallintojatuki2405.pdf",
+    "local_file_sha256": "5da7519f1a56989c91def63bafae3055f191c2dfd5f0203a7530b8054b2c7841",
+    "source_tier": 0,
+    "formats": ["pdf"],
+    "validity": {"start": "2024-05-23", "end": "2026-03-31"},
+    "observation_year_relevance": "Governs 2026-01-01 to 2026-03-31 (Q1 2026)",
+    "parties": {
+      "employer": "Sivistysala ry",
+      "employee": "Ammattiliitto Jyty ry, Julkisten ja hyvinvointialojen liitto JHL ry"
+    },
+    "sha256_note": "SHA256 computed directly from the PDF file; manifest.json entry for decision 2025/3 has pdf:null (PDFs are embedded attachments, not separately indexed). Hash computed: sha256sum of the file."
+  },
+  {
+    "source_id": "src-003",
+    "description": "Signing protocols 2024–2026 incl. 2025 pay adjustment protocol (Ammatillistenaikuiskoulutushallintojatukip2405.pdf)",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/media/collective-agreement/Ammatillistenaikuiskoulutushallintojatukip2405.pdf",
+    "local_file_sha256": "e2f51792224a5261f33b03f2c33efc782614dc6088b4384c5e6a1ee90b48298e",
+    "source_tier": 0,
+    "formats": ["pdf"],
+    "note": "Contains two protocols: (1) Allekirjoituspöytäkirja vuoden 2025 palkantarkistuksista (signed 26.3.2025): yleiskorotus 1.8.2025 1.75%, paikallinen erä 0.75% — took effect in 2025, not relevant for 2026 yleiskorotus. (2) Main signing protocol for 2024–2026 agreement (signed 23.5.2024): yleiskorotus 1.6.2024 2.5%, 2025 adjustment mechanism referenced benchmark unions."
+  },
+  {
+    "source_id": "src-004",
+    "description": "Main CBA text and signing protocol 2026–2028 (Ammatillistenaikuiskoulutushallintojatuki2604.pdf): in force 2026-04-07 to 2028-03-31",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/media/collective-agreement/Ammatillistenaikuiskoulutushallintojatuki2604.pdf",
+    "local_file_sha256": "b520d1d53f9c0d71496e101a2a31a47864d50f607dcd006bd53efd71ad7ff189",
+    "source_tier": 0,
+    "formats": ["pdf"],
+    "validity": {"start": "2026-04-07", "end": "2028-03-31"},
+    "observation_year_relevance": "Governs 2026-04-07 to 2026-12-31. Signing protocol (pp.1–8): yleiskorotus 1.7.2026 2.03%, paikallinen erä 0.87%. Main CBA text: same working-time and pay structure as 2024–2026 agreement (§7 of signing protocol: same terms with stylistic modifications only).",
+    "parties": {
+      "employer": "Sivistysala ry",
+      "employee": "Ammattiliitto Jyty ry, Julkisten ja hyvinvointialojen liitto JHL ry"
+    }
+  },
+  {
+    "source_id": "src-005",
+    "description": "DRIL Phase-0 roster entry for ammatillisten-aikuiskoulutuskeskusten-hallinto-ja-tukipalveluhenkiloston-tyoehto",
+    "local_file_path": "protocol/roster.json",
+    "local_file_sha256": "75caebd71ff7e73964afa5ddada45cd9d4e794e56617db0120527520942c561b",
+    "source_tier": 0,
+    "note": "sha256 from runs/test-corpus-2022-2026/protocol.lock.json roster_sha256 field. Records transitions[2026]='continued' and years_generally_applicable including 2026. Built from Committee confirmation decisions and Finlex year archives."
+  }
+]

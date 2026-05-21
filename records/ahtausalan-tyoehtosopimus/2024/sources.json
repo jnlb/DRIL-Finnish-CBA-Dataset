@@ -1,0 +1,28 @@
+[
+  {
+    "source_id": "src-001",
+    "title": "Ahtausalan työehtosopimus 1.2.2023–28.2.2025",
+    "description": "Collective agreement for the stevedoring sector, in force 2023-02-01 to 2025-02-28 (covers observation year 2024)",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2017/18/fin@/media/collective-agreement/Ahtaus2302.pdf",
+    "local_file_sha256": "25d11d2186f20b19044408b2c2012d05d44df4a11cb2129b3341cbfa7fba4025",
+    "tier": 0,
+    "role": "primary_cba_text",
+    "date_entry_into_force": "2023-02-01",
+    "date_in_force_end": "2025-02-28",
+    "language": "fi",
+    "note": "SHA256 self-computed; not separately listed in corpus/manifest.json (manifest indexes AKN XML files only, not the linked PDFs). Parent AKN document 2017/18 is indexed at sha256=4750473c63521c30801b15089e5e547d803562376315074be3325e5a660c688f."
+  },
+  {
+    "source_id": "src-002",
+    "title": "Päätös Nro 18/2017 — Ahtausalan työehtosopimuksen yleissitovuuden vahvistaminen",
+    "description": "General-applicability confirmation decision 2017/18 (AKN XML). Contains the yleissitovuus decision text (scope clause, representativeness findings, operative conclusion) and finlex:collectiveAgreements metadata listing all CBA versions in force, including Ahtaus2302.pdf (2023-02-01 to 2025-02-28).",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2017/18/fin@/main.xml",
+    "local_file_sha256": "4750473c63521c30801b15089e5e547d803562376315074be3325e5a660c688f",
+    "tier": 0,
+    "role": "general_applicability_decision",
+    "date_issued": "2017-08-21",
+    "language": "fi",
+    "akn_frbr": "/akn/fi/doc/collective-agreement-general-applicability-decision/2017/18/fin@/!main.xml",
+    "note": "SHA256 matches corpus/manifest.json entry for this file."
+  }
+]

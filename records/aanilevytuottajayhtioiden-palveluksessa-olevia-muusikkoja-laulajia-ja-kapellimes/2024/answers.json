@@ -1,0 +1,99 @@
+{
+  "cba_id": "aanilevytuottajayhtioiden-palveluksessa-olevia-muusikkoja-laulajia-ja-kapellimes",
+  "year": 2024,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "created_at": "2026-05-20T00:00:00Z",
+  "variables": {
+    "yleiskorotus": {
+      "status": "answered",
+      "value": [
+        {
+          "percent": 2.5,
+          "cents_per_hour": null,
+          "flat_eur_per_month": null,
+          "effective_date": "2024-02-01"
+        }
+      ],
+      "source_id": "SRC-PDF-2302",
+      "evidence_id": "ev-aanilevytuottajat-2024-001"
+    },
+    "henkilokohtainen_palkanosa_min": {
+      "status": "not_applicable",
+      "value": null,
+      "gap_reason": "not_applicable",
+      "source_id": null,
+      "evidence_id": null
+    },
+    "henkilokohtainen_palkanosa_max": {
+      "status": "not_applicable",
+      "value": null,
+      "gap_reason": "not_applicable",
+      "source_id": null,
+      "evidence_id": null
+    },
+    "vuorolisat": {
+      "status": "not_applicable",
+      "value": null,
+      "gap_reason": "not_applicable",
+      "source_id": null,
+      "evidence_id": null
+    },
+    "iltalisat": {
+      "status": "answered",
+      "value": {
+        "amount": 15,
+        "unit": "%",
+        "time_window": "klo 18:00–21:00",
+        "effective_date": null
+      },
+      "source_id": "SRC-PDF-2302",
+      "evidence_id": "ev-aanilevytuottajat-2024-002",
+      "instrument_note": "The CBA also defines night work (yötyö) at 50% for klo 21:00–06:00 (§ 12). These are time-of-day premiums, not shift-system supplements."
+    },
+    "saannollisen_tyoajan_pituus": {
+      "status": "inferred",
+      "value": {
+        "hours_per_week": 40,
+        "hours_per_day": 8,
+        "kiky_annual_addition_hours": null,
+        "basis": "viikkotyöaika",
+        "effective_date": null
+      },
+      "source_id": "SRC-PDF-2302",
+      "evidence_id": "ev-aanilevytuottajat-2024-003",
+      "instrument_note": "Inferred from overtime threshold in § 14 (8h/day, 40h/week). The CBA does not explicitly state säännöllisen työajan pituus. This is a gig-work CBA with no standard weekly schedule."
+    },
+    "yleissitovuus_transition": {
+      "status": "answered",
+      "value": "continued",
+      "source_id": "SRC-AKN-DECISION",
+      "evidence_id": "ev-aanilevytuottajat-2024-004"
+    },
+    "employee_category": {
+      "status": "answered",
+      "value": ["tyontekija"],
+      "source_id": "SRC-PDF-2302",
+      "evidence_id": "ev-aanilevytuottajat-2024-005"
+    },
+    "profession_specific": {
+      "status": "answered",
+      "value": true,
+      "source_id": "SRC-PDF-2302",
+      "evidence_id": "ev-aanilevytuottajat-2024-006"
+    },
+    "ammattiluokitus_2010": {
+      "status": "inferred",
+      "value": [
+        {
+          "code": "2652",
+          "name_fi": "Muusikot, laulajat ja säveltäjät",
+          "level": 4
+        }
+      ],
+      "source_id": "SRC-PDF-2302",
+      "evidence_id": "ev-aanilevytuottajat-2024-007",
+      "instrument_note": "All three named professions (muusikot, laulajat, kapellimestarit) map to Ammattiluokitus 2010 code 2652. Classification entry URL not verified in corpus_only mode."
+    }
+  }
+}

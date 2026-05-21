@@ -1,0 +1,39 @@
+{
+  "run_id": "test-corpus-2022-2026",
+  "cba_id": "ahtausalan-tyoehtosopimus",
+  "year": 2026,
+  "protocol_version": "0.1.0",
+  "retrieval_mode": "corpus_only",
+  "completed_at": "2026-05-21T00:00:00Z",
+  "summary": {
+    "total_variables": 10,
+    "answered": 6,
+    "gaps": 4,
+    "gap_breakdown": {
+      "not_applicable": 4,
+      "not_found_after_search": 0,
+      "out_of_corpus": 0,
+      "conflict_unresolved": 0
+    }
+  },
+  "variable_statuses": {
+    "yleiskorotus": "answered",
+    "henkilokohtainen_palkanosa_min": "not_applicable",
+    "henkilokohtainen_palkanosa_max": "not_applicable",
+    "vuorolisat": "answered",
+    "iltalisat": "not_applicable",
+    "saannollisen_tyoajan_pituus": "answered",
+    "yleissitovuus_transition": "answered",
+    "employee_category": "answered",
+    "profession_specific": "answered",
+    "ammattiluokitus_2010": "not_applicable"
+  },
+  "governing_agreement": {
+    "pdf": "Ahtaus2503.pdf",
+    "date_entry_into_force": "2025-03-01",
+    "date_in_force_end": "2028-02-29",
+    "note": "Sole agreement governing all of calendar year 2026. Contains three scheduled general increases; only the 1.5.2026 increase (2.9%, 72 snt/h) falls within calendar 2026."
+  },
+  "follow_up_queue_items": [],
+  "corpus_integrity_note": "All evidence records anchored to AKN XML sha256=4750473c63521c30801b15089e5e547d803562376315074be3325e5a660c688f (manifest.json has pdf: null for this entry; PDF sha256 not separately recorded in manifest). This unit's corpus situation is identical to YEAR=2025 — see follow_up_queue.json entry from that run if a PDF hash is ever separately available."
+}

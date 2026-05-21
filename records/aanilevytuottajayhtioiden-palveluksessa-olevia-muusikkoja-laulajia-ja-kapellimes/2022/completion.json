@@ -1,0 +1,41 @@
+{
+  "cba_id": "aanilevytuottajayhtioiden-palveluksessa-olevia-muusikkoja-laulajia-ja-kapellimes",
+  "year": 2022,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "completed_at": "2026-05-20T18:01:00Z",
+  "summary": {
+    "total_variables": 10,
+    "answered": 4,
+    "inferred": 1,
+    "not_applicable": 5,
+    "not_found_after_search": 0,
+    "conflict_unresolved": 0,
+    "out_of_corpus": 0
+  },
+  "answered_variables": [
+    "yleiskorotus",
+    "yleissitovuus_transition",
+    "employee_category",
+    "profession_specific"
+  ],
+  "inferred_variables": [
+    "ammattiluokitus_2010"
+  ],
+  "not_applicable_variables": [
+    "henkilokohtainen_palkanosa_min",
+    "henkilokohtainen_palkanosa_max",
+    "vuorolisat",
+    "iltalisat",
+    "saannollisen_tyoajan_pituus"
+  ],
+  "gap_reasons": {
+    "not_applicable": 5
+  },
+  "notes": "CBA covers temporary gig/session work for musicians, singers, and conductors in the recording industry (between PALTA ry and Suomen Muusikkojen Liitto ry). Five variables are not_applicable because the CBA uses fixed fee schedules rather than salary components, has no shift system, no evening supplements, and does not define regular working time. The ammattiluokitus_2010 variable is 'inferred' because the Tilastokeskus classification entry could not be directly cited in corpus_only mode.",
+  "follow_up_items": [
+    "CBA text PDF (Aanilevytuottajat2202.pdf) exists in corpus but is not indexed in corpus/manifest.json — sha256 needs to be computed and added to manifest for full citation-contract compliance. Evidence records for yleiskorotus cite the parent AKN XML hash as a workaround.",
+    "Ammattiluokitus 2010 code 2652 classification entry needs web-verified citation in a full-retrieval run.",
+    "validate_records.py was not run because bash access was denied in this session. Must be run externally to confirm citation-contract compliance."
+  ]
+}

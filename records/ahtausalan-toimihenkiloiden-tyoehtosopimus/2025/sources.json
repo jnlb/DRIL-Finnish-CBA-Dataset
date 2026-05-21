@@ -1,0 +1,64 @@
+{
+  "cba_id": "ahtausalan-toimihenkiloiden-tyoehtosopimus",
+  "year": 2025,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "sources": [
+    {
+      "source_id": "src_akn_main",
+      "title": "Ahtausalan toimihenkilöiden työehtosopimus — yleissitovuuden vahvistamispäätös 43/2012 (fin@)",
+      "tier": 0,
+      "role": "general_applicability_decision",
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/main.xml",
+      "local_file_sha256": "66c9e778a4547840e4f3998ae71144571429b252252ccb3ee52659dce98385d1",
+      "in_manifest": true,
+      "frbr_work": "/akn/fi/doc/collective-agreement-general-applicability-decision/2012/43",
+      "decision_number": "43/2012",
+      "date_issued": "2012-10-18",
+      "parties": {
+        "employer": "Satamaoperaattorit ry",
+        "employee": "Ammattiliitto Pro ry"
+      },
+      "note": "AKN XML container; references three CBA PDFs as media attachments covering periods 2022-05-01..2023-04-30, 2023-05-01..2025-05-31, and 2025-06-01..2028-05-31. The isUniversallyApplicable flag in the XML is true; dateEntryIntoForce for the current period is 2025-06-01."
+    },
+    {
+      "source_id": "src_pdf_2305",
+      "title": "Ahtausalan toimihenkilöiden työehtosopimus 1.5.2023–31.5.2025 (Satamaoperaatt2305.pdf)",
+      "tier": 0,
+      "role": "cba_text_jan_may_2025",
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/media/collective-agreement/Satamaoperaatt2305.pdf",
+      "local_file_sha256": "4eae4cce60ac3896a52536095071cd84d80e908e37e3b67bdf041a31d6109790",
+      "in_manifest": false,
+      "manifest_note": "Media attachment of AKN document 2012/43; the parent AKN XML is verified in corpus/manifest.json (sha256 66c9e778...). PDF sha256 is computed directly. Not separately indexed in manifest.json.",
+      "date_entry_into_force": "2023-05-01",
+      "date_in_force_end": "2025-05-31",
+      "akn_ref_href": "collectiveAgreement/Satamaoperaatt2305.pdf",
+      "pages_total": 95,
+      "language": "fi",
+      "parties": {
+        "employer": "Satamaoperaattorit ry",
+        "employee": "Ammattiliitto Pro ry"
+      }
+    },
+    {
+      "source_id": "src_pdf_2506",
+      "title": "Ahtausalan toimihenkilöiden työehtosopimus 1.6.2025–31.5.2028 (Ahtausalath2506.pdf)",
+      "tier": 0,
+      "role": "cba_text_jun_dec_2025",
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/media/collective-agreement/Ahtausalath2506.pdf",
+      "local_file_sha256": "dd4b660b3bb6bcac6fcba29e6ad57c1cad34d6a00ba8711dfbcdb565b9a81e54",
+      "in_manifest": false,
+      "manifest_note": "Media attachment of AKN document 2012/43; the parent AKN XML is verified in corpus/manifest.json (sha256 66c9e778...). PDF sha256 is computed directly. Not separately indexed in manifest.json.",
+      "date_entry_into_force": "2025-06-01",
+      "date_in_force_end": "2028-05-31",
+      "akn_ref_href": "collectiveAgreement/Ahtausalath2506.pdf",
+      "date_signed": "2025-06-17",
+      "pages_total": 95,
+      "language": "fi",
+      "parties": {
+        "employer": "Satamaoperaattorit ry",
+        "employee": "Ammattiliitto Pro ry"
+      }
+    }
+  ]
+}

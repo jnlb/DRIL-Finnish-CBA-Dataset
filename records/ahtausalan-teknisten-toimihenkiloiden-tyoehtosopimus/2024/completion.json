@@ -1,0 +1,39 @@
+{
+  "cba_id": "ahtausalan-teknisten-toimihenkiloiden-tyoehtosopimus",
+  "year": 2024,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "retrieval_mode": "corpus_only",
+  "completed_at": "2026-05-20T18:00:10Z",
+  "summary": {
+    "total_variables": 10,
+    "answered": 6,
+    "not_applicable": 3,
+    "gaps": 1,
+    "gap_details": [
+      {
+        "variable": "ammattiluokitus_2010",
+        "gap_reason": "out_of_corpus",
+        "note": "profession_specific=TRUE requires classification coding, but Tilastokeskus Ammattiluokitus 2010 is not in the local corpus"
+      }
+    ]
+  },
+  "variables_status": {
+    "yleiskorotus": "answered",
+    "henkilokohtainen_palkanosa_min": "not_applicable",
+    "henkilokohtainen_palkanosa_max": "not_applicable",
+    "vuorolisat": "answered",
+    "iltalisat": "not_applicable",
+    "saannollisen_tyoajan_pituus": "answered",
+    "yleissitovuus_transition": "answered",
+    "employee_category": "answered",
+    "profession_specific": "answered",
+    "ammattiluokitus_2010": "out_of_corpus"
+  },
+  "follow_up_queue_entries": [],
+  "sources_used": [
+    "akn-decision-2012-42",
+    "cba-pdf-2023-2025"
+  ],
+  "notes": "The CBA PDF (Ahtaustj2305.pdf, 1.5.2023–31.5.2025) is present in the corpus as a media attachment of the manifested AKN decision document (2012/42) but is not separately indexed in corpus/manifest.json. Its sha256 was computed at read time for reproducibility."
+}

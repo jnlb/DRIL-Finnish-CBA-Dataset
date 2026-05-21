@@ -1,0 +1,28 @@
+{
+  "run_id": "test-corpus-2022-2026",
+  "cba_id": "ahtausalan-tyoehtosopimus",
+  "year": 2026,
+  "sources": [
+    {
+      "source_id": "src-001",
+      "tier": 0,
+      "role": "primary_agreement_text",
+      "title": "Ahtausalan työehtosopimus (Ahtaus2503.pdf), embedded in yleissitovuuspäätös 18/2017 AKN XML",
+      "description": "Collective agreement in force 2025-03-01 – 2028-02-29, signed 2025-03-07 by Auto- ja kuljetusalan työntekijäliitto AKT ry and Satamaoperaattorit ry. The PDF is embedded as an attachment in the AKN XML of the general applicability decision 18/2017. Contains the main agreement text (including §2 Palkkaperusteet, §8 Vuorotyölisät, §9 Työaikamääräykset, Liite 1 wage tables) and the allekirjoituspöytäkirja (pay increase schedule pp. 78–79). Sole governing agreement for all of calendar year 2026.",
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2017/18/fin@/main.xml",
+      "local_file_sha256": "4750473c63521c30801b15089e5e547d803562376315074be3325e5a660c688f",
+      "embedded_pdf": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2017/18/fin@/media/collective-agreement/Ahtaus2503.pdf",
+      "pdf_sha256_in_manifest": null,
+      "note": "manifest.json has pdf: null for this corpus entry; local_file_sha256 is the AKN XML hash used as the corpus integrity anchor per project workaround."
+    },
+    {
+      "source_id": "src-002",
+      "tier": 0,
+      "role": "yleissitovuus_transition_authority",
+      "title": "protocol/roster.json — ahtausalan-tyoehtosopimus entry",
+      "description": "Phase-0 roster manifest built from Committee general-applicability confirmation decisions. Records transitions.2026='continued' for this CBA. Underlying authority is yleissitovuuspäätös 18/2017.",
+      "local_file_path": "protocol/roster.json",
+      "local_file_sha256": "75caebd71ff7e73964afa5ddada45cd9d4e794e56617db0120527520942c561b"
+    }
+  ]
+}

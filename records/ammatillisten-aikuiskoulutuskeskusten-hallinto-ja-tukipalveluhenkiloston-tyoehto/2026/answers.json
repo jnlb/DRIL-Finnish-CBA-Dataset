@@ -1,0 +1,187 @@
+{
+  "run_id": "test-corpus-2022-2026",
+  "cba_id": "ammatillisten-aikuiskoulutuskeskusten-hallinto-ja-tukipalveluhenkiloston-tyoehto",
+  "year": 2026,
+  "coded_at": "2026-05-21T00:00:00Z",
+  "protocol_version": "0.1.0",
+  "retrieval_mode": "corpus_only",
+  "variables": {
+    "yleiskorotus": {
+      "status": "answered",
+      "value": [
+        {
+          "percent": 2.03,
+          "cents_per_hour": null,
+          "flat_eur_per_month": null,
+          "effective_date": "2026-07-01"
+        }
+      ],
+      "evidence_id": "ev-aik-hallinto-2026-yleiskorotus-001",
+      "source_id": "src-004",
+      "verbatim_quote": "Palkkoja korotetaan 1.7.2026 alkaen yleiskorotuksella 2,03 % ja paikallisella erällä 0,87 %, josta järjestelyerää on 0,47 prosenttiyksikköä ja paikallisesti jaettavaa erää 0,40 prosenttiyksikköä.",
+      "quote_translation_en": "Wages shall be raised from 1 July 2026 by a general increase of 2.03% and a local increment of 0.87%, of which 0.47 percentage points constitute a job-evaluation (järjestely) increment and 0.40 percentage points are a locally distributed increment.",
+      "source_locator": "Allekirjoituspöytäkirja §2.1 Palkantarkistus vuonna 2026; Ammatillistenaikuiskoulutushallintojatuki2604.pdf p. 2",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/media/collective-agreement/Ammatillistenaikuiskoulutushallintojatuki2604.pdf",
+      "local_file_sha256": "b520d1d53f9c0d71496e101a2a31a47864d50f607dcd006bd53efd71ad7ff189",
+      "pdf_page": 2,
+      "instrument_note": "Two agreements in force during 2026: 2024–2026 agreement (until 31.3.2026) and 2026–2028 agreement (from 7.4.2026). The 2025 yleiskorotus (1.75% effective 1.8.2025) took effect in 2025 only. The paikallinen erä (0.87%) is not coded per instrument rules. One yleiskorotus takes effect in calendar year 2026: 2.03% from 1.7.2026.",
+      "confidence": "high"
+    },
+
+    "henkilokohtainen_palkanosa_min": {
+      "status": "not_found_after_search",
+      "value": null,
+      "evidence_id": "ev-aik-hallinto-2026-henkmin-001",
+      "source_id": "src-004",
+      "verbatim_quote": "Työntekijälle voidaan maksaa henkilökohtaista palkanosaa, jonka perusteena ovat työntekijän osaaminen, työtulokset ja yhteistyökyky. Henkilökohtainen palkanosa myönnetään toistaiseksi tai määräajaksi ja se voi olla euromääräinen tai määräytyy prosentteina.",
+      "quote_translation_en": "An employee may be paid a personal salary component, the basis of which is the employee's competence, work results and ability to cooperate. The personal salary component is granted on a permanent or fixed-term basis and may be a euro amount or determined as a percentage.",
+      "source_locator": "6 luku §4 Henkilökohtainen palkanosa, kohdat 1 ja 3; Ammatillistenaikuiskoulutushallintojatuki2604.pdf p. 37",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/media/collective-agreement/Ammatillistenaikuiskoulutushallintojatuki2604.pdf",
+      "local_file_sha256": "b520d1d53f9c0d71496e101a2a31a47864d50f607dcd006bd53efd71ad7ff189",
+      "pdf_page": 37,
+      "instrument_note": "Personal component provision exists but no minimum floor is stated. Fully discretionary. Coding rule: 'If it exists but the floor is unstated -> not_found_after_search'.",
+      "confidence": "high"
+    },
+
+    "henkilokohtainen_palkanosa_max": {
+      "status": "not_found_after_search",
+      "value": null,
+      "evidence_id": "ev-aik-hallinto-2026-henkmax-001",
+      "source_id": "src-004",
+      "verbatim_quote": "Työntekijälle voidaan maksaa henkilökohtaista palkanosaa, jonka perusteena ovat työntekijän osaaminen, työtulokset ja yhteistyökyky. Henkilökohtainen palkanosa myönnetään toistaiseksi tai määräajaksi ja se voi olla euromääräinen tai määräytyy prosentteina.",
+      "quote_translation_en": "An employee may be paid a personal salary component, the basis of which is the employee's competence, work results and ability to cooperate. The personal salary component is granted on a permanent or fixed-term basis and may be a euro amount or determined as a percentage.",
+      "source_locator": "6 luku §4 Henkilökohtainen palkanosa, kohdat 1 ja 3; Ammatillistenaikuiskoulutushallintojatuki2604.pdf p. 37",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/media/collective-agreement/Ammatillistenaikuiskoulutushallintojatuki2604.pdf",
+      "local_file_sha256": "b520d1d53f9c0d71496e101a2a31a47864d50f607dcd006bd53efd71ad7ff189",
+      "pdf_page": 37,
+      "instrument_note": "Same rationale as min. No ceiling stated. Coding rule applies equally to max.",
+      "confidence": "high"
+    },
+
+    "vuorolisat": {
+      "status": "not_applicable",
+      "value": null,
+      "evidence_id": "ev-aik-hallinto-2026-vuorolisat-001",
+      "source_id": "src-004",
+      "verbatim_quote": "7 § Iltatyölisä ja yötyökorvaus",
+      "quote_translation_en": "§7 Evening-work supplement and night-work compensation",
+      "source_locator": "5 luku §7 section heading; Ammatillistenaikuiskoulutushallintojatuki2604.pdf p. 34. Full chapter 5 (pp. 30–35) reviewed.",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/media/collective-agreement/Ammatillistenaikuiskoulutushallintojatuki2604.pdf",
+      "local_file_sha256": "b520d1d53f9c0d71496e101a2a31a47864d50f607dcd006bd53efd71ad7ff189",
+      "pdf_page": 34,
+      "instrument_note": "No shift-work supplement (vuorotyölisä) in either the 2024–2026 or 2026–2028 agreement. §7 covers general time-based evening/night premiums, not shift-system supplements. Sector does not operate a formal shift rotation system. Status not_applicable.",
+      "confidence": "high"
+    },
+
+    "iltalisat": {
+      "status": "answered",
+      "value": {
+        "amount": 15,
+        "unit": "%",
+        "time_window": "klo 18.00–21.00",
+        "effective_date": null
+      },
+      "evidence_id": "ev-aik-hallinto-2026-iltalisat-001",
+      "source_id": "src-004",
+      "verbatim_quote": "Työstä, jota tehdään kello 18.00–21.00 välisenä aikana, toimihenkilölle maksetaan kultakin tehdyltä tunnilta erillistä 15 %:n suuruista iltatyölisää. Se lasketaan tämän sopimuksen 13 §:n mukaisesta tuntipalkasta.",
+      "quote_translation_en": "For work performed between 18.00 and 21.00, the employee shall be paid a separate evening-work supplement of 15% for each hour worked. It is calculated from the hourly rate under §13 of this agreement.",
+      "source_locator": "5 luku §7 Iltatyölisä ja yötyökorvaus, kohta 1; Ammatillistenaikuiskoulutushallintojatuki2604.pdf p. 34",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/media/collective-agreement/Ammatillistenaikuiskoulutushallintojatuki2604.pdf",
+      "local_file_sha256": "b520d1d53f9c0d71496e101a2a31a47864d50f607dcd006bd53efd71ad7ff189",
+      "pdf_page": 34,
+      "instrument_note": "§7.2 provides yötyökorvaus (night-work compensation) of 30% for klo 21.00–06.00 — not coded in iltalisat. The term 'toimihenkilölle' in §7 is historical drafting; scope and roster consistently show employee_category=tyontekija.",
+      "confidence": "high"
+    },
+
+    "saannollisen_tyoajan_pituus": {
+      "status": "answered",
+      "value": {
+        "hours_per_week": 38.25,
+        "hours_per_day": 8.0,
+        "kiky_annual_addition_hours": null,
+        "basis": "viikkotyöaika",
+        "effective_date": null
+      },
+      "evidence_id": "ev-aik-hallinto-2026-tyoaika-001",
+      "source_id": "src-004",
+      "verbatim_quote": "Muussa kuin toimistotyössä on säännöllinen työaika enintään 8 tuntia vuorokaudessa ja enintään 38 tuntia 15 minuuttia viikossa.",
+      "quote_translation_en": "In work other than office work, the regular working time is at most 8 hours per day and at most 38 hours 15 minutes per week.",
+      "source_locator": "5 luku §1 Säännöllinen työaika, kohta 2; Ammatillistenaikuiskoulutushallintojatuki2604.pdf p. 30. Identical in Ammatillistenaikuiskoulutushallintojatuki2405.pdf §1 p. 34.",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/media/collective-agreement/Ammatillistenaikuiskoulutushallintojatuki2604.pdf",
+      "local_file_sha256": "b520d1d53f9c0d71496e101a2a31a47864d50f607dcd006bd53efd71ad7ff189",
+      "pdf_page": 30,
+      "instrument_note": "Two working-time categories under §1: (1) toimistotyö: max 7h 15min/day, max 36h 15min/week (36.25h/wk); (2) muussa kuin toimistotyössä: max 8h/day, max 38h 15min/week (38.25h/wk). Coded value uses §1.2 as primary. No kiky annual addition in either agreement.",
+      "confidence": "high"
+    },
+
+    "yleissitovuus_transition": {
+      "status": "answered",
+      "value": "continued",
+      "evidence_id": "ev-aik-hallinto-2026-yleissitovuus-001",
+      "source_id": "src-001",
+      "verbatim_quote": "Työehtosopimuksen yleissitovuuden vahvistamisesta annetun lain 1 §:n nojalla työehtosopimuksen yleissitovuuden vahvistamislautakunta vahvistaa, että ammatillisten aikuiskoulutuskeskusten hallinto- ja tukipalveluhenkilöstöä koskeva työehtosopimus on soveltamisalallaan työsopimuslain 2 luvun 7 §:n 1 momentissa tarkoitetulla tavalla edustava ja siten yleissitova.",
+      "quote_translation_en": "Pursuant to Section 1 of the Act on the Confirmation of the General Applicability of Collective Agreements, the Committee for Confirming the General Applicability of Collective Agreements confirms that the collective agreement for the administrative and support staff of vocational adult education centres is, within its scope of application, representative in the manner referred to in Chapter 2, Section 7, Subsection 1 of the Employment Contracts Act, and is therefore generally applicable.",
+      "source_locator": "RATKAISU section; corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/main.xml (decision Nro 1/2025, 2025-03-10). Roster transitions[2026]='continued'.",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/main.xml",
+      "local_file_sha256": "7b66c0a08be8ea3d3d140a680a7cc2f72a8906d666cddbdd99470421f9532e47",
+      "akn_eId": null,
+      "instrument_note": "CBA generally applicable since 23.5.2024; decision 1/2025 confirms 2026–2028 agreement from 7.4.2026; continuously generally applicable throughout 2026.",
+      "confidence": "high"
+    },
+
+    "employee_category": {
+      "status": "answered",
+      "value": ["tyontekija"],
+      "evidence_id": "ev-aik-hallinto-2026-employee-001",
+      "source_id": "src-001",
+      "verbatim_quote": "Ammatillisten aikuiskoulutuskeskusten hallinto- ja tukipalveluhenkilöstöä koskevaa työehtosopimusta noudatetaan Sivistysala ry:n jäseninä olevien ammatillisten aikuiskoulutuskeskusten hallinto- ja tukipalveluhenkilöstöön kuuluvien työntekijöiden työsuhteissa.",
+      "quote_translation_en": "The collective agreement for the administrative and support staff of vocational adult education centres shall apply to the employment relationships of employees belonging to the administrative and support staff of vocational adult education centres that are members of Sivistysala ry.",
+      "source_locator": "Sopimuksen soveltamisala paragraph; AKN XML main.xml mainBody (decision Nro 1/2025).",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/main.xml",
+      "local_file_sha256": "7b66c0a08be8ea3d3d140a680a7cc2f72a8906d666cddbdd99470421f9532e47",
+      "akn_eId": null,
+      "instrument_note": "'Työntekijöiden työsuhteissa' maps to tyontekija. Roster.json records employee_categories=['tyontekija']. No toimihenkilö or ylempi toimihenkilö category.",
+      "confidence": "high"
+    },
+
+    "profession_specific": {
+      "status": "answered",
+      "value": false,
+      "evidence_id": "ev-aik-hallinto-2026-profession-001",
+      "source_id": "src-002",
+      "verbatim_quote": "Tässä sopimuksessa on sovittu Sivistysala ry:n / Ammatillisten Aikuiskoulutuskeskusten Työnantajayhdistyksen jäseninä olevien yksityisten ammatillisten aikuiskoulutuskeskusten palveluksessa olevien hallinto- ja tukipalveluhenkilöstöön kuuluvien työntekijöiden työehdot.",
+      "quote_translation_en": "This agreement covers the terms of employment of employees belonging to the administrative and support staff employed by private vocational adult education centres that are members of Sivistysala ry / the Employers' Association of Vocational Adult Education Centres.",
+      "source_locator": "1 § Sopimuksen ulottuvuus; Ammatillistenaikuiskoulutushallintojatuki2405.pdf p. 13.",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/media/collective-agreement/Ammatillistenaikuiskoulutushallintojatuki2405.pdf",
+      "local_file_sha256": "5da7519f1a56989c91def63bafae3055f191c2dfd5f0203a7530b8054b2c7841",
+      "pdf_page": 13,
+      "instrument_note": "Sector-wide agreement covering all admin/support staff; 6-tier vaativuusryhmittely confirms multiple role types. Coded false.",
+      "confidence": "high"
+    },
+
+    "ammattiluokitus_2010": {
+      "status": "not_applicable",
+      "value": null,
+      "evidence_id": "ev-aik-hallinto-2026-ammattiluokitus-001",
+      "source_id": "src-002",
+      "verbatim_quote": "Tässä sopimuksessa on sovittu Sivistysala ry:n / Ammatillisten Aikuiskoulutuskeskusten Työnantajayhdistyksen jäseninä olevien yksityisten ammatillisten aikuiskoulutuskeskusten palveluksessa olevien hallinto- ja tukipalveluhenkilöstöön kuuluvien työntekijöiden työehdot.",
+      "quote_translation_en": "This agreement covers the terms of employment of employees belonging to the administrative and support staff employed by private vocational adult education centres that are members of Sivistysala ry / the Employers' Association of Vocational Adult Education Centres.",
+      "source_locator": "1 § Sopimuksen ulottuvuus; Ammatillistenaikuiskoulutushallintojatuki2405.pdf p. 13.",
+      "source_tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2025/3/fin@/media/collective-agreement/Ammatillistenaikuiskoulutushallintojatuki2405.pdf",
+      "local_file_sha256": "5da7519f1a56989c91def63bafae3055f191c2dfd5f0203a7530b8054b2c7841",
+      "pdf_page": 13,
+      "instrument_note": "Not applicable because profession_specific=false. Coding rule: 'ONLY code this when profession_specific is TRUE; otherwise status not_applicable'.",
+      "confidence": "high"
+    }
+  }
+}

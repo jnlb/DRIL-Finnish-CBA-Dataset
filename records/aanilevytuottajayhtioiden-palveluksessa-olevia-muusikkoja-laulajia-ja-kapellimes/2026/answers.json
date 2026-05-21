@@ -1,0 +1,86 @@
+{
+  "cba_id": "aanilevytuottajayhtioiden-palveluksessa-olevia-muusikkoja-laulajia-ja-kapellimes",
+  "year": 2026,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "created_at": "2026-05-20T12:00:00Z",
+  "variables": {
+    "yleiskorotus": {
+      "status": "not_found_after_search",
+      "coded_value": null,
+      "source_id": null,
+      "instrument_note": "The CBA does not explicitly state a yleiskorotus. Pay rates for different periods are set directly in 5 § and the pay table appendix (tuntipalkka 40,81 EUR/h from 1.6.2025 → 41,99 EUR/h from 1.5.2026, implying ~2.9% increase), but no general increase percentage or amount is separately stated as 'yleiskorotus'. No separate signing protocol (allekirjoituspöytäkirja) found in the corpus."
+    },
+    "henkilokohtainen_palkanosa_min": {
+      "status": "not_applicable",
+      "coded_value": null,
+      "source_id": null,
+      "instrument_note": "This CBA sets flat hourly/session rates for all covered workers (musicians, singers, conductors). There is no personal salary component system (henkilökohtainen palkanosa)."
+    },
+    "henkilokohtainen_palkanosa_max": {
+      "status": "not_applicable",
+      "coded_value": null,
+      "source_id": null,
+      "instrument_note": "No personal salary component system in this CBA. Flat rates apply to all covered workers."
+    },
+    "vuorolisat": {
+      "status": "not_applicable",
+      "coded_value": null,
+      "source_id": null,
+      "instrument_note": "This CBA covers temporary gig/session work (recording sessions for record production companies). There is no shift work system (vuorotyö) and consequently no shift supplements."
+    },
+    "iltalisat": {
+      "status": "not_applicable",
+      "coded_value": null,
+      "source_id": null,
+      "instrument_note": "No evening supplement (iltalisä) in this CBA. Work is organized as recording sessions (äänitysvuoro) without time-of-day-based supplements."
+    },
+    "saannollisen_tyoajan_pituus": {
+      "status": "answered",
+      "coded_value": {
+        "hours_per_week": null,
+        "hours_per_day": null,
+        "kiky_annual_addition_hours": null,
+        "basis": "muu",
+        "effective_date": "2025-04-17"
+      },
+      "source_id": "cba-pdf-2504",
+      "evidence_id": "ev-004-tyoaika",
+      "instrument_note": "CBA does not define regular working time in the traditional h/vko or h/pv sense. 4 § Työaika defines recording sessions (äänitysvuoro): max 3h per session, max 2 sessions per day with at least 30 min break. Effective maximum is 6h/day but this is a ceiling for temporary gig work, not a regular working time norm. Basis coded as 'muu'."
+    },
+    "yleissitovuus_transition": {
+      "status": "answered",
+      "coded_value": "continued",
+      "source_id": "akn-decision-2013-23",
+      "evidence_id": "ev-001-yleissitovuus",
+      "instrument_note": "General applicability confirmed by Committee decision 23/2013 (from 1.4.2012). AKN metadata: isUniversallyApplicable=true. Most recent CBA period: 17.4.2025–31.1.2028. Roster transition for 2026: continued."
+    },
+    "employee_category": {
+      "status": "answered",
+      "coded_value": ["tyontekija"],
+      "source_id": "cba-pdf-2504",
+      "evidence_id": "ev-002-employee-category",
+      "instrument_note": "Scope clause (1 §) uses 'työntekijöiden' (workers/employees). The CBA covers musicians, singers and conductors in temporary employment at record production companies."
+    },
+    "profession_specific": {
+      "status": "answered",
+      "coded_value": true,
+      "source_id": "cba-pdf-2504",
+      "evidence_id": "ev-003-profession-specific",
+      "instrument_note": "CBA explicitly limited to three named professions: musicians (muusikot), singers (laulajat) and conductors (kapellimestarit) working for record production companies. This is a profession-specific agreement."
+    },
+    "ammattiluokitus_2010": {
+      "status": "inferred",
+      "coded_value": [
+        {
+          "code": "2652",
+          "name_fi": "Muusikot, laulajat ja säveltäjät",
+          "level": 4
+        }
+      ],
+      "source_id": "cba-pdf-2504",
+      "evidence_id": "ev-005-ammattiluokitus",
+      "instrument_note": "Mapped from CBA scope clause: muusikot, laulajat, kapellimestarit → ISCO-08 / Ammattiluokitus 2010 class 2652 at 4-digit level. Status 'inferred' because the Tilastokeskus classification entry could not be verified in corpus_only mode."
+    }
+  }
+}

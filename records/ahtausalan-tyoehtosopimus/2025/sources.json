@@ -1,0 +1,52 @@
+[
+  {
+    "source_id": "src-001",
+    "description": "AKN XML: General applicability decision 2017/18 for ahtausalan-tyoehtosopimus",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2017/18/fin@/main.xml",
+    "local_file_sha256": "4750473c63521c30801b15089e5e547d803562376315074be3325e5a660c688f",
+    "source_tier": 0,
+    "formats": ["akn_xml"],
+    "note": "Yleissitovuuspäätös 18/2017, issued 2017-08-21. References Ahtaus2202.pdf, Ahtaus2302.pdf, and Ahtaus2503.pdf as embedded collective-agreement PDF attachments. Still in force in 2025; document produced/updated 2025-06-06 per XML header. Serves as corpus integrity anchor for the embedded PDFs."
+  },
+  {
+    "source_id": "src-002",
+    "description": "Ahtausalan TES 2023–2025 (Ahtaus2302.pdf): in force 2023-02-01 to 2025-02-28",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2017/18/fin@/media/collective-agreement/Ahtaus2302.pdf",
+    "local_file_sha256": null,
+    "sha256_note": "PDF not separately hashed in corpus/manifest.json (field pdf: null for decision 2017/18). Corpus integrity anchored to parent AKN XML sha256 in src-001. See follow_up_queue.json for action item.",
+    "source_tier": 0,
+    "formats": ["pdf"],
+    "total_pages": 87,
+    "validity": {"start": "2023-02-01", "end": "2025-02-28"},
+    "observation_year_relevance": "Governs 2025-01-01 to 2025-02-28",
+    "parties": {
+      "employer": "Satamaoperaattorit ry",
+      "employee": "Auto- ja kuljetusalan työntekijäliitto AKT ry"
+    }
+  },
+  {
+    "source_id": "src-003",
+    "description": "Ahtausalan TES 2025–2028 (Ahtaus2503.pdf): in force 2025-03-01 to 2028-02-29",
+    "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2017/18/fin@/media/collective-agreement/Ahtaus2503.pdf",
+    "local_file_sha256": null,
+    "sha256_note": "PDF not separately hashed in corpus/manifest.json (field pdf: null for decision 2017/18). Corpus integrity anchored to parent AKN XML sha256 in src-001. See follow_up_queue.json for action item.",
+    "source_tier": 0,
+    "formats": ["pdf"],
+    "total_pages": 88,
+    "validity": {"start": "2025-03-01", "end": "2028-02-29"},
+    "signed": "2025-03-07",
+    "observation_year_relevance": "Governs 2025-03-01 to 2025-12-31",
+    "parties": {
+      "employer": "Satamaoperaattorit ry",
+      "employee": "Auto- ja kuljetusalan työntekijäliitto AKT ry"
+    }
+  },
+  {
+    "source_id": "src-004",
+    "description": "DRIL Phase-0 roster entry for ahtausalan-tyoehtosopimus",
+    "local_file_path": "protocol/roster.json",
+    "local_file_sha256": "75caebd71ff7e73964afa5ddada45cd9d4e794e56617db0120527520942c561b",
+    "source_tier": 0,
+    "note": "sha256 from runs/test-corpus-2022-2026/protocol.lock.json roster_sha256 field. Built from Committee confirmation decisions and Finlex year archives. Used for yleissitovuus_transition."
+  }
+]

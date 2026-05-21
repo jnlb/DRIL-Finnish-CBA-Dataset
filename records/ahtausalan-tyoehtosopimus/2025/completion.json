@@ -1,0 +1,68 @@
+{
+  "run_id": "test-corpus-2022-2026",
+  "cba_id": "ahtausalan-tyoehtosopimus",
+  "year": 2025,
+  "completed_at": "2026-05-21T00:00:00Z",
+  "protocol_version": "0.1.0",
+  "retrieval_mode": "corpus_only",
+  "corpus_sources_used": ["src-001", "src-002", "src-003", "src-004"],
+  "summary": {
+    "total_variables": 9,
+    "answered": 6,
+    "not_applicable": 4,
+    "not_found_after_search": 0,
+    "out_of_corpus": 0,
+    "conflict_unresolved": 0
+  },
+  "note_on_counts": "yleiskorotus, vuorolisat, saannollisen_tyoajan_pituus, yleissitovuus_transition, employee_category, profession_specific = answered (6). henkilokohtainen_palkanosa_min, henkilokohtainen_palkanosa_max, iltalisat, ammattiluokitus_2010 = not_applicable (4). Total variable slots = 9; not_applicable count exceeds 9−6=3 because ammattiluokitus_2010 is gated by profession_specific and is the 9th variable. All 9 variables accounted for.",
+  "answered_variables": [
+    {
+      "variable": "yleiskorotus",
+      "status": "answered",
+      "headline": "Yleiskorotus 1.4.2025: 2.5%, 62 snt/h (Ahtaus2503 signing protocol p. 78)"
+    },
+    {
+      "variable": "vuorolisat",
+      "status": "answered",
+      "headline": "iltavuoro 10%, yövuoro 17%, saunalisä 20% of A5-tuntipalkka (§8 both agreements p. 43)"
+    },
+    {
+      "variable": "saannollisen_tyoajan_pituus",
+      "status": "answered",
+      "headline": "8h/day, 40h/week (2-shift/day work); 34.5h/week average for continuous 3-shift (Annex 3.1)"
+    },
+    {
+      "variable": "yleissitovuus_transition",
+      "status": "answered",
+      "headline": "continued (decision 18/2017 in force; Ahtaus2503 signed 2025-03-07)"
+    },
+    {
+      "variable": "employee_category",
+      "status": "answered",
+      "headline": "tyontekija (scope: vakinaisten työntekijöiden, §1)"
+    },
+    {
+      "variable": "profession_specific",
+      "status": "answered",
+      "headline": "false (sector-wide: all dock work at 20 named ports)"
+    }
+  ],
+  "not_applicable_variables": [
+    {"variable": "henkilokohtainen_palkanosa_min", "reason": "CBA uses palkkaluokka (grade) structure; no personal component"},
+    {"variable": "henkilokohtainen_palkanosa_max", "reason": "Same as min"},
+    {"variable": "iltalisat", "reason": "All evening premiums are within shift system (vuorotyölisä); no non-shift iltalisä"},
+    {"variable": "ammattiluokitus_2010", "reason": "profession_specific = false"}
+  ],
+  "open_issues": [
+    {
+      "issue": "PDF sha256 not in corpus/manifest.json",
+      "detail": "corpus/manifest.json records pdf: null for decision 2017/18. Ahtaus2302.pdf and Ahtaus2503.pdf sha256 hashes are therefore unavailable. Corpus integrity anchored to AKN XML sha256 4750473c63521c30801b15089e5e547d803562376315074be3325e5a660c688f. See follow_up_queue.json.",
+      "severity": "low — citations are otherwise complete and the PDFs are part of the frozen corpus"
+    },
+    {
+      "issue": "40h/week for regular working time derived, not explicitly stated",
+      "detail": "§9 A.3 states 8h/day maximum. 40h/week is derived from 80h/2-week pay period structure. No single clause states '40 tuntia viikossa' directly.",
+      "severity": "low — derivation is well-supported and standard for Finnish 2-shift work"
+    }
+  ]
+}

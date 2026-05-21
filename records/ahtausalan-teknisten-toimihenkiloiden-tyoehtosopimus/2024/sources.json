@@ -1,0 +1,23 @@
+{
+  "cba_id": "ahtausalan-teknisten-toimihenkiloiden-tyoehtosopimus",
+  "year": 2024,
+  "run_id": "test-corpus-2022-2026",
+  "sources": [
+    {
+      "source_id": "akn-decision-2012-42",
+      "title": "Päätös Nro 42/2012 — Ahtausalan teknisten toimihenkilöiden työehtosopimus (yleissitovuuden vahvistamislautakunta)",
+      "tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/42/fin@/main.xml",
+      "local_file_sha256": "0e7e52e6404a83f30925e10a8b0f76fd85157c8d1a7a0127d117294649c28ee5",
+      "role": "General-applicability confirmation decision; scope clause evidence; transition status"
+    },
+    {
+      "source_id": "cba-pdf-2023-2025",
+      "title": "Ahtausalan teknisten toimihenkilöiden työehtosopimus 1.5.2023–31.5.2025",
+      "tier": 0,
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/42/fin@/media/collective-agreement/Ahtaustj2305.pdf",
+      "local_file_sha256": "c3ea3483194e4ed21f1cb1ec5abedb782261d556e1f6bd04d832d4beea096933",
+      "role": "In-force CBA text for 2024 (agreement period 1.5.2023–31.5.2025); primary source for pay, working time, and supplements"
+    }
+  ]
+}

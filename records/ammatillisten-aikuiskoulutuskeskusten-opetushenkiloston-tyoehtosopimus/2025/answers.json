@@ -1,0 +1,113 @@
+{
+  "cba_id": "ammatillisten-aikuiskoulutuskeskusten-opetushenkiloston-tyoehtosopimus",
+  "year": 2025,
+  "run_id": "test-corpus-2022-2026",
+  "protocol_version": "0.1.0",
+  "generated_at": "2026-05-21T00:00:00+00:00",
+  "variables": {
+    "yleiskorotus": {
+      "status": "answered",
+      "coded_value": [
+        {
+          "percent": 1.75,
+          "cents_per_hour": null,
+          "flat_eur_per_month": null,
+          "effective_date": "2025-08-01"
+        }
+      ],
+      "source_locator": "Allekirjoituspöytäkirja vuosien 2025 ja 2026 palkantarkistuksista, pdf_page 1",
+      "source_tier": 0,
+      "evidence_id": "amkoht-2025-yleiskorotus-1",
+      "instrument_note": "Paikallinen erä 0.75% (effective 1.8.2025) also agreed; not coded per instrument coding_rules (note existence only). For 2026: yleiskorotus 2.03% effective 1.7.2026 (out of scope for year 2025). Signing protocol approved by all parties' governing boards on 28.3.2025."
+    },
+    "henkilokohtainen_palkanosa_min": {
+      "status": "not_found_after_search",
+      "coded_value": null,
+      "source_locator": "§11 Opettajan henkilökohtainen lisä, pdf_page 41",
+      "source_tier": 0,
+      "evidence_id": null,
+      "instrument_note": "§11 establishes henkilökohtainen lisä but states no minimum amount or percentage floor. Clause says it 'voidaan maksaa' (may be paid) based on individual performance and professional skill, without specifying a floor."
+    },
+    "henkilokohtainen_palkanosa_max": {
+      "status": "not_found_after_search",
+      "coded_value": null,
+      "source_locator": "§11 Opettajan henkilökohtainen lisä, pdf_page 41",
+      "source_tier": 0,
+      "evidence_id": null,
+      "instrument_note": "§11 establishes henkilökohtainen lisä but states no maximum amount or percentage ceiling."
+    },
+    "vuorolisat": {
+      "status": "not_applicable",
+      "coded_value": [],
+      "source_locator": "Full CBA text read; no vuorotyö system found",
+      "source_tier": 0,
+      "evidence_id": null,
+      "instrument_note": "CBA does not establish a vuorotyö (shift-work rotation) system. §5 sets time-of-day teaching compensations (ilta/yö/viikonloppu) coded under iltalisat per instrument boundary rule, not as shift-work supplements."
+    },
+    "iltalisat": {
+      "status": "answered",
+      "coded_value": {
+        "amount": 20,
+        "unit": "%",
+        "time_window": "klo 17.00-22.00",
+        "effective_date": null
+      },
+      "source_locator": "§5 Ilta-, yö-, arkipyhä- ja viikonloppuopetuskorvaus, pdf_page 37",
+      "source_tier": 0,
+      "evidence_id": "amkoht-2025-iltalisat-1",
+      "instrument_note": "CBA uses term 'korvaus' (compensation) not 'lisä' (supplement); coded here per boundary rule (evening work outside formal shift system). §5 also sets: lauantai klo 7.00-22.00 = 20%; yöopetus 22.00-07.00 = 35%; arkipyhä/sunnuntai = 50% — no instrument variable for night/holiday/Saturday rates. Base: korottamaton tuntipalkka = kuukausipalkka / 153."
+    },
+    "saannollisen_tyoajan_pituus": {
+      "status": "answered",
+      "coded_value": {
+        "hours_per_week": 37.833,
+        "hours_per_day": null,
+        "kiky_annual_addition_hours": null,
+        "basis": "viikkotyöaika",
+        "effective_date": null
+      },
+      "source_locator": "§4 Opettajan säännöllinen työaika, pdf_page 36",
+      "source_tier": 0,
+      "evidence_id": "amkoht-2025-tyoaika-1",
+      "instrument_note": "37h 50min expressed as decimal: 37.833 h/week (37 + 50/60). No kiky annual addition mentioned. CBA valid 21.8.2024–31.3.2027; no effective_date change during 2025."
+    },
+    "yleissitovuus_transition": {
+      "status": "answered",
+      "coded_value": "continued",
+      "source_locator": "AKN decision 2025/5 mainBody (RATKAISU section); roster.json transitions[2025]",
+      "source_tier": 0,
+      "evidence_id": "amkoht-2025-yleissitovuus-1",
+      "instrument_note": "Decision 3/2025 (19.5.2025) confirmed yleissitovuus effective from 21.8.2024. Roster records 2024 as new_general_applicability (first confirmation) and 2025 as continued. CBA was yleissitova throughout calendar year 2025."
+    },
+    "employee_category": {
+      "status": "answered",
+      "coded_value": ["tyontekija"],
+      "source_locator": "Sopimuksen soveltamisala, AKN decision 2025/5 mainBody",
+      "source_tier": 0,
+      "evidence_id": "amkoht-2025-employee-cat-1",
+      "instrument_note": null
+    },
+    "profession_specific": {
+      "status": "answered",
+      "coded_value": true,
+      "source_locator": "Sopimuksen soveltamisala, AKN decision 2025/5 mainBody; CBA title",
+      "source_tier": 0,
+      "evidence_id": "amkoht-2025-prof-specific-1",
+      "instrument_note": "CBA covers specifically opetushenkilöstö (teaching staff) of vocational adult education centres. A separate CBA (decision 2025/3) covers hallinto- ja tukipalveluhenkilöstö from the same sector, confirming profession-specific split. Coded TRUE per instrument rule: 'TRUE when the agreement covers an occupation defined by the work performed'."
+    },
+    "ammattiluokitus_2010": {
+      "status": "inferred",
+      "coded_value": [
+        {
+          "code": "2320",
+          "name_fi": "Ammatillisen koulutuksen opettajat",
+          "level": 4
+        }
+      ],
+      "source_locator": "Soveltamisala (AKN decision 2025/5 mainBody); AML 2010 code 2320 inferred from ISCO-08 group 232",
+      "source_tier": 0,
+      "evidence_id": "amkoht-2025-amm-luok-1",
+      "instrument_note": "AML 2010 code 2320 (Ammatillisen koulutuksen opettajat) is the most specific 4-digit class covering vocational education teachers under ISCO-08 group 232. Tilastokeskus classification entry URL could not be accessed in corpus_only mode; added to follow_up_queue. No 5-digit national subclass known for adult vocational education teachers specifically."
+    }
+  }
+}

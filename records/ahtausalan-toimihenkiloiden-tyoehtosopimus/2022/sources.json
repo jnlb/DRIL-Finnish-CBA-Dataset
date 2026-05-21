@@ -1,0 +1,31 @@
+{
+  "cba_id": "ahtausalan-toimihenkiloiden-tyoehtosopimus",
+  "year": 2022,
+  "run_id": "test-corpus-2022-2026",
+  "sources": [
+    {
+      "source_id": "src-ahtoimh-akn-2012-43",
+      "title": "Yleissitovuuspäätös 43/2012: Ahtausalan toimihenkilöiden työehtosopimus",
+      "tier": 0,
+      "type": "AKN decision document with linked CBA text PDFs",
+      "local_file_path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/main.xml",
+      "local_file_sha256": "66c9e778a4547840e4f3998ae71144571429b252252ccb3ee52659dce98385d1",
+      "linked_pdfs": [
+        {
+          "filename": "Satamaoperaatt2205.pdf",
+          "path": "corpus/finlex-akn/fi/doc/collective-agreement-general-applicability-decision/2012/43/fin@/media/collective-agreement/Satamaoperaatt2205.pdf",
+          "cba_period": "2022-05-01 to 2023-04-30",
+          "role": "CBA text for the agreement period covering observation year 2022",
+          "pdf_sha256_at_read": "75c781b39aed00d4be7436ff9db357e1c8a974a5d0fdbe04ce921cb510804240"
+        }
+      ],
+      "parties": {
+        "employer": "Satamaoperaattorit ry",
+        "employee": "Ammattiliitto Pro ry"
+      },
+      "decision_date": "2012-10-18",
+      "decision_ref": "43/2012",
+      "role": "Primary corpus source for all variables (Tier 0). AKN XML contains the general applicability decision and metadata including references to linked CBA text PDFs; Satamaoperaatt2205.pdf (1.5.2022–30.4.2023) contains the full CBA text including main body, palkkausjärjestelmä annex, allekirjoituspöytäkirja, and pay tables used for observation year 2022."
+    }
+  ]
+}

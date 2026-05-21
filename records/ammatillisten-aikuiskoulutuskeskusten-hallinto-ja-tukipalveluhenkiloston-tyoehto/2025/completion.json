@@ -1,0 +1,59 @@
+{
+  "cba_id": "ammatillisten-aikuiskoulutuskeskusten-hallinto-ja-tukipalveluhenkiloston-tyoehto",
+  "year": 2025,
+  "run_id": "test-corpus-2022-2026",
+  "retrieval_mode": "corpus_only",
+  "protocol_version": "0.1.0",
+  "completed_at": "2026-05-21T00:00:00+00:00",
+  "total_variables": 10,
+  "answered": 6,
+  "gaps": 4,
+  "gap_breakdown": {
+    "not_found_after_search": 2,
+    "not_applicable": 2,
+    "out_of_corpus": 0,
+    "conflict_unresolved": 0
+  },
+  "answered_variables": [
+    "yleiskorotus",
+    "iltalisat",
+    "saannollisen_tyoajan_pituus",
+    "yleissitovuus_transition",
+    "employee_category",
+    "profession_specific"
+  ],
+  "gap_variables": [
+    {
+      "variable": "henkilokohtainen_palkanosa_min",
+      "gap_reason": "not_found_after_search",
+      "note": "Personal component exists (6 luku § 4) but no minimum floor stated in CBA text"
+    },
+    {
+      "variable": "henkilokohtainen_palkanosa_max",
+      "gap_reason": "not_found_after_search",
+      "note": "Personal component exists (6 luku § 4) but no maximum ceiling stated in CBA text"
+    },
+    {
+      "variable": "vuorolisat",
+      "gap_reason": "not_applicable",
+      "note": "No shift work system (vuorotyö) established in CBA; 5 luku § 7 defines outside-shift-system evening/night premiums only"
+    },
+    {
+      "variable": "ammattiluokitus_2010",
+      "gap_reason": "not_applicable",
+      "note": "profession_specific = FALSE; coding not required per instrument rules"
+    }
+  ],
+  "key_findings": {
+    "yleiskorotus_2025": "1.75% effective 1.8.2025 (paikallinen erä 0.75% also on same date, not coded)",
+    "working_time": "toimistotyö: 7h15min/day, 36h15min/week; muu: 8h/day, 38h15min/week",
+    "evening_supplement": "15% for 18:00–21:00 (outside shift system)",
+    "yleissitovuus": "continued; decision 2025/3 issued 10.3.2025, in force from 23.5.2024"
+  },
+  "corpus_notes": "PDF sha256 not in manifest.json (pdf: null for decision 2025/3). Embedded PDFs located at fin@/media/collective-agreement/; sha256 computed directly. Using AKN XML sha256 (7b66c0a08be8ea3d3d140a680a7cc2f72a8906d666cddbdd99470421f9532e47) as local_file_sha256 for all evidence records per project workaround. 2025 wage table rows blank in main TES (benchmark formula); actual figure obtained from separate 2025 palkantarkistus allekirjoituspöytäkirja signed 26.3.2025.",
+  "follow_up_queue_items": [
+    {
+      "item": "PDF sha256 not in manifest — Ammatillistenaikuiskoulutushallintojatuki2405.pdf (sha256: 5da7519f1a56989c91def63bafae3055f191c2dfd5f0203a7530b8054b2c7841) and Ammatillistenaikuiskoulutushallintojatukip2405.pdf (sha256: e2f51792224a5261f33b03f2c33efc782614dc6088b4384c5e6a1ee90b48298e) are media attachments not separately hashed in corpus/manifest.json (decision 2025/3, pdf: null). Update manifest or update project workaround documentation."
+    }
+  ]
+}
